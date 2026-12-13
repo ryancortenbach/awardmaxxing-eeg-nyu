@@ -17,7 +17,11 @@ const fail = status => json({ error: 'This action is unavailable.' }, status);
 export async function preview(request, { env = process.env, store, records = [], billing, search = discover, submit = practice, reserve = reserveBrowser, fill = rehearse, collect = collectRoundup, analyze = research } = {}) {
   const { origin, pathname: path } = new URL(request.url);
   const site = /^\/(api|auth|preview-inbox)\//.test(path);
-  if ((!site && !endpoints.has(path)) || origin !== env.EEG_PREVIEW_ORIGIN) return fail(404);
+  // The two Netlify URLs share one sandbox store and signed Whop callback.
+  const demoOrigin = env.WHOP_ENVIRONMENT === 'sandbox' &&
+    env.EEG_PREVIEW_ORIGIN === 'https://preview--awardmaxxing-eeg-nyu.netlify.app' &&
+    origin === 'https://awardmaxxing-eeg-nyu.netlify.app';
+  if ((!site && !endpoints.has(path)) || (origin !== env.EEG_PREVIEW_ORIGIN && !demoOrigin)) return fail(404);
   const post = request.method === 'POST';
   if (!post && request.method !== 'GET' && !(site && request.method === 'PUT')) return fail(405);
   if ((post || request.method === 'PUT') && path !== '/eeg/whop/webhook' && request.headers.get('origin') !== origin) return fail(403);

@@ -2,7 +2,7 @@
 
 AwardMaxxing helps students find scholarships that fit their profile, check deadlines, and prepare an application for review.
 
-[Watch the three-minute EEG/NYU demo](https://drive.google.com/file/d/11c9920YRgXX7Uh3I7kf9EefIJMmY9siq/view?usp=drive_link) · [Run the demo](eeg/ONBOARDING.md)
+[Try AwardMaxxing on Netlify](https://awardmaxxing-eeg-nyu.netlify.app/) · [Watch the three-minute EEG/NYU demo](https://drive.google.com/file/d/11c9920YRgXX7Uh3I7kf9EefIJMmY9siq/view?usp=drive_link) · [Setup guide](eeg/ONBOARDING.md)
 
 ## Follow one scholarship from discovery to application
 

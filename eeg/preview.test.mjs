@@ -166,3 +166,23 @@ test('RevPart is a normal preview match on first visit, appears once and expires
   assert.equal(state.catalog[0].amount,2500);
   assert.equal(state.eeg.roundup,undefined);
 });
+
+test('Netlify demo allows only the sandbox hosts and requires same-origin writes', async () => {
+  const alias = 'https://preview--awardmaxxing-eeg-nyu.netlify.app';
+  const main = 'https://awardmaxxing-eeg-nyu.netlify.app';
+  const env = { EEG_PREVIEW_ORIGIN:alias, WHOP_ENVIRONMENT:'sandbox' };
+  const store = { get:async () => null };
+  const read = (host, settings=env) => preview(new Request(host+'/billing/plans'), {env:settings,store});
+  for (const host of [main,alias]) {
+    const result = await read(host);
+    assert.equal(result.status,200);
+    assert.equal((await result.json()).active,false);
+    assert.match(result.headers.get('set-cookie'),/^__Host-eeg=/);
+  }
+  assert.equal((await read(main,{ ...env,WHOP_ENVIRONMENT:'live' })).status,404);
+  assert.equal((await read(main,{ ...env,EEG_PREVIEW_ORIGIN:'https://other.test' })).status,404);
+  assert.equal((await read(main+'.example.org')).status,404);
+  assert.equal((await preview(new Request(main+'/billing/checkout',{
+    method:'POST',headers:{origin:alias},body:'{}',
+  }),{env,store})).status,403);
+});

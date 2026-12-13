@@ -12,9 +12,9 @@ Local mode gives you a sample Pro profile and keeps bookmarks and receipts in me
 
 ## Try the hosted sandbox
 
-Start with [onboarding](https://preview--awardmaxxing-eeg-nyu.netlify.app/onboarding). Use fictional answers and an email address ending in `.test`. The [checkout page](https://preview--awardmaxxing-eeg-nyu.netlify.app/plans?onboarding=1) offers two one-time Whop sandbox plans, $9.99 for one week and $39.99 for four months. The weekly plan has been tested end to end.
+Start with [onboarding](https://awardmaxxing-eeg-nyu.netlify.app/onboarding). Use fictional answers. For [demo sign-in](https://awardmaxxing-eeg-nyu.netlify.app/login), enter `student@example.test` and select **Open preview inbox** to get your code. The [checkout page](https://awardmaxxing-eeg-nyu.netlify.app/plans?onboarding=1) offers two one-time Whop sandbox plans, $9.99 for one week and $39.99 for four months. The weekly plan has been tested end to end.
 
-Open the [dashboard](https://preview--awardmaxxing-eeg-nyu.netlify.app/dashboard) in the same browser profile. The sandbox uses a sample student. Production accounts, email, documents, and some account tools are unavailable.
+Open the [dashboard](https://awardmaxxing-eeg-nyu.netlify.app/dashboard) in the same browser profile. The sandbox uses a sample student. Production accounts, email, documents, and some account tools are unavailable.
 
 1. Find the $2,500 RevPart 2027 STEM Scholarship in **For you**. It stays visible through December 31, 2026, New York time.
 2. Allow pop-ups and select **Apply** with an active sandbox pass. String opens the sponsor form, goes offline, and fills 17 fields with fictional answers.
@@ -24,14 +24,14 @@ Wait at least ten seconds between rehearsals. Repeating a receipt request does n
 
 ## Check the scholarship source
 
-Discovery runs separately from the dashboard. Opening the [discovery page](https://preview--awardmaxxing-eeg-nyu.netlify.app/presenter#discover) with an active sandbox pass starts a live session that uses String and Netlify credits. External sites must be available.
+Discovery runs separately from the dashboard. Opening the [discovery page](https://awardmaxxing-eeg-nyu.netlify.app/presenter#discover) with an active sandbox pass starts a live session that uses String and Netlify credits. External sites must be available.
 
 String reads a public [College Prep Corner post](https://www.facebook.com/groups/464521053568028/posts/29183140804612670/) without signing in and follows the [RevPart link](https://revpart.com/scholarship/) if present. The demo uses a preselected post and scholarship. AI extracts the eligibility details and deadline, and the server compares the date with the sponsor’s text. Opening the dashboard never triggers this lookup.
 
 ## Configure the hosted preview
 
 - Build with Node.js 26, `npm ci`, and `node eeg/build.mjs`. Publish only `.data/eeg-public` as static content. Netlify Server handles the API and Netlify Blobs stores session data.
-- Set `EEG_PREVIEW_ORIGIN` to the exact preview origin on the dedicated `awardmaxxing-eeg-nyu` site. Enable Netlify AI Gateway.
+- Set `EEG_PREVIEW_ORIGIN` to `https://preview--awardmaxxing-eeg-nyu.netlify.app`. With Whop in sandbox mode, the main demo URL also works. Use the same hostname throughout a session because the browser keeps separate cookies for each host. Enable Netlify AI Gateway.
 - Set `STRING_API_KEY`, `WHOP_ENVIRONMENT=sandbox`, `WHOP_ACCOUNT_ID`, `WHOP_API_KEY`, and `WHOP_WEBHOOK_SECRET` on the server only.
 - Register the HTTPS callback at `/eeg/whop/webhook`. A signed `payment.succeeded` event must match the pending order, account, checkout, price, and currency. A redirect alone cannot unlock Pro.
 
