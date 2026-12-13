@@ -161,11 +161,14 @@ let model;
 const defaultSearchCountry = () => !model?.creatorMode && searchCountries.includes(model?.profile.country) ?
   model.profile.country : 'United States';
 function initialFilters() {
-  const state = scholarshipSearchFilters(new URLSearchParams(location.search), defaultSearchCountry());
+  const params = new URLSearchParams(location.search);
+  if (model?.eeg) return { ...defaultSearchFilters(defaultSearchCountry()), query: params.get('q')?.slice(0, 120) ?? '' };
+  const state = scholarshipSearchFilters(params, defaultSearchCountry());
   if (!calendarKey(state.date)) state.date = '';
   return state;
 }
 function searchPath() {
+  if (model?.eeg) return searchRoute + (filters.query ? '?' + new URLSearchParams({ q: filters.query }) : '');
   const params = scholarshipSearchParams(filters, { explicitCountry: !model?.creatorMode });
   if (model?.filming && filming()) {
     params.set('film', '1');
@@ -400,13 +403,14 @@ function sidebarNavigationItem(label, url, shape, count) {
 
 function sideBar() {
   const name = model.profile.name.split(' ')[0] || 'Profile';
-  const routes = model.creatorMode && !isDecemberRecording() ? [...navigation, creatorNavigation] : navigation;
-  const workspaces = model.creatorMode ? [] : [
+  const routes = model.eeg ? navigation.filter(([, url]) => url === '/dashboard' || url === searchRoute)
+    : model.creatorMode && !isDecemberRecording() ? [...navigation, creatorNavigation] : navigation;
+  const workspaces = model.creatorMode || model.eeg ? [] : [
     ['resumeBuilder', 'Résumé builder', resumeBuilderRoute, 'file'],
     ['essayLibrary', 'Essay library', essayLibraryRoute, 'reading'],
     ['aidPlanner', 'Financial Aid Planner', aidPlannerRoute, 'cash'],
   ].filter(([feature]) => studentToolAvailable(feature));
-  const count = matchAnalysis ? matchAnalysis.funding.direct.length + matchAnalysis.funding.collegePlans.length : matchedAwards(liveAwards()).length;
+  const count = model.eeg ? 0 : matchAnalysis ? matchAnalysis.funding.direct.length + matchAnalysis.funding.collegePlans.length : matchedAwards(liveAwards()).length;
   return `<aside class="sidebar" id="dashboardNavigation">
     <div class="sidebarTop">${link('/dashboard', '<img src="/mark.png" alt=""><span>AwardMaxxing</span>', 'brand')}
       <button type="button" class="menuButton sidebarClose" data-action="menu-close" aria-label="Close menu">${icon('menuClose', 19)}</button></div>
@@ -632,8 +636,8 @@ function card(award, {
   score: matchScore = null, collegePlan = award.prospective && matchFor(award).collegePlan, matchReasons,
   allowComparison = [searchRoute, matchesRoute].includes(section()), ...match
 } = {}, applyFirst = false) {
+  if (model.eeg) return previewCard(award);
   const submission = studentSubmissionFor(award.id);
-  const rehearsal = model.eeg?.awardId === award.id;
   const status = rehearsal ? '' : filming() && filmSubmission(award.id) ? 'Practice submitted' : submission?.practice ? (award.creatorRecording ? 'Application saved' : 'Submitted')
     : receiptFor(award.id) ? 'Submitted' : submission ? 'Recorded' : '';
   const meta = award.creatorRecording ? cardSource(award) : award.creatorSample ? cardActivityStats(award) :
@@ -649,7 +653,7 @@ function card(award, {
   const apply = closed && !status ? act('View scholarship', 'details', 'button outline', award.id)
     : act(icon(status ? 'check' : 'spark', 19) + (status || (automaticWithoutDeadline(award) ? 'View scholarship' :
       award.admissionConsideration ? 'Admission details' : 'Apply')),
-      rehearsal ? 'eeg-fill' : 'details', status ? 'button submitted' : 'button primary', award.id);
+      'details', status ? 'button submitted' : 'button primary', award.id);
   const bookmark = award.sourceUrl || award.creatorSample ? bookmarkButton(award) : '';
   if (filming()) return `<article class="awardCard featuredAwardCard">
     <h2>${act(escape(award.name), 'details', 'titleButton', award.id)}</h2>
@@ -1237,15 +1241,51 @@ window.addEventListener('message',async event => {
     const state = await api('/api/state');
     model.studentSubmissions = state.studentSubmissions;
     render();
-  } catch { notice('Refresh My applications to see the saved entry.'); }
+  } catch { notice('Refresh Home to see the saved entry.'); }
 });
+function previewAction(award) {
+  return award.id === model.eeg.awardId
+    ? act(icon('spark', 18) + 'Apply', 'eeg-fill', 'button primary', award.id)
+    : act('Details', 'details', 'button outline', award.id);
+}
+
+function previewCard(award) {
+  return `<article class="awardCard eegCard">
+    <div class="cardTitle">${act(escape(award.name), 'details', 'titleButton', award.id)}<strong>${awardAmount(award)}</strong></div>
+    ${award.description ? `<p class="summary">${escape(award.description)}</p>` : ''}
+    <div class="cardFooter"><div class="meta">${due(award)}</div>
+      <div class="cardActions">${bookmarkButton(award)}${previewAction(award)}</div>
+    </div>
+  </article>`;
+}
+
 function previewDetails(award) {
-  const listing = { ...award, status:'Scholarship', eligibility:[], amountLabel:awardAmountLabel(award),
-    path:award.sourceUrl, officialUrl:award.sourceUrl,
-    deadlineLabel:'Application deadline', directions:award.directions ||
-      'Check the sponsor’s requirements and application instructions before you apply.' };
-  const markup = listingReview(listing).replace('View public listing','View source');
-  openDialog(markup,'review');
+  const conditions = (award.conditions ?? []).map(text => `<li>${escape(text)}</li>`).join('');
+  const source = officialRulesUrl(award);
+  const action = award.id === model.eeg.awardId ? previewAction(award) : source
+    ? `<a class="button primary" href="${escape(source)}" target="_blank" rel="noopener noreferrer">Visit sponsor</a>` : '';
+  openDialog(`${featuredReviewHeader(award)}
+    <div class="modalBody reviewBody">
+      <p>${escape(award.description || '')}</p>
+      ${conditions ? `<section><h3>Eligibility</h3><ul>${conditions}</ul></section>` : ''}
+      ${award.directions ? `<section><h3>How to apply</h3><p>${escape(award.directions)}</p></section>` : ''}
+    </div>
+    <footer class="modalFooter">${bookmarkButton(award)}${action}</footer>`, 'review');
+}
+
+function previewClosing(awards) {
+  if (!awards.length) return '';
+  return `<section aria-label="Closing soon"><h2 class="railHeading">${icon('hour', 18)} Closing soon</h2>
+    <div class="panel railPreview">${awards.slice(0, 4).map(award => {
+      const date = dateOf(award.deadline);
+      return `<details class="eegDeadline">
+        <summary><time class="dateBadge" datetime="${escape(award.deadline)}">${date.toLocaleDateString('en-US', { month: 'short' }).toUpperCase()}<b>${date.getDate()}</b></time>
+          <b>${escape(award.name)}</b><span class="eegToggle"><span>View more</span><span>View less</span></span>
+        </summary>
+        <p>${escape(award.description || '')}</p>
+        <div class="cardTitle"><strong>${awardAmount(award)}</strong>${previewAction(award)}</div>
+      </details>`;
+    }).join('')}</div></section>`;
 }
 
 function home(entered) {
@@ -1267,21 +1307,21 @@ function home(entered) {
   const closing = currentAwards.filter(award => award.deadline).sort(compareDeadlines);
   const arrow = icon('arrow', 16);
   const recent = model.creatorMode ? homeRecentMatchList(matches) : '';
-  return `<div class="grid homeGrid"><section>
+  return `<div class="grid homeGrid${model.eeg ? ' eegHome' : ''}"><section>
     <h1 class="homeGreeting">${homeGreeting()}</h1>
     ${checklist ? `<div id="home-application-continuation">${continueApplicationCard()}</div>` + homeProfileCard(checklist) : ''}
     ${model.eeg ? '' : homeMatchOverview(matches.length, recent, entered && !reducedMotion.matches)}
     <section aria-labelledby="home-match-heading">
-      <div class="sectionHeading"><h2 id="home-match-heading">Your matches</h2>${matches.length ? link(matchesRoute, 'View all matches' + icon('arrow', 14), 'textLink') : ''}</div>
+      <div class="sectionHeading"><h2 id="home-match-heading">${model.eeg ? 'For you' : 'Your matches'}</h2>${!model.eeg && matches.length ? link(matchesRoute, 'View all matches' + icon('arrow', 14), 'textLink') : ''}</div>
       ${model.creatorMode || model.eeg ? `<div class="results">${matchCards(matches.slice(0, homeMatchLimit())) || '<p class="empty">Update your profile to see matching awards.</p>'}
         ${matches.length > homeMatchLimit() ? '<p id="homeMatchBoundary" class="searchBoundary">Loading more...</p>' : ''}</div>` : homeMatchPreview(matches)}
     </section>
   </section><aside class="homeRail">
-    ${link('/dashboard/discounts', '<span class="perkGraphic perkSeal" aria-hidden="true">%</span><span><b>Exclusive student discounts</b><small>$100k+ in student perks</small></span>' + arrow, 'perk gold')}
-    ${studentToolAvailable('aidPlanner') ? `<a href="${aidPlannerRoute}" class="perk aid"><span class="perkGraphic perkNotes" aria-hidden="true"><span>$</span><span>$</span><span>$</span></span><span><b>Financial Aid Planner</b><small>Track deadlines and compare aid offers</small></span>${arrow}</a>` : ''}
-    ${model.creatorMode || closing.length ? awardPreview('Closing soon', 'hour', closing,
+    ${model.eeg ? '' : link('/dashboard/discounts', '<span class="perkGraphic perkSeal" aria-hidden="true">%</span><span><b>Exclusive student discounts</b><small>$100k+ in student perks</small></span>' + arrow, 'perk gold')}
+    ${!model.eeg && studentToolAvailable('aidPlanner') ? `<a href="${aidPlannerRoute}" class="perk aid"><span class="perkGraphic perkNotes" aria-hidden="true"><span>$</span><span>$</span><span>$</span></span><span><b>Financial Aid Planner</b><small>Track deadlines and compare aid offers</small></span>${arrow}</a>` : ''}
+    ${model.eeg ? previewClosing(closing) : model.creatorMode || closing.length ? awardPreview('Closing soon', 'hour', closing,
       '/dashboard/search?view=calendar' + (model.creatorMode ? '' : '&fit=checked'), true) : ''}
-    <section aria-label="Recent activity"><h2 class="railHeading">${icon('clock', 18)} Recent activity</h2>${activity()}</section>
+    ${!model.eeg || model.studentSubmissions.length ? `<section aria-label="Recent activity"><h2 class="railHeading">${icon('clock', 18)} Recent activity</h2>${activity()}</section>` : ''}
     ${model.creatorMode || (currentAwards.length && !model.eeg) ? homeScholarshipsToExplore(currentAwards) : ''}
   </aside></div>`;
 }
@@ -1479,8 +1519,10 @@ function refreshSearch({ push = false, state = history.state } = {}) {
   }
   mountSearchList(awards);
   const count = document.querySelector('#search-count');
-  count.dataset.openCount = awards.length;
-  count.textContent = searchCount(awards);
+  if (count) {
+    count.dataset.openCount = awards.length;
+    count.textContent = searchCount(awards);
+  }
   refreshListingSearch();
   const clearSearch = document.querySelector('#clear-search-input');
   if (clearSearch) clearSearch.hidden = !filters.query;
@@ -1584,7 +1626,7 @@ async function fetchListingPage(request, cursor, button) {
 }
 
 function refreshListingSearch() {
-  if (filming()) {
+  if (model.eeg || filming()) {
     cancelListingSearch();
     return;
   }
@@ -1813,6 +1855,7 @@ function searchCount(awards) {
 }
 
 function searchResults(awards) {
+  if (model.eeg && !awards.length) return '<p class="empty" role="status">No scholarships found. Try a different search.</p>';
   if (filters.view === 'calendar') return calendar(awards);
   if (!awards.length) return `<section class="searchEmpty"><h2>No scholarships found</h2>
     <p>Try a different search or broaden your filters.</p>
@@ -1996,6 +2039,8 @@ function searchQueryBox() {
 }
 
 function search() {
+  if (model.eeg) return `<section class="narrow eegSearch"><h1>Scholarships</h1>
+    ${searchQueryBox()}<div id="searchResults" class="results">${searchResults(filteredAwards())}</div></section>`;
   const showCalendar = filters.view === 'calendar';
   const compact = compactSearch.matches;
   const awards = filteredAwards();
@@ -3587,6 +3632,10 @@ let renderedRoute;
 function render() {
   unmountDiscounts?.();
   unmountDiscounts = undefined;
+  if (model.eeg && [matchesRoute, swipeRoute, applicationsRoute, toolsRoute, resumeBuilderRoute,
+    essayLibraryRoute, aidPlannerRoute, aidRoute, counselorRoute, preparationRoute].includes(section())) {
+    history.replaceState(null, '', '/dashboard');
+  }
   const route = section();
   const entered = route !== renderedRoute;
   renderedRoute = route;
@@ -4273,7 +4322,7 @@ const reviewRequest = path => api(path, 'GET', undefined, AbortSignal.timeout(30
 const viewedAwards = new Set();
 
 function trackScholarshipView(award) {
-  if (model.creatorMode || !award.sourceUrl || award.providerName || award.discoveryStale ||
+  if (model.eeg || model.creatorMode || !award.sourceUrl || award.providerName || award.discoveryStale ||
       award.admissionConsideration || viewedAwards.has(award.id)) return;
   viewedAwards.add(award.id);
   void api('/api/awards/' + encodeURIComponent(award.id) + '/view', 'PUT', {}, AbortSignal.timeout(10_000))
@@ -5135,7 +5184,7 @@ document.addEventListener('click', async event => {
       !reviewEssayEditor.allowClose()) return;
   try {
     switch (action) {
-      case 'eeg-fill': openRehearsal(); break;
+      case 'eeg-fill': if (dialog.open) dialog.close(); openRehearsal(); break;
       case 'edit-scholarship-win': editScholarshipWin(value); break;
       case 'edit-student-submission': editStudentSubmission(value); break;
       case 'edit-external-application': editExternalApplication(value); break;

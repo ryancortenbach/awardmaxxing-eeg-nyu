@@ -28,6 +28,7 @@
     "facebook:test": "node --test facebook-collector/test.mjs facebook-collector/intake.test.mjs",
     "replica": "node reference-preview.mjs",
     "onboarding": "AWARD_PREVIEW_OWN_PUBLIC_PAGES=1 PORT=55240 node reference-preview.mjs",
+    "eeg:dashboard": "node eeg/build.mjs && node eeg/local.mjs",
     "eeg": "AWARD_PREVIEW_OWN_PUBLIC_PAGES=1 PORT=55241 EEG_CHECKOUT=local node reference-preview.mjs",
     "eeg:whop": "AWARD_PREVIEW_OWN_PUBLIC_PAGES=1 PORT=55242 EEG_CHECKOUT=whop node --env-file-if-exists=.env.eeg reference-preview.mjs",
     "eeg:discover": "node --env-file-if-exists=.env.eeg eeg/discovery.mjs"

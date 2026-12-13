@@ -1,12 +1,18 @@
 # AwardMaxxing EEG/Hack preview
 
+## Local recording
+
+Run `npm ci` and `npm run eeg:dashboard`, then open [Home](http://127.0.0.1:55246/dashboard). The local dashboard uses a sample Pro profile and in-memory bookmarks. Use **View more** in Closing soon to expand the deadline, or search under **Scholarships**. Click **Apply** on RevPart to review fictional answers and save a practice receipt. This local recording mode skips checkout and makes no requests to String or the sponsor. Restarting the server clears the practice session.
+
+## Hosted sandbox
+
 Open the [dashboard](https://preview--awardmaxxing-eeg-nyu.netlify.app/dashboard) in the Chrome profile used for the Whop test purchase. This is a separate Netlify site. The public home page, [onboarding](https://preview--awardmaxxing-eeg-nyu.netlify.app/onboarding), [paywall](https://preview--awardmaxxing-eeg-nyu.netlify.app/plans?onboarding=1) and dashboard use the website's templates, styles and assets. Use fictional profile answers and a .test email only. The hosted dashboard uses a sample student. Production accounts, mail, documents and many account tools are unavailable.
 
 ## Live walkthrough
 
-1. Open Home. The $2,500 RevPart 2027 STEM Scholarship is already in **Your matches** through December 31, 2026, New York time. Reloading keeps the card. There are no discovery shortcuts or presenter controls on Home.
+1. Open Home. The $2,500 RevPart 2027 STEM Scholarship is already in **For you** through December 31, 2026, New York time. Reloading keeps the card. There are no discovery shortcuts or presenter controls on Home.
 2. Click **Apply** on the card in a sandbox Pro session. Allow pop-ups for the preview. String opens the sponsor form, goes offline before data entry and fills 17 fields for a fictional student. It cannot submit to the sponsor.
-3. Click **Submit rehearsal** and show the test receipt. Choose **Return to dashboard**. The latest practice entry appears under **My applications** and does not count toward funding. Reopening **Apply** starts another rehearsal. Wait at least ten seconds between starts. Repeating the same receipt request does not create another entry.
+3. Click **Submit rehearsal** and show the test receipt. Choose **Return to dashboard**. The latest practice entry appears under **Recent activity** on Home and does not count toward funding. Reopening **Apply** starts another rehearsal. Wait at least ten seconds between starts. Repeating the same receipt request does not create another entry.
 
 ## Separate video footage
 

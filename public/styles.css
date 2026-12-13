@@ -1670,3 +1670,34 @@ body:has(#modal[data-variant=discount][open]){overflow:hidden}
 .savedDeadlineGroup { margin:20px 0; }
 .savedDeadlineGroup > h2 { margin:0 0 10px; font-size:17px; }
 .savedDeadlineNotice { display:grid; gap:4px; margin:0 0 6px; padding:10px 12px; border:1px solid #c8dcff; border-radius:10px; background:#eff5ff; color:#174680; font-size:13px; }
+
+/* EEG dashboard */
+.eegSearch { margin-inline: auto; }
+.eegSearch .searchBox { margin: 0 0 20px; }
+.eegCard .summary { margin-top: 12px; min-height: 0; color: var(--mid); }
+.eegCard .meta { color: var(--mid); }
+.eegCard .cardFooter { flex-wrap: wrap; }
+.eegCard .cardActions { margin-left: auto; }
+.eegDeadline + .eegDeadline { border-top: 1px solid var(--line); }
+.eegDeadline summary { cursor: pointer; display: flex; list-style: none; gap: 12px; align-items: center; padding: 16px 0; font-size: 14px; line-height: 1.45; }
+.eegDeadline summary::-webkit-details-marker { display: none; }
+.eegDeadline summary > b { overflow-wrap: anywhere; }
+.eegDeadline .dateBadge { color: #285487; background: #edf5ff; }
+.eegDeadline .dateBadge b { color: #1654a4; }
+.eegToggle { margin-left: auto; white-space: nowrap; color: #095dca; font-weight: 700; font-size: 13px; }
+.eegDeadline[open] .eegToggle span:first-child, .eegDeadline:not([open]) .eegToggle span:last-child { display: none; }
+.eegDeadline p { font-size: 14px; line-height: 1.55; color: var(--mid); }
+.eegDeadline .cardTitle { align-items: center; margin: 14px 0; }
+@media (max-width:1023px) {
+  .eegSearch > h1 { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+}
+@media (max-width:540px) {
+  .eegCard .cardTitle { flex-wrap: wrap; gap: 8px; }
+  .eegCard .cardTitle strong { max-width: 100%; }
+}
+.eegHome .sectionHeading { margin: 0 0 12px; min-height: 26px; }
+.eegHome .summary { display: block; }
+@media (min-width:1024px) {
+  .eegHome .homeGreeting { margin-bottom: 32px; }
+  .eegHome .homeRail { margin-top: 62px; }
+}
