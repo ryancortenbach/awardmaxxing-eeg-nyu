@@ -1,0 +1,50 @@
+[
+  {
+    "@type": "Question",
+    "name": "Is the AI scholarship essay writer free?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can start a profile and see your matches for free. Drafting is available for supported awards where the sponsor allows it. See plans and prices."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Can't I just use ChatGPT to write my scholarship essay?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A general chatbot can help brainstorm. AwardMaxxing can reuse the experiences and writing samples you save in your profile, keep drafts organized by application, and help you check the sponsor’s own prompt and word limit."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Will the essays sound like AI, or like me?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Import a PDF or text file, or paste an excerpt, to save a writing sample. Choose the sample when you want a draft to use it for tone. Review and edit the draft before submitting."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Is it allowed to use AI for scholarship essays?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sponsors set their own rules. If independent writing is required or AI assistance is prohibited, write the essay yourself. Always check the published policy."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Which scholarships does it work for?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use drafting for supported scholarships with a published prompt and rules that allow help. Your workspace also lets you write and save your own answers for forms you submit yourself."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Do I have to start the essay from scratch?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Where supported, you can start from a draft based on your profile and the prompt. You can also paste work you already wrote or use the essay word counter to review your own draft."
+    }
+  }
+]

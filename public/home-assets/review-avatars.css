@@ -1,0 +1,28 @@
+.review-avatar {
+  display: block;
+  overflow: hidden;
+}
+
+.review-avatar-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Keep faces readable in small avatars without changing the card geometry. */
+[data-review-photo="ben-t"] {
+  transform: scale(2.3) translate(-3%, 3%);
+}
+
+[data-review-photo="sophia-ram"] {
+  transform: scale(2.7) translate(3%, 3%);
+}
+
+[data-review-photo="mariahchen"] {
+  transform: scale(1.7) translate(3%, 18%);
+}
+
+[data-review-photo="maya-patel"] {
+  transform: scale(2) translate(-2%, 9%);
+}

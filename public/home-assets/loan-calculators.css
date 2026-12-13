@@ -1,0 +1,149 @@
+.loan-calculator {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 20px;
+  margin-top: 32px;
+  color: #13233f;
+}
+.loan-panel {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #e9edf3;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 4px 14px #14285008;
+}
+.loan-fields { display: grid; gap: 16px; }
+.loan-field-pair { display: grid; gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.loan-field { display: grid; min-width: 0; gap: 6px; align-content: start; }
+.loan-field > span:first-child,.loan-caption {
+  color: #657389;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 18px;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.loan-input { display: block; position: relative; min-width: 0; }
+.loan-input input {
+  width: 100%;
+  height: 44px;
+  padding: 10px 16px;
+  border: 1.5px solid #dfe5ee;
+  border-radius: 14px;
+  background: #fff;
+  color: #13233f;
+  box-shadow: 0 3px 9px #1428500a;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 21px;
+}
+.loan-input input::placeholder { color: #657389; }
+.loan-input input:focus-visible,.loan-promo a:focus-visible { outline: 2px solid #75aeff; outline-offset: 2px; }
+.loan-input input[aria-invalid="true"] { border-color: #b33c39; }
+.loan-money input { padding-inline-start: 32px; }
+.loan-money > span {
+  position: absolute;
+  top: 11px;
+  left: 16px;
+  color: #657389;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 700;
+  pointer-events: none;
+}
+.loan-help,.loan-terms { color: #657389; font-size: 12px; line-height: 1.55; font-weight: 600; }
+.loan-help { margin-top: 6px; line-height: 18px; }
+.loan-summary { display: grid; gap: 16px; min-width: 0; }
+.loan-result { text-align: center; }
+.loan-caption { letter-spacing: .08em; }
+.loan-total {
+  display: block;
+  margin-top: 6px;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -.03em;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.loan-message { margin-top: 8px; color: #526177; font-size: 14px; line-height: 21px; font-weight: 600; }
+.loan-breakdown { margin-top: 14px; border-top: 1px solid #e9edf3; padding-top: 14px; text-align: left; }
+.loan-breakdown dl { display: grid; gap: 8px; margin: 0; }
+.loan-breakdown dl div { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 14px; line-height: 21px; }
+.loan-breakdown dt { color: #526177; font-weight: 600; }
+.loan-breakdown dd { flex: none; margin: 0; font-weight: 800; font-variant-numeric: tabular-nums; text-align: right; }
+.loan-breakdown .loan-saving dd { color: #10763b; }
+.loan-breakdown .loan-rule { border-top: 1px solid #e9edf3; padding-top: 8px; }
+.loan-callout {
+  margin-top: 8px;
+  padding: 10px 12px;
+  border-radius: 11px;
+  background: #e7f6ec;
+  color: #146a39;
+  font-size: 12px;
+  line-height: 1.45;
+  font-weight: 700;
+}
+.loan-terms { padding-inline: 4px; }
+.loan-promo {
+  padding: 20px;
+  border: 1px dashed #a9cafa;
+  border-radius: 18px;
+  background: #f3f7ff;
+  animation: loan-promo-in .3s ease-out both;
+}
+.loan-promo[hidden] { display: none; }
+.loan-promo h2 { font-size: 14px; font-weight: 800; line-height: 1.3; }
+.loan-promo p { margin-top: 6px; color: #526177; font-size: 12px; font-weight: 600; line-height: 1.5; }
+.loan-promo a {
+  display: flex;
+  justify-content: center;
+  margin-top: 14px;
+  padding: 9px 16px;
+  border-radius: 11px;
+  background: #0b60da;
+  color: #fff;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 700;
+}
+.loan-promo a:hover { background: #0954c2; }
+@keyframes loan-promo-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 639px) { .loan-fields { padding: 16px; } }
+@media (min-width: 1024px) { .loan-calculator { grid-template-columns: minmax(0, 1fr) 296px; } }
+@media (prefers-reduced-motion: reduce) { .loan-promo { animation: none; } }
+
+.degree-school {
+  position: relative;
+  min-width: 0;
+  height: 44px;
+  padding: 10px 32px 10px 16px;
+  border: 1.5px solid #dfe5ee;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 3px 9px #1428500a;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+  cursor: pointer;
+}
+.degree-school span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.degree-school::after {
+  content: "";
+  position: absolute;
+  top: calc(50% - 5px);
+  right: 15px;
+  width: 7px;
+  height: 7px;
+  border: solid #8391a8;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.degree-school:focus-visible { outline: 2px solid #75aeff; outline-offset: 2px; }
+@media (max-width: 639px) { .degree-school-row { grid-template-columns: minmax(0, 1fr); } }

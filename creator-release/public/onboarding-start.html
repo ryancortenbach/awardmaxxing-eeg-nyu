@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Get Started | AwardMaxxing</title>
+  <meta name="description" content="Build your scholarship profile in minutes. AwardMaxxing matches you with scholarships you qualify for and helps you draft your applications.">
+  <link rel="canonical" href="{{canonical}}">
+  {{socialMetadata}}
+  <script type="application/ld+json">{{siteIdentity}}</script>
+  <link rel="icon" href="/favicon.ico?v=2">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/account-entry.css">
+  <link rel="stylesheet" href="/onboarding-intro.css">
+  <link rel="stylesheet" href="/reference-email-code.css">
+  <link rel="stylesheet" href="/reference-onboarding.css">
+  <link rel="stylesheet" href="/in-depth-profile.css">
+</head>
+<body>
+  <main id="account-entry" class="onboarding-intro"{{continue}}{{onboardingAnalytics}}>
+    <div class="onboarding-intro-screen">
+      <header class="onboarding-intro-header">
+        <button type="button" class="onboarding-method-back" data-onboarding-method-back inert>
+          <svg aria-hidden="true" width="8" height="14" viewBox="0 0 9 15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1L2 7.5L8 14"/></svg>
+          Back
+        </button>
+        <div class="onb-progress-block">
+          <div class="onb-meter onboarding-intro-meter" aria-hidden="true"><span class="onb-meter-fill"></span></div>
+          <span class="onb-progress-time">
+            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>~3 min</span>
+          </span>
+        </div>
+      </header>
+      <div class="onboarding-intro-stage">
+        <div class="onboarding-intro-panel" data-intro-panel>
+          <section class="onboarding-intro-content" aria-labelledby="onboarding-intro-title">
+            <div class="onboarding-intro-story">
+              <p class="onboarding-intro-kicker"><span>Did</span> <span>You</span> <span>Know?</span></p>
+              <h1 id="onboarding-intro-title">Most scholarship money goes <span>unclaimed</span></h1>
+              <div class="onboarding-intro-art" aria-hidden="true">
+                <div class="onboarding-intro-stack">
+                  <div class="onboarding-bill"><span>$5,000</span><b>$</b><span>$5,000</span></div>
+                  <div class="onboarding-bill"><span>$2,500</span><b>$</b><span>$2,500</span></div>
+                  <div class="onboarding-bill"><span>$10,000</span><b>$</b><span>$10,000</span></div>
+                  <div class="onboarding-bill"><span>$7,500</span><b>$</b><span>$7,500</span></div>
+                  <div class="onboarding-bill"><span>$3,000</span><b>$</b><span>$3,000</span></div>
+                  <div class="onboarding-intro-stamp">UNCLAIMED</div>
+                </div>
+              </div>
+              <p class="onboarding-intro-total"><span data-intro-amount aria-hidden="true">$80,000,000</span><span class="onboarding-intro-visually-hidden">$80,000,000</span></p>
+              <p class="onboarding-intro-caption">in scholarship money goes unclaimed every year.</p>
+            </div>
+          </section>
+          <div class="onboarding-intro-footer onboarding-intro-primary">
+            <p class="onboarding-intro-error" role="alert"></p>
+            <div class="onboarding-intro-actions">
+              <button type="button" data-onboarding-start aria-controls="onboarding-method" disabled>
+                <span>See what I qualify for</span>
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.25 9H2.75m8.25-4.25L15.25 9 11 13.25"/></svg>
+              </button>
+              <button type="button" data-onboarding-import aria-haspopup="dialog" disabled>Continue with AI</button>
+            </div>
+          </div>
+        </div>
+        <div class="onboarding-intro-panel" data-method-panel hidden>
+          <section class="onboarding-method onb-geo-early" id="onboarding-method" aria-labelledby="onboarding-method-title">
+            <div class="onb-content">
+              <header class="onboarding-method-heading">
+                <h1 id="onboarding-method-title" tabindex="-1">How would you like to get started?</h1>
+              </header>
+              <div class="onb-options">
+                <button type="button" data-onboarding-manual disabled>
+                  <span class="onb-choice-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 18 18"><use href="/onboarding-choice-icons.svg#setup-manual"/></svg></span>
+                  <span><strong>Answer questions manually</strong><small>Fill out your scholarship profile one question at a time.</small></span>
+                </button>
+                <button type="button" data-onboarding-import aria-haspopup="dialog" disabled>
+                  <span class="onb-choice-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 18 18"><use href="/onboarding-choice-icons.svg#setup-ai"/></svg></span>
+                  <span><strong>Ask your AI</strong><small>Use ChatGPT, Claude, or Gemini to fill in details you already shared.</small></span>
+                </button>
+              </div>
+              <p class="onboarding-intro-error" role="alert"></p>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+    <footer class="onboarding-intro-footer onboarding-intro-options" aria-label="Other ways to get started">
+      <button type="button" aria-describedby="quick-setup-summary" class="onboarding-intro-depth" data-onboarding-quick disabled>Start quick setup</button>
+      <p id="quick-setup-summary" class="onboarding-depth-summary">Answer the basics and get to your matches sooner.</p>
+      <button type="button" aria-describedby="in-depth-setup-summary" class="onboarding-intro-depth" data-onboarding-depth disabled>Choose in-depth setup</button>
+      <p id="in-depth-setup-summary" class="onboarding-depth-summary">Go deeper on eligibility and save stories for future applications.</p>
+      <a href="/login">I already have an account</a>
+    </footer>
+    <p class="onboarding-intro-loading" role="status">Restoring your progress…</p>
+  </main>
+  <script type="module" src="/account-entry.mjs"></script>
+</body>
+</html>

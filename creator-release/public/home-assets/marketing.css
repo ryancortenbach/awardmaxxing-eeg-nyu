@@ -1,0 +1,243 @@
+.marketing-style-1 { color:transparent }
+.marketing-style-2 { color:var(--red) }
+.marketing-style-3 { display:flex;flex-direction:column;gap:-1px }
+.marketing-style-4 { z-index:3;transform:scale(1);transform-origin:bottom center;margin-top:0 }
+.marketing-style-5 { z-index:2;transform:scale(0.95);transform-origin:bottom center;margin-top:-20px }
+.marketing-style-6 { z-index:1;transform:scale(0.88);transform-origin:bottom center;margin-top:-32px }
+
+.marketing-essay-preview {
+  container-type: inline-size;
+  overflow: hidden;
+  color: var(--ink);
+  text-align: left;
+}
+
+.marketing-essay-window {
+  display: flex;
+  flex-direction: column;
+  aspect-ratio: 2658 / 1270;
+  overflow: hidden;
+  border: 1px solid #e4e6eb;
+  border-radius: 2cqw 2cqw 0 0;
+  background: white;
+}
+
+.marketing-essay-bar {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: 0 0 4.34cqw;
+  border-bottom: 1px solid #eef0f3;
+  background: #f5f6f8;
+}
+
+.marketing-essay-dots {
+  position: absolute;
+  inset-inline-start: 1.8cqw;
+  display: flex;
+  gap: .7cqw;
+}
+
+.marketing-essay-dots i {
+  width: 1.1cqw;
+  height: 1.1cqw;
+  border-radius: 50%;
+  background: #ff6260;
+}
+
+.marketing-essay-dots i:nth-child(2) { background: #ffbd2e; }
+.marketing-essay-dots i:nth-child(3) { background: #27cb4d; }
+
+.marketing-essay-domain {
+  color: #8f9db1;
+  font-size: 1.25cqw;
+  font-weight: 550;
+}
+
+.marketing-essay-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 2.55fr) minmax(0, 1fr);
+  flex: 1;
+  min-height: 0;
+}
+
+.marketing-essay-main {
+  min-width: 0;
+  padding: 3.8cqw 3.7cqw 0;
+}
+
+.marketing-essay-award,
+.marketing-essay-prompt,
+.marketing-essay-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.marketing-essay-award { gap: 1.35cqw; }
+
+.marketing-essay-award img {
+  width: 4.4cqw;
+  height: 4.4cqw;
+  padding: .45cqw;
+  border: 1px solid #edf0f4;
+  border-radius: 1.25cqw;
+  box-shadow: 0 .2cqw .35cqw #1428500a;
+}
+
+.marketing-essay-award-title {
+  display: grid;
+  flex: 1;
+  gap: .5cqw;
+  color: #64748a;
+  font-size: 1.35cqw;
+  font-weight: 650;
+}
+
+.marketing-essay-award-title strong { color: var(--ink); font-size: 2cqw; line-height: 1.1; }
+.marketing-essay-award-title em { margin-inline-start: .6cqw; color: #bc7114; font-style: normal; }
+.marketing-essay-amount { font-size: 3.3cqw; font-weight: 800; line-height: 1.1; }
+
+.marketing-essay-prompt {
+  align-items: flex-end;
+  gap: 1cqw;
+  margin-block: 3.35cqw 1.85cqw;
+}
+
+.marketing-essay-prompt small,
+.marketing-essay-sources small {
+  display: block;
+  margin-bottom: .65cqw;
+  color: #8f9db1;
+  font-size: 1.2cqw;
+  font-weight: 750;
+  text-transform: uppercase;
+}
+
+.marketing-essay-prompt strong { font-size: 1.65cqw; line-height: 1.25; }
+
+.marketing-essay-action {
+  display: inline-flex;
+  align-items: center;
+  gap: .7cqw;
+  padding: .85cqw 1.65cqw;
+  border-radius: 1.2cqw;
+  color: white;
+  background: #087ff3;
+  box-shadow: 0 .6cqw 1.25cqw #087ff32b;
+  font-size: 1.65cqw;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.marketing-essay-editor {
+  overflow: hidden;
+  border: 1px solid #ebedf1;
+  border-radius: 1.6cqw 1.6cqw 0 0;
+}
+
+.marketing-essay-toolbar {
+  padding: 1.15cqw 1.8cqw;
+  border-bottom: 1px solid #ebedf1;
+  color: #8f9db1;
+  background: #f7f8fa;
+  font-size: 1.24cqw;
+  font-weight: 700;
+}
+
+.marketing-essay-toolbar > :first-child { color: #bec8d5; word-spacing: .45cqw; }
+.marketing-essay-text { padding: 2.3cqw; color: #354255; font-size: 1.6cqw; line-height: 1.7; }
+.marketing-essay-text p + p { margin-top: 1.4cqw; }
+
+.marketing-essay-caret {
+  display: inline-block;
+  width: .2cqw;
+  height: 1.7cqw;
+  margin-inline-start: .27cqw;
+  border-radius: 2px;
+  background: #087ff3;
+  vertical-align: -.25cqw;
+}
+
+.marketing-essay-sidebar {
+  min-width: 0;
+  padding: 3.1cqw 2.68cqw;
+  border-inline-start: 1px solid #ebedf1;
+  background: #f8f9fb;
+  font-size: 1.44cqw;
+  font-weight: 750;
+}
+
+.marketing-essay-steps li {
+  position: relative;
+  min-height: 4.95cqw;
+  padding: .35cqw 0 0 4.1cqw;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+.marketing-essay-steps li::before {
+  position: absolute;
+  inset: 0 auto auto 0;
+  display: grid;
+  place-items: center;
+  width: 2.72cqw;
+  height: 2.72cqw;
+  border-radius: 50%;
+  color: white;
+  background: #20c266;
+  content: '✓';
+}
+
+.marketing-essay-steps li:not(:last-child)::after {
+  position: absolute;
+  inset: 2.72cqw auto auto 1.25cqw;
+  width: .22cqw;
+  height: 2.25cqw;
+  background: #20c266;
+  content: '';
+}
+
+.marketing-essay-steps .marketing-essay-current { color: #087ff3; }
+.marketing-essay-steps .marketing-essay-current::before { background: #087ff3; content: '●'; }
+.marketing-essay-steps .marketing-essay-current::after { background: #087ff3; }
+.marketing-essay-steps .marketing-essay-pending { color: #8f9db1; }
+.marketing-essay-steps .marketing-essay-pending::before {
+  border: .2cqw dashed #cdd3dc;
+  color: #cdd3dc;
+  background: none;
+  content: '•';
+}
+
+.marketing-essay-sources {
+  display: grid;
+  gap: .45cqw;
+  padding: 1.45cqw 1.55cqw;
+  border-radius: 1.45cqw;
+  background: white;
+  box-shadow: 0 .26cqw .6cqw #14285006;
+  font-size: 1.3cqw;
+}
+
+.marketing-essay-sources small { margin-bottom: 0; }
+.marketing-essay-sources span { display: flex; align-items: center; gap: .8cqw; }
+.marketing-essay-sources img { width: 1.8cqw; height: 1.8cqw; object-fit: contain; }
+
+main a[href^="mailto:"] {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 375px) {
+  main > section:first-child a[href="/onboarding"] {
+    display: inline-block;
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+
+  main > section:first-child a[href="/onboarding"] svg {
+    display: inline-block;
+    margin-inline-start: .25rem;
+    vertical-align: middle;
+  }
+}

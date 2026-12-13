@@ -1,0 +1,14 @@
+[build]
+  command = "node eeg/build.mjs"
+  publish = ".data/eeg-public"
+
+[build.environment]
+  NODE_VERSION = "26"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Referrer-Policy = "no-referrer"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"

@@ -1,0 +1,738 @@
+{
+  "open-us-american-welding-society-scholarships": {
+    "path": "aws-welder-training-scholarship-766509b3df",
+    "source": "https://www.aws.org/career-resources/students/scholarships/welder-training-scholarship/"
+  },
+  "hw-power-of-listening": {
+    "path": "power-of-listening-scholarship-719781c5a2",
+    "source": "https://hermanwells.com/power-of-listening-scholarship/"
+  },
+  "bck-tuition-scholarship": {
+    "path": "brook-church-koegel-scholarship",
+    "source": "https://brookchurchkoegelscholarship.com/apply/"
+  },
+  "jrr-first-generation": {
+    "path": "john-ramirez-jr-first-generation-scholarship",
+    "source": "https://johnramirezjrscholarship.com/john-ramirez-jr-scholarship/"
+  },
+  "zipit-future-connectivity": {
+    "path": "zipit-future-of-connectivity-essay-scholarship-18f13187a4",
+    "source": "https://www.zipitwireless.com/scholarship"
+  },
+  "ovc-justice-in-family-law": {
+    "path": "justice-in-family-law-scholarship-36186ca44b",
+    "source": "https://www.skuroslaw.com/family-law-scholarship"
+  },
+  "ovc-saving-smiles": {
+    "path": "saving-smiles-scholarship",
+    "source": "https://www.alexdentalart.com/scholarship"
+  },
+  "ovc-committing-to-justice": {
+    "path": "committing-to-justice-scholarship",
+    "source": "https://www.fightsforright.com/scholarship"
+  },
+  "ovc-dreams-without-borders": {
+    "path": "dreams-without-borders-scholarship",
+    "source": "https://www.immigrationabogado.com/scholarship"
+  },
+  "ovc-lawyers-of-tomorrow": {
+    "path": "lawyers-of-tomorrow-scholarship",
+    "source": "https://www.diquattrolawoffices.com/scholarship"
+  },
+  "ovc-16d0f17499514ce0": {
+    "path": "next-generation-of-public-service-scholarship",
+    "source": "https://www.silvermanthompson.com/scholarships/public-service-scholarship"
+  },
+  "ovc-7ae9b682c94ba78f": {
+    "path": "road-to-recovery-scholarship",
+    "source": "https://www.southernmarylandlawfirm.com/scholarship"
+  },
+  "ovc-6d26becd834145a4": {
+    "path": "shapers-of-society-scholarship",
+    "source": "https://www.mdcriminaldefenselawyer.com/scholarship"
+  },
+  "ovc-d3f276479690ee92": {
+    "path": "jewish-heritage-scholarship-797bb78d74",
+    "source": "https://www.dgalawfirm.com/scholarship"
+  },
+  "ovc-ccf878f8dc4a1646": {
+    "path": "engineering-excellence-scholarship",
+    "source": "https://www.rossoservice.com/scholarship"
+  },
+  "ovc-fafdfb84b8c3f3cc": {
+    "path": "parent-pathways-scholarship",
+    "source": "https://www.castellanolawfirm.com/scholarship"
+  },
+  "ovc-588eab28ef12635b": {
+    "path": "emerging-entrepreneurs-scholarship",
+    "source": "https://www.tremontsheldon.com/scholarship"
+  },
+  "ovc-225468faed55edb0": {
+    "path": "defenders-of-justice-scholarship",
+    "source": "https://www.strolenylaw.com/scholarship"
+  },
+  "ovc-2d9c773fc87089ca": {
+    "path": "first-in-family-scholarship",
+    "source": "https://www.shevlinsmith.com/scholarship"
+  },
+  "ovc-b6b0a5db25046f3f": {
+    "path": "fawell-fawell-out-of-state-student-scholarship",
+    "source": "https://www.fawelllaw.com/scholarship"
+  },
+  "ovc-9e185f9be8723cec": {
+    "path": "empowering-families-scholarship",
+    "source": "https://www.fortworth-civil-attorney.com/scholarship"
+  },
+  "ovc-55997290edbc86b9": {
+    "path": "hope-for-humanity-scholarship",
+    "source": "https://www.estevezlawfirm.com/scholarship"
+  },
+  "ovc-22b746fbaa85d4f5": {
+    "path": "drive-sober-scholarship",
+    "source": "https://www.jgmarkslaw.com/scholarship"
+  },
+  "ovc-00036620c75665da": {
+    "path": "young-legal-professionals-scholarship",
+    "source": "https://www.karifawcettlaw.com/scholarship"
+  },
+  "ovc-d5a8311880e99436": {
+    "path": "first-steps-scholarship",
+    "source": "https://www.valorinjurylaw.com/scholarship"
+  },
+  "dar-1232": {
+    "path": "dar-caroline-e-holt-nursing-scholarship",
+    "source": "https://dar.academicworks.com/opportunities/1232"
+  },
+  "dar-1234": {
+    "path": "dar-dr-aura-lee-a-and-james-hobbs-pittenger-american-history-scholarship",
+    "source": "https://dar.academicworks.com/opportunities/1234"
+  },
+  "dar-1213": {
+    "path": "irene-and-daisy-macgregor-memorial-scholarship-90dadb80be",
+    "source": "https://dar.academicworks.com/opportunities/1213"
+  },
+  "dar-1198": {
+    "path": "leslie-andree-hanna-medical-scholarship-6d70e2beed",
+    "source": "https://dar.academicworks.com/opportunities/1198"
+  },
+  "dar-1203": {
+    "path": "mary-elizabeth-lockwood-beneventi-mba-scholarship-6eb45e9a69",
+    "source": "https://dar.academicworks.com/opportunities/1203"
+  },
+  "dar-1201": {
+    "path": "mildred-nutting-nursing-scholarship-01591f0fcd",
+    "source": "https://dar.academicworks.com/opportunities/1201"
+  },
+  "dar-1212": {
+    "path": "nellie-love-butcher-music-scholarship-353bccf10e",
+    "source": "https://dar.academicworks.com/opportunities/1212"
+  },
+  "dar-1235": {
+    "path": "william-robert-findley-graduate-chemistry-scholarship-44e56f594c",
+    "source": "https://dar.academicworks.com/opportunities/1235"
+  },
+  "amazon-future-engineer-2027": {
+    "path": "amazon-future-engineer-scholarship-0e53478ba5",
+    "source": "https://scholarshipamerica.org/scholarship/amazonfutureengineer/"
+  },
+  "noaa-hollings-2027": {
+    "path": "ernest-f-hollings-undergraduate-scholarship-926b5f2c7d",
+    "source": "https://www.noaa.gov/office-education/undergraduate-scholarships"
+  },
+  "invested-success-2027": {
+    "path": "invested-success-scholarship",
+    "source": "https://www.cicf.org/scholarships/"
+  },
+  "sallie-no-essay-november-2026": {
+    "path": "sallie-mae-2-000-no-essay-scholarship",
+    "source": "https://www.sallie.com/scholarships/no-essay"
+  },
+  "ca-ucalgary-richard-and-lois-haskayne-legacy-scholarship": {
+    "path": "richard-and-lois-haskayne-legacy-scholarship",
+    "source": "https://www.ucalgary.ca/registrar/awards/richard-and-lois-haskayne-legacy-scholarship"
+  },
+  "ca-ucalgary-seymour-schulich-academic-excellence-entrance-scholarship-students-outside-calgary-area": {
+    "path": "seymour-schulich-academic-excellence-entrance-scholarship-for-students-outside-the-calgary-area",
+    "source": "https://www.ucalgary.ca/registrar/awards/seymour-schulich-academic-excellence-entrance-scholarship-students-outside-calgary-area"
+  },
+  "ca-ucalgary-seymour-schulich-community-serviceentrepreneurial-entrance-award-calgary-area-residents": {
+    "path": "seymour-schulich-community-service-entrepreneurial-entrance-award-for-calgary-area-residents-28648e8504",
+    "source": "https://www.ucalgary.ca/registrar/awards/seymour-schulich-community-serviceentrepreneurial-entrance-award-calgary-area-residents"
+  },
+  "ca-ucalgary-kennedy-scholars-academic-excellence-scholarship-calgary": {
+    "path": "kennedy-scholars-academic-excellence-scholarship-calgary-0650376731",
+    "source": "https://www.ucalgary.ca/registrar/awards/kennedy-scholars-academic-excellence-scholarship-calgary"
+  },
+  "ca-ucalgary-kennedy-scholars-academic-excellence-scholarship-outside-calgary": {
+    "path": "kennedy-scholars-academic-excellence-scholarship-outside-of-calgary",
+    "source": "https://www.ucalgary.ca/registrar/awards/kennedy-scholars-academic-excellence-scholarship-outside-calgary"
+  },
+  "ca-ucalgary-university-calgary-international-entrance-scholarship": {
+    "path": "university-of-calgary-international-entrance-scholarship",
+    "source": "https://www.ucalgary.ca/registrar/awards/university-calgary-international-entrance-scholarship"
+  },
+  "ca-ucalgary-viscount-bennett-entrance-scholarship": {
+    "path": "viscount-bennett-entrance-scholarship",
+    "source": "https://www.ucalgary.ca/registrar/awards/viscount-bennett-entrance-scholarship"
+  },
+  "ca-ucalgary-gerald-roberts-mortimer-and-victor-emanuel-mortimer-entrance-bursary": {
+    "path": "gerald-roberts-mortimer-and-victor-emanuel-mortimer-entrance-bursary",
+    "source": "https://www.ucalgary.ca/registrar/awards/gerald-roberts-mortimer-and-victor-emanuel-mortimer-entrance-bursary"
+  },
+  "ca-ucalgary-gerald-roberts-mortimer-and-victor-emanuel-mortimer-entrance-scholarship": {
+    "path": "gerald-roberts-mortimer-and-victor-emanuel-mortimer-entrance-scholarship",
+    "source": "https://www.ucalgary.ca/registrar/awards/gerald-roberts-mortimer-and-victor-emanuel-mortimer-entrance-scholarship"
+  },
+  "ca-ucalgary-ec-ted-eddy-alumni-entrance-scholarship": {
+    "path": "e-c-ted-eddy-alumni-entrance-scholarship",
+    "source": "https://www.ucalgary.ca/registrar/awards/ec-ted-eddy-alumni-entrance-scholarship"
+  },
+  "ca-ucalgary-denise-lindsay-gerwing-memorial-entrance-bursary": {
+    "path": "denise-lindsay-gerwing-memorial-entrance-bursary",
+    "source": "https://www.ucalgary.ca/registrar/awards/denise-lindsay-gerwing-memorial-entrance-bursary"
+  },
+  "ca-ucalgary-frank-speakman-memorial-entrance-bursary-english": {
+    "path": "frank-speakman-memorial-entrance-bursary-in-english",
+    "source": "https://www.ucalgary.ca/registrar/awards/frank-speakman-memorial-entrance-bursary-english"
+  },
+  "kitchen-cabinet-kings-entrepreneur-2026": {
+    "path": "2026-kitchen-cabinet-kings-entrepreneur-scholarship",
+    "source": "https://kitchencabinetkings.com/scholarship"
+  },
+  "lagrant-undergraduate-2027": {
+    "path": "lagrant-foundation-undergraduate-scholarship-2d5b838678",
+    "source": "https://lagrantfoundation.org/scholarship-application-process/"
+  },
+  "lagrant-graduate-2027": {
+    "path": "lagrant-foundation-graduate-scholarship-12c00b8aed",
+    "source": "https://lagrantfoundation.org/scholarship-application-process/"
+  },
+  "elks-national-foundation-legacy-2027": {
+    "path": "elks-national-foundation-legacy-awards",
+    "source": "https://hq.elks.org/scholars/scholarships/legacy.cfm"
+  },
+  "burress-underdog-spring-2027": {
+    "path": "burress-injury-law-underdog-scholarship-960b3d1cf1",
+    "source": "https://www.mytexasfirm.com/scholarship"
+  },
+  "space-to-succeed-fall-2026": {
+    "path": "the-space-to-succeed-scholarship-ddb1f248fa",
+    "source": "https://thestoragecenter.com/self-storage/scholarship/"
+  },
+  "scholarships360-outstanding-undergraduate-2026": {
+    "path": "outstanding-undergraduate-essay-scholarship",
+    "source": "https://scholarships360.org/scholarships/search/outstanding-undergraduate-college-scholarship/"
+  },
+  "boston-university-presidential-scholarship-fall-2027": {
+    "path": "boston-university-presidential-scholarship-539db21b06",
+    "source": "https://www.bu.edu/admissions/tuition-aid/scholarships-financial-aid/first-year-merit/presidential/"
+  },
+  "heart-warrior-achievement-2027": {
+    "path": "heart-warrior-achievement-scholarship-96a08f061a",
+    "source": "https://heartwarriorscholarship.org/eligibility"
+  },
+  "ronranglee-literary-2026": {
+    "path": "ronranglee-literary-scholarship",
+    "source": "https://bold.org/scholarships/ronran-glee-literary-scholarship/"
+  },
+  "baloo-dream-builder-2026": {
+    "path": "baloo-living-dream-builder-grant",
+    "source": "https://balooliving.com/pages/scholarship"
+  },
+  "npva-aaliyah-lee-2026": {
+    "path": "aaliyah-lee-scholarship",
+    "source": "https://www.parent-volunteer.org/scholarships/"
+  },
+  "florida-elks-valentine-bates-hope-2027": {
+    "path": "c-valentine-bates-memorial-hope-scholarship",
+    "source": "https://www.floridaelks.org/hope-scholarship"
+  },
+  "york-county-conservation-district-2026-27": {
+    "path": "york-county-conservation-district-scholarship-d56d1ecd85",
+    "source": "https://www.yorkccd.org/education/scholarships"
+  },
+  "roothbert-fund-2027": {
+    "path": "roothbert-fund-scholarships",
+    "source": "https://www.roothbertfund.org/scholarships"
+  },
+  "bonnie-fang-foundation-nursing-2027": {
+    "path": "bonnie-fang-nursing-scholarship",
+    "source": "https://helphopehonor.org/scholarships/scholarship-information.html"
+  },
+  "naca-alan-davis-2026": {
+    "path": "naca-alan-davis-scholarship-56144fa29c",
+    "source": "https://www.naca.org/resources/scholarships-grants/scholarships/undergraduate.html"
+  },
+  "digital-responsibility-e-waste-2027": {
+    "path": "e-waste-scholarship-5420023b43",
+    "source": "https://www.digitalresponsibility.org/ewaste-scholarship"
+  },
+  "digital-responsibility-digital-privacy-2027": {
+    "path": "digital-privacy-scholarship-925919f193",
+    "source": "https://www.digitalresponsibility.org/digital-privacy-scholarship"
+  },
+  "revpart-stem-2027": {
+    "path": "the-revpart-2027-stem-scholarship-c1a7f7f5da",
+    "source": "https://revpart.com/scholarship/"
+  },
+  "gen-kelly-tanabe-fall-2026": {
+    "path": "gen-and-kelly-tanabe-scholarship-ab82ab89a2",
+    "source": "https://www.genkellyscholarship.com/home"
+  },
+  "miami-dolphins-nat-moore-2027": {
+    "path": "nat-moore-scholarship-9df94d63f3",
+    "source": "https://www.miamidolphins.com/community/nat-moore-endowment"
+  },
+  "ohio-township-association-2027": {
+    "path": "ohio-township-association-scholarship-471df27407",
+    "source": "https://www.ohiotownships.org/scholarship-program"
+  },
+  "gfoa-jeffrey-esser-2027": {
+    "path": "jeffrey-l-esser-career-development-scholarship-f4fdcc8303",
+    "source": "https://www.gfoa.org/available-scholarships"
+  },
+  "samuel-huntington-public-service-2027": {
+    "path": "samuel-huntington-public-service-award-513daee734",
+    "source": "https://www.samuelhuntingtonaward.org/apply"
+  },
+  "aapt-barbara-lotze-2026": {
+    "path": "barbara-lotze-scholarships-for-future-teachers-caabdef831",
+    "source": "https://www.aapt.org/programs/grants/lotze.cfm"
+  },
+  "cirkled-in-no-sweat-scholarship-q4-2026": {
+    "path": "cirkled-in-no-sweat-scholarship",
+    "source": "https://www.cirkledin.com/scholarships/"
+  },
+  "richmond-scholars-fall-2027": {
+    "path": "richmond-scholars-program",
+    "source": "https://financialaid.richmond.edu/types-of-aid/merit-based/scholarships.html"
+  },
+  "illinois-tech-heald-fall-2027": {
+    "path": "heald-scholarship",
+    "source": "https://www.iit.edu/admissions-aid/tuition-and-aid/scholarships/first-year-student-scholarships"
+  },
+  "ucr-nonresident-achievement-fall-2027": {
+    "path": "non-resident-achievement-scholarship",
+    "source": "https://admissions.ucr.edu/out-of-state"
+  },
+  "american-presidential-fall-2027": {
+    "path": "au-presidential-scholarship",
+    "source": "https://www.american.edu/financialaid/freshman-scholarships.cfm"
+  },
+  "american-deans-fall-2027": {
+    "path": "au-deans-scholarship",
+    "source": "https://www.american.edu/financialaid/freshman-scholarships.cfm"
+  },
+  "american-leadership-fall-2027": {
+    "path": "au-leadership-scholarship",
+    "source": "https://www.american.edu/financialaid/freshman-scholarships.cfm"
+  },
+  "auburn-national-scholars-presidential-fall-2027": {
+    "path": "national-scholars-presidential-scholarship",
+    "source": "https://www.auburn.edu/administration/finaid/apply/first-year-students.php"
+  },
+  "ovc-children-of-injured-workers": {
+    "path": "children-of-injured-workers-scholarship",
+    "source": "https://www.hoggattlaw.com/children-of-injured-workers-scholarship"
+  },
+  "ovc-e4c22cd18f1cf8f2": {
+    "path": "conflict-conqueror-scholarship",
+    "source": "https://www.bihmfirm.com/scholarship"
+  },
+  "hagan-fall-2027": {
+    "path": "hagan-scholarship-foundation",
+    "source": "https://haganscholarships.org/application/"
+  },
+  "fresnostate-32565": {
+    "path": "william-dienstein-library-work-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32565"
+  },
+  "fresnostate-33411": {
+    "path": "abc30-journalism-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33411"
+  },
+  "fresnostate-32265": {
+    "path": "anthony-j-perella-jr-memorial-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32265"
+  },
+  "fresnostate-33496": {
+    "path": "association-of-mexican-american-educators-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33496"
+  },
+  "fresnostate-33520": {
+    "path": "bob-and-peggy-mcclintic-memorial-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33520"
+  },
+  "fresnostate-32702": {
+    "path": "carlos-r-marquez-perez-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32702"
+  },
+  "fresnostate-33318": {
+    "path": "charles-c-buckley-engineering-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33318"
+  },
+  "fresnostate-33241": {
+    "path": "clendenin-brass-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33241"
+  },
+  "fresnostate-33097": {
+    "path": "dayle-h-molen-journalism-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33097"
+  },
+  "fresnostate-33035": {
+    "path": "dwight-n-nielsen-memorial-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33035"
+  },
+  "fresnostate-32162": {
+    "path": "fresno-state-alumni-association-alan-button-memorial-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32162"
+  },
+  "fresnostate-32842": {
+    "path": "fresno-state-alumni-association-lawrence-e-salinas-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32842"
+  },
+  "fresnostate-32123": {
+    "path": "gary-l-crooker-memorial-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32123"
+  },
+  "fresnostate-32684": {
+    "path": "gina-arce-memorial-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32684"
+  },
+  "fresnostate-32605": {
+    "path": "james-a-ross-memorial-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32605"
+  },
+  "fresnostate-32311": {
+    "path": "john-kelly-memorial-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32311"
+  },
+  "fresnostate-32878": {
+    "path": "kari-jorgensen-memorial-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32878"
+  },
+  "fresnostate-33386": {
+    "path": "lucille-cummings-memorial-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33386"
+  },
+  "fresnostate-33195": {
+    "path": "miriam-fox-withrow-scholarship-in-piano",
+    "source": "https://fresnostate.academicworks.com/opportunities/33195"
+  },
+  "fresnostate-33312": {
+    "path": "nicholas-vicente-aleman-scholarship-for-the-arts",
+    "source": "https://fresnostate.academicworks.com/opportunities/33312"
+  },
+  "fresnostate-33192": {
+    "path": "paulo-and-corinne-soares-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33192"
+  },
+  "fresnostate-33433": {
+    "path": "physics-millennium-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33433"
+  },
+  "fresnostate-33334": {
+    "path": "ranjit-sufi-honors-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33334"
+  },
+  "fresnostate-33355": {
+    "path": "richard-l-schafer-memorial-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33355"
+  },
+  "fresnostate-32549": {
+    "path": "rodger-and-margaret-jensen-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32549"
+  },
+  "fresnostate-32437": {
+    "path": "rolein-g-hiatt-memorial-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32437"
+  },
+  "fresnostate-32653": {
+    "path": "school-of-agricultural-sciences-and-technology-award",
+    "source": "https://fresnostate.academicworks.com/opportunities/32653"
+  },
+  "fresnostate-33342": {
+    "path": "steve-azmi-abulail-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33342"
+  },
+  "fresnostate-31881": {
+    "path": "susan-hunter-hancock-and-jack-e-hancock-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/31881"
+  },
+  "fresnostate-33016": {
+    "path": "w-d-coates-memorial-scholarship-in-architecture",
+    "source": "https://fresnostate.academicworks.com/opportunities/33016"
+  },
+  "fresnostate-32822": {
+    "path": "yervant-and-rose-levonian-educational-grant",
+    "source": "https://fresnostate.academicworks.com/opportunities/32822"
+  },
+  "fresnostate-32500": {
+    "path": "ag-discovery-program-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32500"
+  },
+  "fresnostate-32073": {
+    "path": "ag-one-25th-anniversary-founders-ed-rose-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32073"
+  },
+  "fresnostate-31914": {
+    "path": "ag-one-adelaide-k-fichtner-family-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/31914"
+  },
+  "fresnostate-31922": {
+    "path": "ag-one-allied-grape-growers-robert-bob-mcinturf-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/31922"
+  },
+  "fresnostate-32036": {
+    "path": "ag-one-american-vineyard-magazine-viticulture-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32036"
+  },
+  "fresnostate-31929": {
+    "path": "ag-one-american-vineyard-vegetables-west-magazines-william-richard-malcolm-irrigation-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/31929"
+  },
+  "fresnostate-31928": {
+    "path": "ag-one-antonio-tony-campos-fund",
+    "source": "https://fresnostate.academicworks.com/opportunities/31928"
+  },
+  "fresnostate-32615": {
+    "path": "ag-one-bert-giguiere-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32615"
+  },
+  "fresnostate-32184": {
+    "path": "ag-one-bradley-edward-coleman-memorial-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32184"
+  },
+  "fresnostate-31851": {
+    "path": "ag-one-britton-family-grant",
+    "source": "https://fresnostate.academicworks.com/opportunities/31851"
+  },
+  "fresnostate-33160": {
+    "path": "ag-one-bryan-anthony-memorial-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33160"
+  },
+  "fresnostate-32242": {
+    "path": "ag-one-cal-almond-morven-partners-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32242"
+  },
+  "fresnostate-31816": {
+    "path": "ag-one-california-creamery-operators-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/31816"
+  },
+  "fresnostate-33276": {
+    "path": "ag-one-california-dairy-industries-association-san-joaquin-section-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33276"
+  },
+  "fresnostate-31931": {
+    "path": "ag-one-carl-barbara-fanucchi-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/31931"
+  },
+  "fresnostate-31932": {
+    "path": "ag-one-chris-dobbins-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/31932"
+  },
+  "fresnostate-33130": {
+    "path": "ag-one-clovis-community-agriculture-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33130"
+  },
+  "fresnostate-31815": {
+    "path": "ag-one-clyde-v-and-jessie-e-kohrs-memorial-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/31815"
+  },
+  "fresnostate-33245": {
+    "path": "ag-one-david-l-and-bernice-fraysher-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33245"
+  },
+  "fresnostate-32107": {
+    "path": "ag-one-dennis-martin-memorial-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32107"
+  },
+  "fresnostate-31934": {
+    "path": "ag-one-dick-markarian-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/31934"
+  },
+  "fresnostate-32561": {
+    "path": "ag-one-dino-pollastrini-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32561"
+  },
+  "fresnostate-31938": {
+    "path": "ag-one-don-and-terri-forrest-parreira-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/31938"
+  },
+  "fresnostate-33085": {
+    "path": "ag-one-dr-charles-m-smallwood-family-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33085"
+  },
+  "fresnostate-31939": {
+    "path": "ag-one-dr-dennis-and-susan-nef-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/31939"
+  },
+  "fresnostate-32730": {
+    "path": "ag-one-dr-john-w-hagen-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32730"
+  },
+  "fresnostate-32206": {
+    "path": "ag-one-dr-marinus-van-elswyk-memorial-award",
+    "source": "https://fresnostate.academicworks.com/opportunities/32206"
+  },
+  "fresnostate-31811": {
+    "path": "ag-one-dr-robert-wample-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/31811"
+  },
+  "fresnostate-33177": {
+    "path": "ag-one-dr-vincent-e-petrucci-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33177"
+  },
+  "fresnostate-33236": {
+    "path": "ag-one-earl-and-muriel-smittcamp-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33236"
+  },
+  "fresnostate-32593": {
+    "path": "ag-one-ed-baloian-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32593"
+  },
+  "fresnostate-33117": {
+    "path": "ag-one-edna-and-henry-metzler-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33117"
+  },
+  "fresnostate-33301": {
+    "path": "ag-one-eshan-bhardwaj-memorial-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33301"
+  },
+  "fresnostate-32180": {
+    "path": "ag-one-evins-r-naman-grant",
+    "source": "https://fresnostate.academicworks.com/opportunities/32180"
+  },
+  "fresnostate-31841": {
+    "path": "ag-one-fernando-c-fred-machado-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/31841"
+  },
+  "fresnostate-32277": {
+    "path": "ag-one-fred-r-ruiz-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32277"
+  },
+  "fresnostate-32499": {
+    "path": "ag-one-fred-rau-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32499"
+  },
+  "fresnostate-33068": {
+    "path": "ag-one-fred-zurcher-memorial-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33068"
+  },
+  "fresnostate-32021": {
+    "path": "ag-one-fresno-cotton-wives-agricultural-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32021"
+  },
+  "fresnostate-31944": {
+    "path": "ag-one-fresno-county-farm-bureau-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/31944"
+  },
+  "fresnostate-32467": {
+    "path": "ag-one-fresno-equipment-mark-vucovich-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32467"
+  },
+  "fresnostate-33443": {
+    "path": "ag-one-gar-esther-tootelian-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33443"
+  },
+  "fresnostate-32884": {
+    "path": "beverly-j-kuhtz-memorial-nursing-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32884"
+  },
+  "fresnostate-32891": {
+    "path": "dr-christine-ortiz-and-ean-richards-scholarship-in-nursing",
+    "source": "https://fresnostate.academicworks.com/opportunities/32891"
+  },
+  "fresnostate-32889": {
+    "path": "elizabeth-ayvazian-memorial-scholarship-in-nursing",
+    "source": "https://fresnostate.academicworks.com/opportunities/32889"
+  },
+  "fresnostate-33350": {
+    "path": "fresno-state-alumni-association-helen-gigliotti-biochemistry-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33350"
+  },
+  "fresnostate-32703": {
+    "path": "fresno-state-alumni-association-jeffrey-j-merritt-biology-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32703"
+  },
+  "fresnostate-33125": {
+    "path": "fresno-state-alumni-association-nursing-alumni-chapter-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/33125"
+  },
+  "fresnostate-32163": {
+    "path": "fresno-state-alumni-association-stephen-and-risa-rodemeyer-organic-chemistry-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32163"
+  },
+  "fresnostate-32116": {
+    "path": "harry-l-bahr-engineering-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32116"
+  },
+  "fresnostate-32596": {
+    "path": "joseph-j-s-kao-scholarship-in-structural-engineering",
+    "source": "https://fresnostate.academicworks.com/opportunities/32596"
+  },
+  "fresnostate-32899": {
+    "path": "marie-n-haddad-nursing-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32899"
+  },
+  "fresnostate-31912": {
+    "path": "miller-family-nursing-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/31912"
+  },
+  "fresnostate-32903": {
+    "path": "molly-taylor-griffin-nursing-honors-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32903"
+  },
+  "fresnostate-32722": {
+    "path": "nursing-department-grant",
+    "source": "https://fresnostate.academicworks.com/opportunities/32722"
+  },
+  "fresnostate-32905": {
+    "path": "nursing-general-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32905"
+  },
+  "fresnostate-31842": {
+    "path": "outstanding-graduating-biology-student-award",
+    "source": "https://fresnostate.academicworks.com/opportunities/31842"
+  },
+  "fresnostate-32906": {
+    "path": "rosa-j-kincade-and-rober-a-kincade-nursing-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32906"
+  },
+  "fresnostate-32860": {
+    "path": "sade-e-smith-nursing-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32860"
+  },
+  "fresnostate-32915": {
+    "path": "school-of-engineering-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32915"
+  },
+  "fresnostate-32911": {
+    "path": "sheri-l-humphreys-nursing-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32911"
+  },
+  "fresnostate-32844": {
+    "path": "stanley-and-frances-ziegler-physical-chemistry-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32844"
+  },
+  "fresnostate-32847": {
+    "path": "tarek-alameldin-computer-science-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32847"
+  },
+  "fresnostate-32850": {
+    "path": "the-lan-jin-computer-science-scholarship",
+    "source": "https://fresnostate.academicworks.com/opportunities/32850"
+  },
+  "burger-king-scholars-2027": {
+    "path": "burger-king-scholarship-42c434b644",
+    "source": "https://scholarshipamerica.org/scholarship/burgerking/"
+  },
+  "cooke-undergraduate-transfer-2027": {
+    "path": "cooke-undergraduate-transfer-scholarship-51e124cc4e",
+    "source": "https://www.jkcf.org/our-scholarships/undergraduate-transfer-scholarship/how-to-apply/"
+  },
+  "dell-scholars-2027": {
+    "path": "dell-scholars-program-607eb0566b",
+    "source": "https://www.dellscholars.org/students/"
+  }
+}

@@ -1,0 +1,173 @@
+export const comparisonReviewed = '2026-11-26';
+
+export const comparisonPlatforms = [
+  {
+    slug: 'bold-org', name: 'Bold.org', badge: 'Free',
+    summary: 'Exclusive donor-funded awards and on-site applications compared with matching across sponsors.',
+    overview: ['Exclusive donor-funded awards.', 'Apply to Bold.org’s awards on the platform.', 'Free for students'],
+    question: 'Is Bold.org legit?', answer: 'Yes. Bold.org runs a free scholarship marketplace.',
+    introduction: 'The Bold Foundation, a 501(c)(3) public charity, administers donor-funded awards. Students apply on Bold.org, and the platform distributes the scholarship funds. Bold.org lists its winners publicly and reports more than $18.3 million in awards to over 9,000 recipients. It marks its open directory for U.S. students. These awards are exclusive to Bold.org. AwardMaxxing matches students with awards from outside sponsors and helps them prepare applications under each sponsor’s rules.',
+    features: ['Marketplace for exclusive, donor-funded awards.', 'Awards created by its donors and administered through Bold.org.', 'A student profile is matched to scholarships within the marketplace.',
+      'Apply directly on Bold.org. Some awards do not ask for an essay.', 'Public winner records and Bold Rewards.', 'Its open scholarship directory is marked for U.S. students.', 'Free for students.'],
+    topics: [
+      ['Where the scholarships come from', 'Bold.org runs its own donor-funded awards. AwardMaxxing looks across outside sponsors, including schools and organizations with their own application requirements. An award exclusive to Bold.org belongs in the Bold.org application flow.'],
+      ['How much work each application takes', 'A Bold.org award may ask for an essay or other details on the site. AwardMaxxing helps reuse profile information across outside applications and can prepare a draft for your review when the sponsor permits it.'],
+    ],
+    fit: ['You want donor-funded awards you can apply to on one site.', 'You want to browse the platform’s own winners and no-essay awards.', 'You are eligible for the awards listed on Bold.org.'],
+    questions: [
+      ['Is Bold.org legit?', 'Yes. Bold.org administers donor-funded scholarships and publishes its recipients and disbursement information.'],
+      ['Does Bold.org cost anything?', 'Bold.org says students can use the scholarship marketplace and apply without paying a fee.'],
+      ['Can I apply to Bold.org awards through AwardMaxxing?', 'Apply to an award exclusive to Bold.org on Bold.org, using its own account and application form.'],
+      ['Is AwardMaxxing free?', 'You can create a profile and see matches for free. Paid plans cover supported application submissions.'],
+    ],
+    sources: [['How Bold.org works', 'https://bold.org/how-it-works/'], ['Bold.org impact and winners', 'https://bold.org/impact/'], ['Bold Rewards', 'https://bold.org/rewards/']],
+  },
+  {
+    slug: 'scholarships360', name: 'Scholarships360', badge: 'Free',
+    summary: 'A free scholarship search and advice library compared with matching and application preparation.',
+    overview: ['Scholarship search and student guides.', 'Follow the instructions for each award.', 'Free for students'],
+    question: 'Is Scholarships360 legit?', answer: 'Yes. Scholarships360 offers free scholarship search and student guides.',
+    introduction: 'Students can browse a scholarship directory, set up a free account for matches, and read guides about college costs and financial aid. Scholarships360 also administers some exclusive awards. Other listings send applicants to the sponsor.',
+    features: ['Free scholarship search and college affordability guides.', 'Outside listings plus Scholarships360-exclusive awards.',
+      'Search the public directory or create an account for personalized matches.', 'Follow the instructions on each listing. Exclusive awards have their own platform flow.',
+      'College search and guidance on financing school.', 'It advertises matching for students in the U.S. and Canada. Each award sets eligibility.', 'Free account and scholarship search.'],
+    topics: [
+      ['Finding scholarships', 'Scholarships360 pairs a public search with scholarship and college advice. Its search distinguishes exclusive awards from scholarships run by outside providers.'],
+      ['Getting applications done', 'AwardMaxxing keeps your saved information and application preparation together. A sponsor can still require its own account, documents, or signature.'],
+    ],
+    fit: ['You want to browse scholarships without an account.', 'You want college and financial aid guides alongside the search.', 'You plan to apply to each award through its listed instructions.'],
+    questions: [
+      ['Is Scholarships360 legit?', 'Yes. It publishes scholarship listings, student guidance, and entry instructions for its own awards.'],
+      ['Is Scholarships360 free?', 'Scholarships360 offers free search and says students can create free accounts for matching.'],
+      ['How does AwardMaxxing differ from Scholarships360?', 'Both help students discover awards. AwardMaxxing also offers an application workspace, draft preparation, and reviewed submission on supported awards.'],
+    ],
+    sources: [['About Scholarships360', 'https://scholarships360.org/about/'], ['Scholarship search', 'https://scholarships360.org/scholarships/search/'], ['Scholarships360 FAQ', 'https://scholarships360.org/faq']],
+  },
+  {
+    slug: 'scholarshipowl', name: 'ScholarshipOwl', badge: 'Paid membership',
+    summary: 'Scholarship matching and selected applications compared with review and approval for each supported submission.',
+    overview: ['Matching and application service.', 'Apply to selected scholarships through the service.', 'Free introductory services and paid plans'],
+    question: 'Is ScholarshipOwl legit?', answer: 'Yes. ScholarshipOwl offers introductory services and paid membership options.',
+    introduction: 'ScholarshipOwl uses a student profile to suggest awards and offers to apply to selected scholarships. Its FAQ says the full service is paid and that prices depend on the package. Review the renewal price and cancellation terms in the offer you receive.',
+    features: ['Scholarship matching and application management.', 'Scholarships listed in its own database, each with individual eligibility.',
+      'Registration answers, including academic information, help determine which awards appear.', 'The service can apply to selected awards. Some sponsors require extra materials.',
+      'An application dashboard and a separate no-essay sweepstakes.', 'The program and individual scholarship rules determine eligibility.', 'Introductory services are free. Premium pricing depends on the offer.'],
+    topics: [
+      ['How applications get sent', 'ScholarshipOwl describes using a single application to enter selected awards, with more information needed for some providers. AwardMaxxing asks for approval on each supported submission and sends users to the sponsor when direct submission is required.'],
+      ['What you pay', 'Compare the checkout total, renewal interval, and features in the membership you are offered. An entry into a free sweepstakes is separate from a subscription and the sponsor still chooses scholarship recipients.'],
+    ],
+    fit: ['You want a service that can apply to awards you select.', 'You have checked the membership price and renewal terms.', 'You have confirmed which application features your package includes.'],
+    questions: [
+      ['Is ScholarshipOwl legit?', 'Yes. It operates a scholarship matching service and publishes membership and application terms.'],
+      ['How much does ScholarshipOwl cost?', 'It offers free introductory services and paid packages. Check the offer shown to you for the price, billing cycle, and renewal terms.'],
+      ['Does a membership improve my chance of winning a specific award?', 'ScholarshipOwl states that premium membership does not increase the chance of winning a particular scholarship. The award provider makes the selection.'],
+      ['What is the $50,000 No Essay Scholarship?', 'ScholarshipOwl describes it as a sweepstakes that distributes $50,000 across multiple winners over a year. Its FAQ says eligible entries are free.'],
+      ['Does AwardMaxxing apply to every match automatically?', 'You review and authorize supported submissions one at a time. Other awards use the sponsor’s application.'],
+    ],
+    sources: [['ScholarshipOwl FAQ and membership details', 'https://scholarshipowl.com/faq'], ['ScholarshipOwl terms', 'https://scholarshipowl.com/terms']],
+  },
+  {
+    slug: 'going-merry', name: 'Going Merry', badge: 'Closed',
+    summary: 'Going Merry closed in March 2026. Find out where to check an existing application or start a new one.',
+    overview: ['Closed in March 2026.', 'Ask the sponsor about past submissions.', 'Not applicable'],
+    question: 'What happened to Going Merry?', answer: 'Going Merry closed in March 2026.',
+    introduction: 'Earnest stopped accepting applications and edits after March 5, 2026. Its closure notice directs former users to the administrator of each scholarship for updates on applications and awards.',
+    features: ['Former scholarship search and application platform.', 'Its scholarship application platform is closed.',
+      'New matching is unavailable.', 'Contact the scholarship administrator about an existing application.',
+      'Earnest maintains a closure FAQ for former users.', 'Ask the sponsor about the eligibility rules for its next cycle.', 'Not applicable.'],
+    topics: [
+      ['If you had applications on Going Merry', 'Find the program name in your saved records or confirmation email. Ask the scholarship administrator directly about its status, deadlines, or how it will contact recipients.'],
+      ['Replacing what Going Merry did', 'For new applications, check the sponsor’s active application page. AwardMaxxing can help you search for outside awards, keep deadlines together, and prepare the application materials you choose to reuse.'],
+    ],
+    fitHeading: 'If you used Going Merry',
+    fit: ['Save your original submission confirmations.', 'Find the sponsor’s current contact information through its official website.', 'Ask about pending applications before creating another entry.'],
+    questions: [
+      ['Is Going Merry still working?', 'No. The platform stopped accepting applications and edits after March 5, 2026 and closed that month.'],
+      ['Will my Going Merry applications still be reviewed?', 'Ask the administrator of each scholarship. The provider can confirm any submission or selection status.'],
+      ['What happened to my Going Merry data?', 'Earnest’s closure FAQ explains its handling of personal data and how former users can ask questions about their information.'],
+      ['What should I look for in a Going Merry alternative?', 'Look for active sponsor links, relevant matches, and a way to keep track of applications you already sent.'],
+    ],
+    sources: [['Earnest’s Going Merry closure FAQ', 'https://www.earnest.com/blog/going-merry-closing-faqs']],
+  },
+  {
+    slug: 'fastweb', name: 'Fastweb', badge: 'Free',
+    summary: 'Long-running free scholarship search and student resources compared with help preparing applications.',
+    overview: ['Scholarship search and student resources.', 'Save a match and apply at the provider.', 'Free for students'],
+    question: 'Is Fastweb legit?', answer: 'Yes. Fastweb has offered free scholarship search since 1995.',
+    introduction: 'Fastweb uses a student’s qualifications and interests to match scholarships. It also publishes financial aid advice, internship resources, and planning guides. Check each listing for the organizer’s application and requirements.',
+    features: ['Long-running free scholarship matching site.', 'Scholarship listings from a broad range of providers.',
+      'A free profile matches awards to a student’s interests and qualifications.', 'Save or open awards and follow the application for each provider.',
+      'Internship resources, part-time job resources, and financial aid advice.', 'Requirements vary among scholarship providers.', 'Free scholarship search and matching.'],
+    topics: [
+      ['Breadth and fit', 'Fastweb combines matching with a broad set of education and job resources. AwardMaxxing connects sponsor-reviewed eligibility with tools for keeping application work and deadlines together.'],
+      ['Scholarships and sweepstakes', 'Read how the sponsor picks recipients. A draw uses chance; a judged scholarship may assess an essay, grades, service, or another criterion. Focus on the requirements that actually apply to you.'],
+    ],
+    fit: ['You want a broad search with internships and job resources.', 'You prefer to manage individual applications directly at each provider.', 'You want to read additional guides about paying for school.'],
+    questions: [
+      ['Is Fastweb legit?', 'Yes. It has offered free scholarship search since 1995 and publishes how its matching works.'],
+      ['Is Fastweb free?', 'Fastweb offers free scholarship search and matching.'],
+      ['How does AwardMaxxing differ from Fastweb?', 'AwardMaxxing connects matching with saved application work, drafting help when permitted, and reviewed submission on supported forms.'],
+    ],
+    sources: [['About Fastweb', 'https://www.fastweb.com/about'], ['Fastweb scholarship search', 'https://www.fastweb.com/']],
+  },
+  {
+    slug: 'scholarships-com', name: 'Scholarships.com', badge: 'Free',
+    summary: 'A free scholarship directory and profile-based search compared with matching and application preparation.',
+    overview: ['Scholarship search and public directory.', 'Find matches and apply at each provider.', 'Free for students'],
+    question: 'Is Scholarships.com legit?', answer: 'Yes. Scholarships.com is a long-running free scholarship search and directory.',
+    introduction: 'The public directory groups scholarships by category. Students can also create a profile for personalized matches and use college search, financial aid, and planning resources.',
+    features: ['Free scholarship directory and personalized search.', 'Scholarships and grants organized by category.',
+      'A student profile powers personalized scholarship matching.', 'Open an award and follow its application instructions.',
+      'College search, calculators, and resources for students and educators.', 'Each provider defines who can apply.', 'Free scholarship search and student account.'],
+    topics: [
+      ['Search and organization', 'The public directories make it easy to browse categories before making an account. A profile is available if you want to see suggested matches.'],
+      ['Finishing applications', 'AwardMaxxing keeps saved information and work in progress with the match. Where a sponsor requires its own form or verification, use the official application linked on the award.'],
+    ],
+    fit: ['You want to explore a public directory before signing up.', 'You plan to finish and track your own applications.', 'You want college information and calculators in the same service.'],
+    questions: [
+      ['Is Scholarships.com legit?', 'Yes. It publishes scholarship listings and offers a personalized search for students.'],
+      ['Is Scholarships.com free?', 'Yes. Students can browse the public directory and use its free scholarship search.'],
+      ['How does AwardMaxxing differ from Scholarships.com?', 'AwardMaxxing combines its own sponsor matching with deadlines, application drafts, and a review step for supported submissions.'],
+    ],
+    sources: [['About Scholarships.com', 'https://www.scholarships.com/about-us'], ['Scholarship directory', 'https://www.scholarships.com/financial-aid/college-scholarships/scholarship-directory']],
+  },
+  {
+    slug: 'bigfuture', name: 'BigFuture', badge: 'Free',
+    summary: 'College Board’s scholarship search and planning awards compared with application support for outside awards.',
+    overview: ['College Board’s search and planning awards.', 'Follow the sponsor or complete planning steps.', 'Free for students'],
+    question: 'Is BigFuture Scholarship Search legit?', answer: 'Yes. BigFuture is College Board’s college and career planning service.',
+    introduction: 'College Board has two separate products with similar names. Scholarship Search lists awards from outside organizations. BigFuture Scholarships awards entries for completing college and career planning steps.',
+    features: ['College Board’s scholarship search and planning platform.', 'A search for outside awards and a separate College Board planning program.',
+      'Search external awards or track qualifying planning tasks in a College Board account.', 'Follow the outside provider’s instructions, or complete eligible planning tasks for BigFuture Scholarships.',
+      'College and career discovery, checklists, and planning resources.', 'Outside awards set their own requirements. Planning awards use class-year rules.', 'Free scholarship search and planning resources.'],
+    topics: [
+      ['Two different BigFuture products', 'Scholarship Search helps you find outside awards. The BigFuture Scholarships program is a separate opportunity for eligible students who complete planning tasks. Check its official rules for class years, deadlines, and entries.'],
+      ['From a list to finished applications', 'If a listing goes to an outside provider, you still have to complete the sponsor’s requirements. AwardMaxxing pairs its matches with reusable profile details, draft prep, and deadline tracking.'],
+    ],
+    fit: ['You want to search scholarships alongside college and career research.', 'You are eligible for the College Board planning awards.', 'You prefer to complete applications directly with each sponsor.'],
+    questions: [
+      ['Is BigFuture Scholarship Search legit?', 'Yes. College Board operates the search as part of its BigFuture college planning site.'],
+      ['How do BigFuture Scholarships work?', 'Eligible students earn entries by completing planning steps before the deadlines for their class. College Board publishes its rules and the award amounts for each draw.'],
+      ['How does AwardMaxxing differ from BigFuture?', 'AwardMaxxing focuses on finding sponsor matches and helping students prepare the application for each award. BigFuture also covers college and career planning.'],
+    ],
+    sources: [['College Board Scholarship Search', 'https://bigfuture.collegeboard.org/scholarship-search'], ['College Board BigFuture Scholarships', 'https://bigfuture.collegeboard.org/pay-for-college/bigfuture-scholarships']],
+  },
+];
+
+export const comparisonCriteria = [
+  ['What it is', 'Scholarship matching and application preparation.'],
+  ['Which scholarships', 'Outside awards with published sponsor requirements.'],
+  ['Matching', 'Checks award requirements against details such as your school year, location, GPA, and intended major.'],
+  ['Applying', 'Prepare and review your application. Approve submission yourself when the sponsor and form support it.'],
+  ['Extras', 'Save scholarships, track deadlines, and keep draft answers in one dashboard.'],
+  ['Who can apply', 'Matches depend on the sponsor’s requirements and your profile.'],
+  ['Cost to students', 'Free profile and matches. Paid plans cover supported application submissions.'],
+];
+
+export const comparisonOptions = [
+  'You want to find awards from different sponsors that match your profile.',
+  'You want to save answers and prepare drafts you can review before sending.',
+  'You want matches, deadlines, and application work in the same dashboard.',
+];
+
+export const comparisonIntro = 'Many scholarship sites help you discover awards. Some also help prepare or submit applications. See how AwardMaxxing and seven other scholarship sites work, using each platform’s own information.';

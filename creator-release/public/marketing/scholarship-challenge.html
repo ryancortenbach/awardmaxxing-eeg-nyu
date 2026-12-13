@@ -1,0 +1,115 @@
+<main id="main-content" tabindex="-1" class="scholarship-challenge">
+  <section class="challenge-hero">
+    <div class="challenge-shell challenge-hero-grid">
+      <div class="challenge-intro">
+        <p class="challenge-eyebrow"><span aria-hidden="true"></span> 60 seconds · 3 decisions</p>
+        <h1>The 60-Second <span>Scholarship Challenge</span></h1>
+        <p class="challenge-lead">Spot a scholarship that fits, find the real deadline, and get your application ready. Practice on a sample award before you apply for the real thing.</p>
+        <div class="challenge-actions">
+          <button class="challenge-button challenge-primary tap-scale" type="button" data-challenge-start hidden>Start the challenge <span aria-hidden="true">→</span></button>
+          <a class="challenge-text-link" href="#scholarship-checklist">Read the checklist</a>
+        </div>
+        <p class="challenge-note">Free. No account or time limit.</p>
+      </div>
+      <section class="challenge-card" id="challenge" aria-labelledby="challenge-panel-label" data-challenge>
+        <div class="challenge-card-top">
+          <img width="36" height="36" src="/mark.png" alt="">
+          <p><strong>AwardMaxxing</strong><span id="challenge-panel-label">Scholarship practice</span></p>
+        </div>
+        <div data-challenge-intro>
+          <p class="challenge-label">Sample scholarship</p>
+          <h2 tabindex="-1">Maple County Community Scholarship</h2>
+          <dl class="challenge-sample">
+            <div><dt>Who can apply</dt><dd>Graduating high school seniors who live in Maple County</dd></div>
+            <div><dt>Sponsor deadline</dt><dd>April 30 at 5 p.m. Eastern</dd></div>
+            <div><dt>What you need</dt><dd>A short essay and one recommendation</dd></div>
+          </dl>
+          <p class="challenge-note">A fictional award for practice.</p>
+        </div>
+        <div data-challenge-run hidden>
+          <div class="challenge-progress">
+            <p class="challenge-label" data-challenge-counter></p>
+            <progress data-challenge-progress value="0" max="3" aria-label="Challenge progress"></progress>
+          </div>
+          <div data-challenge-question></div>
+        </div>
+        <div data-challenge-result hidden>
+          <p class="challenge-label">Challenge complete</p>
+          <h2 tabindex="-1" data-challenge-result-title>You’re ready to check your next award.</h2>
+          <p class="challenge-result-score" data-challenge-score></p>
+          <p class="challenge-note">Keep your practice card or share the challenge with a friend.</p>
+          <div class="challenge-actions challenge-result-actions">
+            <a class="challenge-button challenge-primary tap-scale" href="/onboarding?source=scholarship-challenge">Find my scholarships <span aria-hidden="true">→</span></a>
+            <button class="challenge-button challenge-secondary tap-scale" type="button" data-challenge-share>Share challenge</button>
+            <button class="challenge-button challenge-secondary tap-scale" type="button" data-challenge-download>Download my card</button>
+            <button class="challenge-text-link" type="button" data-challenge-reset>Try again</button>
+          </div>
+          <label data-challenge-manual hidden>Challenge link <input class="challenge-url" readonly></label>
+          <p class="challenge-note" role="status" data-challenge-status></p>
+        </div>
+      </section>
+    </div>
+  </section>
+  <section class="challenge-shell challenge-checklist" id="scholarship-checklist" aria-labelledby="challenge-checklist-title">
+    <h2 id="challenge-checklist-title">What to check before you apply</h2>
+    <p class="challenge-section-lead">Use these three checks to decide if a scholarship is worth your time.</p>
+    <div class="challenge-checklist-grid">
+      <article><h3>Eligibility</h3><p>Read the sponsor’s rules and check that you meet each required condition. Look for education level, location, field of study, and any school restrictions.</p></article>
+      <article><h3>Deadline</h3><p>Check the sponsor’s current application page for the date, closing time, and time zone. Allow extra time for documents other people need to send.</p></article>
+      <article><h3>Materials</h3><p>List the required essays, transcripts, and recommendations. Confirm whether the sponsor needs each item by the main deadline or earlier.</p></article>
+    </div>
+    <p class="challenge-related-links"><a href="/how-we-verify-scholarships">How AwardMaxxing checks scholarships</a><a href="/tools/scholarship-deadline-tracker">Scholarship deadline tracker</a><a href="https://studentaid.gov/articles/financial-aid-not-enough/">Federal Student Aid scholarship tips</a></p>
+  </section>
+
+  <template data-challenge-step>
+    <h2 tabindex="-1">Does this award fit?</h2>
+    <p class="challenge-prompt">Jordan is a graduating senior who lives outside Maple County. The sponsor requires applicants to live in Maple County.</p>
+    <form data-challenge-form>
+      <fieldset>
+        <legend class="sr-only">Choose an answer</legend>
+        <label class="challenge-choice"><input type="radio" name="choice" value="0" required><span>Yes, being a senior is enough.</span></label>
+        <label class="challenge-choice"><input type="radio" name="choice" value="1" data-correct><span>No, Jordan doesn’t meet the residency requirement.</span></label>
+      </fieldset>
+      <button class="challenge-button challenge-primary" type="submit">Check answer</button>
+      <div class="challenge-feedback" data-challenge-feedback hidden>
+        <p class="challenge-feedback-title" tabindex="-1" data-challenge-feedback-title></p>
+        <p>Applicants have to meet both conditions. Check the sponsor’s full list of requirements before writing an essay.</p>
+        <button class="challenge-button challenge-primary" type="button" data-challenge-next>Next question <span aria-hidden="true">→</span></button>
+      </div>
+    </form>
+  </template>
+  <template data-challenge-step>
+    <h2 tabindex="-1">Which deadline should you use?</h2>
+    <p class="challenge-prompt">A search result says April 30 at midnight. The sponsor’s application page says April 30 at 5 p.m. Eastern.</p>
+    <form data-challenge-form>
+      <fieldset>
+        <legend class="sr-only">Choose an answer</legend>
+        <label class="challenge-choice"><input type="radio" name="choice" value="0" data-correct required><span>5 p.m. Eastern, from the sponsor’s application page.</span></label>
+        <label class="challenge-choice"><input type="radio" name="choice" value="1"><span>Midnight in my time zone, from the search result.</span></label>
+      </fieldset>
+      <button class="challenge-button challenge-primary" type="submit">Check answer</button>
+      <div class="challenge-feedback" data-challenge-feedback hidden>
+        <p class="challenge-feedback-title" tabindex="-1" data-challenge-feedback-title></p>
+        <p>Follow the sponsor’s application page. Convert 5 p.m. Eastern to your time zone and leave yourself time to submit.</p>
+        <button class="challenge-button challenge-primary" type="button" data-challenge-next>Next question <span aria-hidden="true">→</span></button>
+      </div>
+    </form>
+  </template>
+  <template data-challenge-step>
+    <h2 tabindex="-1">What should you do first?</h2>
+    <p class="challenge-prompt">The application needs a short essay and a recommendation. The deadline is next week.</p>
+    <form data-challenge-form>
+      <fieldset>
+        <legend class="sr-only">Choose an answer</legend>
+        <label class="challenge-choice"><input type="radio" name="choice" value="0" required><span>Finish the essay, then ask for a recommendation on deadline day.</span></label>
+        <label class="challenge-choice"><input type="radio" name="choice" value="1" data-correct><span>Ask for the recommendation now and confirm how it’s submitted.</span></label>
+      </fieldset>
+      <button class="challenge-button challenge-primary" type="submit">Check answer</button>
+      <div class="challenge-feedback" data-challenge-feedback hidden>
+        <p class="challenge-feedback-title" tabindex="-1" data-challenge-feedback-title></p>
+        <p>Give your recommender time and send them the sponsor’s instructions. Track the letter while you work on your essay.</p>
+        <button class="challenge-button challenge-primary" type="button" data-challenge-next>See my result <span aria-hidden="true">→</span></button>
+      </div>
+    </form>
+  </template>
+</main>

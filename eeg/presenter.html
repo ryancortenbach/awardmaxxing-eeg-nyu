@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>String Browser | AwardMaxxing</title>
+<link rel="stylesheet" href="/styles.css">
+<style>
+body{margin:0;background:#101520;color:#fff;display:grid;grid-template-rows:auto 1fr auto;height:100dvh}
+header,footer{display:flex;align-items:center;gap:14px;padding:16px 22px;flex-wrap:wrap}
+header img{width:28px;height:28px}header span{color:#afbbd2}header small{margin-left:auto;letter-spacing:.07em;font-weight:700}
+main{position:relative;background:#171f2f;margin:0 14px;overflow:hidden;border-radius:12px;display:grid;place-items:center}
+iframe{border:0;background:white;height:100%;width:100%;position:absolute;inset:0}
+section{max-width:620px;padding:26px;text-align:center}h1{font-size:clamp(24px,3vw,38px);line-height:1.2;color:white}
+p{color:#bcc9df;font-size:17px;margin:18px 0 24px;line-height:1.6}footer{font-size:14px;color:#d0d8ec}
+footer:before{content:"";height:9px;width:9px;border-radius:50%;background:#57cda8}
+[hidden]{display:none!important}
+</style>
+<header><img src="/mark.png" alt=""><strong>AwardMaxxing</strong><span>String Browser</span><small>OPERATOR VIEW</small></header>
+<main><section><h1>Connecting to String</h1><p></p><button class="button primary" hidden></button></section></main>
+<footer role="status">Starting a private browser session…</footer>
+<script type="module" src="/presenter.mjs"></script>
+</html>

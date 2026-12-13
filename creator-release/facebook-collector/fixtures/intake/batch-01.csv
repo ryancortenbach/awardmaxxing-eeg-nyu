@@ -1,0 +1,11 @@
+group_source_id,authorization_ref,scholarship_name,sponsor_url,deadline,amount,post_ref,submitted_at
+fpg-oh-franklin-parents,auth-syn-franklin-admin,Franklin County Service Scholarship,https://example.org/franklin-service,2026-03-15,"$2,500",synthetic-private-post-101,2026-11-22T15:00:00Z
+fpg-wi-dane-district,auth-syn-dane-admin,Madison Youth Leadership Grant,https://example.org/madison-youth,2026-04-01,,synthetic-private-post-201,2026-11-22T15:05:00Z
+fpg-oh-franklin-parents,auth-syn-franklin-admin,Franklin County Service Scholarship,https://example.org/franklin-service,2026-03-15,"$2,500",synthetic-private-post-102,2026-11-22T15:10:00Z
+fpg-pa-cedar-ridge-pta,auth-syn-cedar-revoked,Cedar Ridge Community Award,https://example.org/cedar-ridge,2026-05-01,,synthetic-private-post-301,2026-11-22T15:15:00Z
+fpg-oh-lakeview-families,auth-syn-lakeview-expired,Lakeview Alumni Education Award,https://example.org/lakeview-alumni,2026-04-15,,synthetic-private-post-401,2026-11-22T15:20:00Z
+fpg-oh-franklin-parents,auth-syn-franklin-narrow,Franklin Arts Scholarship,https://example.org/franklin-arts,2026-03-30,,synthetic-private-post-103,2026-11-22T15:25:00Z
+fpg-zz-unknown,auth-syn-franklin-admin,Unknown Group Award,https://example.org/unknown,2026-06-01,,synthetic-private-post-501,2026-11-22T15:30:00Z
+fpg-oh-franklin-parents,,Missing Authorization Award,https://example.org/missing-auth,2026-06-15,,synthetic-private-post-601,2026-11-22T15:35:00Z
+fpg-oh-franklin-parents,auth-syn-franklin-admin,Facebook Post Link Award,https://www.facebook.com/groups/123/posts/456,2026-06-20,,synthetic-private-post-701,2026-11-22T15:40:00Z
+fpg-wi-dane-district,auth-syn-franklin-admin,Cross Group Authorization Award,https://example.org/cross-auth,2026-06-25,,synthetic-private-post-801,2026-11-22T15:45:00Z

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Sign in | AwardMaxxing</title>
+  <link rel="icon" href="/favicon.ico?v=2">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/account-entry.css">
+  <link rel="stylesheet" href="/reference-email-code.css">
+</head>
+<body>
+  <main id="account-entry" class="account-signin" data-screen="email" aria-busy="true">
+    <div class="signin-top">
+      <button type="button" class="signin-back" data-back hidden>
+        <svg width="10" height="15" viewBox="0 0 10 15" fill="none" aria-hidden="true">
+          <path d="M8 1 2 7.5 8 14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Back
+      </button>
+    </div>
+    <div class="signin-body">
+      <form class="signin-panel" id="signin-email-form" aria-labelledby="signin-heading">
+        <header class="signin-heading">
+          <h1 id="signin-heading">Welcome back</h1>
+          <p>Sign in to your scholarship dashboard.</p>
+        </header>
+        <label for="account-email">Email</label>
+        <input id="account-email" type="email" placeholder="you@email.com" autocomplete="email" autocapitalize="none"
+          spellcheck="false" aria-describedby="signin-email-error" maxlength="200" required>
+        <p class="signin-error" id="signin-email-error" aria-live="polite"></p>
+      </form>
+      <section class="signin-panel signin-code" aria-labelledby="signin-code-heading" hidden>
+        <header class="signin-heading">
+          <h1 id="signin-code-heading">Enter your code</h1>
+          <p data-email-recipient></p>
+        </header>
+        <div data-code></div>
+        <p class="signin-notice" role="status" hidden></p>
+        <button class="signin-resend" type="button" data-resend>Resend code</button>
+        <p class="signin-error" id="signin-code-error" aria-live="polite"></p>
+      </section>
+    </div>
+    <div class="signin-actions">
+      <button class="signin-submit" type="submit" form="signin-email-form" disabled>
+        <span>Sign in</span>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M2.5 8h10.75m-3.5-3.5L13.25 8l-3.5 3.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <a class="signin-secondary" href="/onboarding">New here? Find your scholarships</a>
+    </div>
+  </main>
+  <script type="module" src="/account-entry.mjs"></script>
+</body>
+</html>

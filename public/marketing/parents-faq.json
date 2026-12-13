@@ -1,0 +1,58 @@
+[
+  {
+    "@type": "Question",
+    "name": "Is it cheating to use AI for scholarship essays?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sponsors set their own authorship rules. Your teen can use their own stories and writing examples to prepare a draft for scholarships that allow assistance. Some require independent writing, so check the sponsor’s rules before drafting."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Will the essays actually sound like my teen?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Drafting starts from the experiences and writing samples they choose to share. Your teen can edit every line to make the result sound like them."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Does my teen have to do anything?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "They set up their profile, confirm eligibility, and review the application. Some scholarships require students to finish and submit the form directly."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "How much does it cost?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is free to create a profile and see matches. Paid web plans cover eligible submissions. See web prices."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "Is my teen's information safe?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Students choose what to share in their profile. Our privacy policy explains how the service uses their information and what goes to a scholarship sponsor."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "My teen is only a sophomore or junior. Is it too early?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Some sponsors accept sophomores or juniors. Check each award’s grade and enrollment rules. Starting early gives them time to prepare materials and track deadlines."
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "What if we don't win anything?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sponsors decide who receives each scholarship. See the refund policy for billing questions."
+    }
+  }
+]

@@ -1,0 +1,4672 @@
+{
+  "brockport": [
+    {
+      "id": "14359",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Business Administration",
+        "Economics"
+      ],
+      "gpa": 3,
+      "summary": "For Brockport business administration and economics majors entering or continuing in the program with at least a 3.0 cumulative GPA.",
+      "digest": "1ae9378cb13ccc3174aaac77cbbd1ca99bab83466e0e3122b6d9e1614f87d565"
+    },
+    {
+      "id": "14186",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 0,
+      "summary": "For students accepted into Brockport’s bachelor’s nursing program with at least one year left and a strong academic record.",
+      "digest": "7262c866da9786edcede70f4a175bf07d3d8d621b911b1a89b09948cb9377437"
+    },
+    {
+      "id": "14485",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 3,
+      "summary": "For students accepted into Brockport’s bachelor’s nursing program who demonstrate financial need, commitment to nursing, and a GPA of at least 3.0.",
+      "digest": "17ca0d12f2d4d4f645e5cb11970243098de0472812e6ee805f2b8b64c097d9cf"
+    },
+    {
+      "id": "14140",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Art"
+      ],
+      "gpa": 0,
+      "summary": "For undergraduate art majors with junior standing, at least 30 Brockport credits, and a GPA of at least 3.0 in completed art courses.",
+      "digest": "a279b620ca60f9ccb15edd3c4811d145e913218ced048dc9872a7dc8b9145b14"
+    },
+    {
+      "id": "14148",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 2.75,
+      "summary": "For full-time students with a physical or learning disability who have completed two semesters, demonstrate financial need, and can mentor prospective students.",
+      "digest": "2fbfe19980b2b6b79b8fe84878ed48bdc6118ee38eb07b57358c1ff559c44f10"
+    },
+    {
+      "id": "14676",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Communication Studies"
+      ],
+      "gpa": 0,
+      "summary": "For full-time rising juniors or seniors in Communication Studies who have taken initiative in media, storytelling, or a related communications activity.",
+      "digest": "7d2d3aafc696f55d77da4f880856d093f0a7e21364851eb0036cf20a16d83a44"
+    },
+    {
+      "id": "13983",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Kinesiology",
+        "Sports Studies",
+        "Physical Education"
+      ],
+      "gpa": 2.5,
+      "summary": "For undergraduates in kinesiology, sports studies, or physical education with at least 24 credits and a record of co-curricular involvement.",
+      "digest": "f0f1a8ba75e928a6ed5bd31746e5d5a3ad3f1e76b60a9a563bf5d98c6f6d3a89"
+    },
+    {
+      "id": "14370",
+      "levels": [
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 3,
+      "summary": "For Brockport graduates admitted to a Brockport graduate program who earned at least 56 undergraduate credits at Brockport and have a 3.0 cumulative GPA.",
+      "digest": "77bf0d7da9e2d04c8c3d46b6df7135dd9cea43039362c173c9b4bb17b56e2369"
+    },
+    {
+      "id": "14147",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 3.5,
+      "summary": "For undergraduate nursing students age 25 or older with a 3.5 cumulative GPA, strong clinical skills, and involvement in their children’s school or community.",
+      "digest": "2762940c455406e841841faeb8e5e6dd8639c170306ea6201a102eb44c889f6b"
+    },
+    {
+      "id": "14184",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 0,
+      "summary": "For students accepted into Brockport’s bachelor’s nursing program who demonstrate financial need, involvement or service, and promise in nursing.",
+      "digest": "306566f694e83d6913a3d82577fd3c4d36e887254d3dbbaeaa91e7cc55f2ecd9"
+    },
+    {
+      "id": "14348",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Accounting"
+      ],
+      "gpa": 3,
+      "summary": "For junior accounting students who will be seniors when the award is made and who have at least a 3.0 GPA.",
+      "digest": "d1b9bff4935c614c178d44801e1f452093f06a361e75dea3eb9240170081c0c8"
+    },
+    {
+      "id": "14457",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "History"
+      ],
+      "gpa": 3,
+      "summary": "For students in their first full academic year as Brockport history majors who have a 3.0 Brockport GPA and are on track for nine history credits.",
+      "digest": "28f1281001eed1194512b8678b6d79a3e9b19591a930507bd9aac962b2aac4cf"
+    },
+    {
+      "id": "14376",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Cybersecurity"
+      ],
+      "gpa": 3,
+      "summary": "For continuing full-time cybersecurity students entering sophomore, junior, or senior year with at least a 3.0 GPA.",
+      "digest": "68266dfc926aa943b388fdf93f479f19a7f6d5b1522150983f903a5b81d52e30"
+    },
+    {
+      "id": "14025",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 2.5,
+      "summary": "For student employees of Brockport’s auxiliary service corporation or campus bookstore. Minimum credits depend on degree level, and a work reference is required.",
+      "digest": "0311e30f5f1a77cce4b478f04ecff43e4246a034ec6a2bb8d7b62bef1a1a722f"
+    },
+    {
+      "id": "14540",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "For Delta College students with at least one semester in the program and financial need who propose an eligible experiential course, internship, or practicum.",
+      "digest": "cc422a4f2dfa9991a3e76e23b9c0d2a6c46388094a3c5defbbf987903556a617"
+    },
+    {
+      "id": "14168",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Psychology",
+        "Social Work",
+        "Family Nurse Practitioner",
+        "Nursing Practice",
+        "Mental Health Counseling",
+        "School Counseling",
+        "College Counseling"
+      ],
+      "gpa": 3,
+      "summary": "For continuing students in specified Brockport mental health programs who have at least a 3.0 GPA and demonstrate commitment to the profession.",
+      "digest": "8fab606dd32aa98ae1f4a3425481b02734bcf8d60fdc6182b1832ff18a116b26"
+    },
+    {
+      "id": "14248",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Elementary Education"
+      ],
+      "gpa": 0,
+      "summary": "For Brockport elementary teacher certification candidates who excelled in the two required reading courses and have recommendations from two reading instructors.",
+      "digest": "298de6606a06108845d1a54a6a7940ce64057ce49d71055fe3a2bec1c2a5fa92"
+    },
+    {
+      "id": "14032",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Dance"
+      ],
+      "gpa": 0,
+      "summary": "For current undergraduate dance students with strong artistic work and promise as performers or choreographers.",
+      "digest": "e96e731d838739cfa238a8684f12a4097dafe6b0463f9a6c44e52df21067c888"
+    },
+    {
+      "id": "14216",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Secondary Education"
+      ],
+      "gpa": 3.25,
+      "summary": "For full-time Brockport education students pursuing adolescent teaching. A 3.25 GPA and an essay about helping future students are required.",
+      "digest": "55fefbae671d8a6880870f98e64c05717b266f57cb98fc4a635ca4d04629e23f"
+    },
+    {
+      "id": "14470",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Dance"
+      ],
+      "gpa": 0,
+      "summary": "For dance students whose creative or scholarly work applies Laban/Bartenieff Movement Studies or another approach to somatics.",
+      "digest": "01303c29936685d21bf7de49067fef1ebd91685a40d95f7fe6f142c05ae79371"
+    },
+    {
+      "id": "14024",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Communication Studies"
+      ],
+      "gpa": 2.5,
+      "summary": "For first-year or sophomore communication students who excelled in Brockport’s introductory public speaking course and have at least a 2.5 GPA.",
+      "digest": "27046e102a8d8c2c8c4bbcee1b08516dfb115e3c70c13b764153c609faaf6ead"
+    },
+    {
+      "id": "14280",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 2.2,
+      "summary": "For students who have completed a year at Brockport and face a financial barrier to continuing. The listed GPA range is 2.2 to 3.0.",
+      "digest": "ae8ad8d9a6c23c337c91a40fada0c00d758078a06e3baea14722f64c4c6f7a15"
+    },
+    {
+      "id": "14020",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "English"
+      ],
+      "gpa": 0,
+      "summary": "For a Brockport English student selected for an essay on the department’s announced topic.",
+      "digest": "a9e4110cab86bf9abd15b911d626a0f2a5b51acca6e9bb8ffe1dae94a023c4d1"
+    }
+  ],
+  "umkc": [
+    {
+      "id": "22918",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Psychology"
+      ],
+      "gpa": 0,
+      "summary": "For psychology students in UMKC’s School of Humanities and Social Sciences.",
+      "digest": "40f4852ab8cbb653c925cb330edb34fe70a391b287fc0c03ed2b73dc7fa337a9"
+    },
+    {
+      "id": "22920",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "For UMKC Conservatory students who are Missouri residents with high financial need. Arts degree students receive preference.",
+      "digest": "a6324560926fd08571c15d394717c9e8a98a5fea1c1c70d571029cede8c6d6d2"
+    },
+    {
+      "id": "22964",
+      "levels": [
+        "Graduate"
+      ],
+      "programs": [
+        "Pharmacy"
+      ],
+      "gpa": 0,
+      "summary": "For students in UMKC’s School of Pharmacy.",
+      "digest": "f4088ca3ff88ce2654b256d5f55b57a51c2163145004653e2df488dcd66f39b8"
+    },
+    {
+      "id": "23896",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "For students in UMKC’s Bloch School of Management with a strong academic record and financial need.",
+      "digest": "d17734de60bbd05d90c11162c7820127d7452adb53293ecc91ea17f28add9dd3"
+    },
+    {
+      "id": "23635",
+      "levels": [
+        "Graduate"
+      ],
+      "programs": [
+        "Pharmacy"
+      ],
+      "gpa": 0,
+      "summary": "For a student at the UMKC School of Pharmacy.",
+      "digest": "bf45bb176e1968f72517640e741b3bbb72d1d9f06d44cf0747558df267b643b0"
+    },
+    {
+      "id": "24651",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Art"
+      ],
+      "gpa": 0,
+      "summary": "For full-time art majors. The sponsor gives preference to juniors, seniors, and graduate students majoring in studio art.",
+      "digest": "9591bf1e0f9db2eb188c5d028563b173e5b335a2de105d87e3c09e2fd0ac4dc0"
+    },
+    {
+      "id": "24263",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Music",
+        "Piano"
+      ],
+      "gpa": 0,
+      "summary": "For a first-year piano student at the UMKC Conservatory.",
+      "digest": "91b2b65ddf769f6a97a6b417ff9019658bcada993b679f460f04d44b997a0a93"
+    },
+    {
+      "id": "23709",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Finance"
+      ],
+      "gpa": 0,
+      "summary": "For Bloch School business students concentrating in finance or pursuing its master’s degree in finance.",
+      "digest": "4e020de21e07688f4477b089ada6e838a5a6a850b37653495060a277333db6f8"
+    },
+    {
+      "id": "24328",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Communication Studies"
+      ],
+      "gpa": 3.3,
+      "summary": "For Communication Studies majors with a 3.3 UMKC cumulative GPA and at least 60 credits by the end of spring semester.",
+      "digest": "b16d8c7c4cf96ecac81f110ab3715eb5770508a7a8bf3fe727b1bddafaf097e2"
+    },
+    {
+      "id": "22713",
+      "levels": [
+        "Graduate"
+      ],
+      "programs": [
+        "Pharmacy"
+      ],
+      "gpa": 0,
+      "summary": "For students in years one through four of the professional pharmacy program who show financial need.",
+      "digest": "5fb1a37c0bac6f4e754991ed9f7314fca5f1a2aa0c4f70b882af2ffb9f52fb04"
+    },
+    {
+      "id": "23114",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Music",
+        "Violin"
+      ],
+      "gpa": 0,
+      "summary": "For violin students with financial need.",
+      "digest": "8c171680fbbac729e4d454cf8301dff04a1593cb78499eeb5b13b8bf1f310029"
+    },
+    {
+      "id": "22732",
+      "levels": [
+        "Graduate"
+      ],
+      "programs": [
+        "Music",
+        "Opera"
+      ],
+      "gpa": 0,
+      "summary": "For UMKC Conservatory opera students in the DMA, Artist Certificate, or Performer Certificate program.",
+      "digest": "0eaa1a28836ccbd46721d63e2f62e9d0da30c27d1b4a86cad63df7cb31810f9d"
+    },
+    {
+      "id": "23691",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Dental Hygiene"
+      ],
+      "gpa": 0,
+      "summary": "For UMKC School of Dentistry dental hygiene students with financial need.",
+      "digest": "47d53e9d446ef5c76cd036e2f41724236a1d253ac36602825243c3fa4547fbd8"
+    },
+    {
+      "id": "24245",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Music"
+      ],
+      "gpa": 0,
+      "summary": "For students enrolled in the UMKC Conservatory of Music.",
+      "digest": "6b3b1b64162ad33c1b279b3781a27c06a4c33f8abce5021f7ce5eb2c9bf0cb77"
+    },
+    {
+      "id": "22945",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Real Estate"
+      ],
+      "gpa": 0,
+      "summary": "For students in or entering a real estate degree. Undergraduates must be full-time. A 3.0 GPA and financial need receive preference.",
+      "digest": "dd792098d8a26c0d7648ffd33dca913f430ed668a1198bca6bad07eb950b3cfd"
+    },
+    {
+      "id": "22602",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Criminal Justice",
+        "Criminology"
+      ],
+      "gpa": 2,
+      "summary": "For criminal justice or criminology majors with financial need, good academic standing, and a minimum 2.0 GPA.",
+      "digest": "5062c50704271f8f0c7644632235e92d9e61a3d9b7661e933cbdd7183f64a985"
+    },
+    {
+      "id": "24868",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "For students of the UMKC Conservatory.",
+      "digest": "a257dc1465b14ef8f8869957f8962101f7690901672200cfcd008faa20b755c5"
+    },
+    {
+      "id": "24130",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Music",
+        "Vocal Performance"
+      ],
+      "gpa": 0,
+      "summary": "For full-time vocal performance students at the UMKC Conservatory. Sigma Alpha Iota members receive preference.",
+      "digest": "f2076a996d3ac22b11040732a80eab4a93a09b95997c17dba3021cabd030e9d3"
+    },
+    {
+      "id": "23464",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "For UMKC intercollegiate athletes with demonstrated financial need.",
+      "digest": "b952390e29dc5ebf48df7a0b65c43d97b03b1834eab35bad603e63fea2b7912f"
+    },
+    {
+      "id": "24589",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Geology"
+      ],
+      "gpa": 3,
+      "summary": "For full-time upper-level or graduate geology students with a 3.0 cumulative GPA and U.S. citizenship or permanent residency.",
+      "digest": "a21f6dc49f23dabc670872d7aead4d97c99ab6f788f010e6d2247c51eec758d9"
+    },
+    {
+      "id": "24210",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Life Sciences",
+        "Health Sciences",
+        "Computer Science",
+        "Engineering",
+        "Theatre"
+      ],
+      "gpa": 0,
+      "summary": "For enrolled undergraduate women with financial need in an eligible life science, health science, computing, engineering, or theatre program.",
+      "digest": "16a4bfeb06f4e403f50c74059d1fe70246efa42a182876eab6a2b53ce0364948"
+    },
+    {
+      "id": "22908",
+      "levels": [
+        "Graduate"
+      ],
+      "programs": [
+        "Pharmacy"
+      ],
+      "gpa": 0,
+      "summary": "For first- through third-year PharmD students in good academic standing. A reference from a community or independent pharmacist is required.",
+      "digest": "5224075a1c9ff5d38ce10bf7943ec931834bd69e90431e9d63efa02b35afaa75"
+    },
+    {
+      "id": "23843",
+      "levels": [
+        "Graduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 3.5,
+      "summary": "For full-time graduate nursing students with a cumulative GPA of at least 3.5 and no honor code violations.",
+      "digest": "b74a2b14f7679dfa0207f9f697c7edd3495e4aef7d068c3d60eab37b7fc900ed"
+    },
+    {
+      "id": "23716",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Computer Science"
+      ],
+      "gpa": 3.5,
+      "summary": "For undergraduate and graduate computer science majors with a 3.5 GPA or higher.",
+      "digest": "2a51deea0bfe51df087e75f80c1dc2f0785f8e3922b7ac230952cbbad5a3cc45"
+    },
+    {
+      "id": "22659",
+      "levels": [
+        "Graduate"
+      ],
+      "programs": [
+        "Pharmacy"
+      ],
+      "gpa": 0,
+      "summary": "For students with hospital pharmacy experience and a hospital pharmacist’s reference. Hospital pharmacy career plans receive preference.",
+      "digest": "37640a1c9308902235ab398f9b9cdc0f2825f73a56e39be65b3c62362f0e5f72"
+    },
+    {
+      "id": "23677",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Music"
+      ],
+      "gpa": 0,
+      "summary": "For UMKC Conservatory students, with preference for piano performance students.",
+      "digest": "3d5d08c81e52c5b134484750d89977ef86e415bbddada42f19f5e790c9c52670"
+    },
+    {
+      "id": "24156",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Geology"
+      ],
+      "gpa": 0,
+      "summary": "For UMKC undergraduate or graduate geology students in good academic standing.",
+      "digest": "bc3b63fd36a56eb9ff08e1292aaa08a8df046c42aedea4fe05851a4978492b51"
+    },
+    {
+      "id": "22635",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Music",
+        "Keyboard Studies"
+      ],
+      "gpa": 0,
+      "summary": "For UMKC Conservatory students studying keyboard.",
+      "digest": "847bfd8a42e90265f10dd87f8122469659b5c3b2e57e70be6d065cad294f7df0"
+    },
+    {
+      "id": "24713",
+      "levels": [
+        "Graduate"
+      ],
+      "programs": [
+        "Pharmacy"
+      ],
+      "gpa": 2.5,
+      "summary": "For PharmD students in years one through three with at least a 2.5 GPA and an interest in independent community pharmacy.",
+      "digest": "560113868ef101cd454f19e74999d73708a6277f6e540a087bbc96c591295f46"
+    },
+    {
+      "id": "23075",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "For enrolled UMKC students. First-year students receive priority.",
+      "digest": "f9d6d1fbebc0c583bd75ded88f4ebe845b11759c6c5ec71a3785e395cc1d2d54"
+    }
+  ],
+  "astate": [
+    {
+      "id": "5551",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Marketing"
+      ],
+      "gpa": 0,
+      "summary": "Jonesboro marketing majors must have completed at least 30 credits and two marketing courses at A-State, with at least a 3.25 GPA across their latest 30 credits. Prepare the sponsor’s 250-word response about how you plan to use the degree.",
+      "digest": "f9d33cf3aa0a036b96c93f40f7ed1cab3351500e28831f6edccd560e033bc887"
+    },
+    {
+      "id": "5641",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Management"
+      ],
+      "gpa": 0,
+      "summary": "Jonesboro management majors need at least 60 completed credits.",
+      "digest": "2cd3185908f3ae5fcc520ed24b9180cda739dab5dfa04b8c649a02785ad538ed",
+      "preferences": [
+        "Career interest in human resources"
+      ]
+    },
+    {
+      "id": "5664",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Business"
+      ],
+      "gpa": 2.5,
+      "summary": "College of Business undergraduates need a declared sales emphasis and at least 60 earned credits.",
+      "digest": "c4ab35fdd0abc104521520a3c3d354d3b80720e0e78d08fc10727afb19270f34"
+    },
+    {
+      "id": "5559",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Agricultural Economics",
+        "Agribusiness",
+        "Agricultural Education",
+        "Agricultural Communications",
+        "Horticulture",
+        "Crop Science",
+        "Soil Science",
+        "Environmental Science"
+      ],
+      "gpa": 3,
+      "summary": "Arkansas residents must be juniors, seniors, or graduate students in one of the listed College of Agriculture majors. Applicants must be in good academic standing.",
+      "digest": "5faa07b21a5bf7c0fe9ee5bb6d73f468166ab7b82fd6b3a509b989470d952d50",
+      "requiredResidence": [
+        "AR"
+      ]
+    },
+    {
+      "id": "6098",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 3.25,
+      "summary": "Full-time undergraduates in the College of Liberal Arts and Communication must have completed at least 60 credits.",
+      "digest": "8f93159606751627326ccdf240846474f0c06a6df1eed5c871aefbceaf22aa98"
+    },
+    {
+      "id": "5718",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 2.5,
+      "summary": "Full-time Jonesboro students must participate in the A-State Concert Orchestra and take applied lessons with an A-State strings professor. The orchestra director requires an audition.",
+      "digest": "711841071e8ae6dfd423e44a12ad8642e298a1620f6b132bfac0971fb5e95f66"
+    },
+    {
+      "id": "6163",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Biology"
+      ],
+      "gpa": 3.5,
+      "summary": "Biology undergraduates must have the pre-professional emphasis, demonstrate financial need, and have an ACT score of at least 25. The award can renew under the sponsor’s terms.",
+      "digest": "60c4e862fd06770e2855c484f22d534cc80b00426a189fcb87e8583cb4b8a57e",
+      "preferences": [
+        "Applicants from ARCare counties"
+      ]
+    },
+    {
+      "id": "5629",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Agronomy",
+        "Entomology",
+        "Forestry",
+        "Plant Pathology"
+      ],
+      "gpa": 0,
+      "summary": "For Arkansas residents who are full-time juniors or seniors in agronomy, entomology, forestry, or plant pathology.",
+      "digest": "c12a57a6694ff71f06cedcc2e4356fbe29101bbb6a70cff31f8c1319f97f45b1",
+      "requiredResidence": [
+        "AR"
+      ]
+    },
+    {
+      "id": "5625",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 2.5,
+      "summary": "College of Agriculture students must have completed at least 30 credits.",
+      "digest": "6b5dfc885d3786f2a02902f94465ca9144cd8b5959b1524b7f0ac9b3bacf40a4"
+    },
+    {
+      "id": "5942",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Media"
+      ],
+      "gpa": 0,
+      "summary": "Media undergraduates must have completed at least 30 credits and demonstrate financial need.",
+      "digest": "b993d0f5c59f4b3b13600087adccd2bc0623e913f5b0fe8ac74a0a51cfeb9691"
+    },
+    {
+      "id": "5394",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 2.5,
+      "summary": "For undergraduates majoring in a College of Agriculture program.",
+      "digest": "d2a9d6ec8d50dd5d632670629c2a5cd83d82041859efe9f59f621ab4327f74e0"
+    },
+    {
+      "id": "6081",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Agribusiness",
+        "Agricultural Studies",
+        "Geographic Information Systems",
+        "Plant Science",
+        "Soil Science"
+      ],
+      "gpa": 2.5,
+      "summary": "Arkansas residents must be enrolled full time and have at least 60 credits. Review the sponsor’s list of accepted agriculture and GIS programs.",
+      "digest": "d58874aab6cc2eb6b63236630d93e7ac949b81851cdec0b7b8eec191a4cd1583",
+      "requiredResidence": [
+        "AR"
+      ]
+    },
+    {
+      "id": "5807",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 2.5,
+      "summary": "Full-time College of Agriculture undergraduates need at least 60 credits. Recipients are expected to attend the seed dealers association’s January meeting.",
+      "digest": "85750d2109890664518797ad6aa72e5aa9f89acf23d118517374c9183989acd7",
+      "preferences": [
+        "Arkansas residents"
+      ]
+    },
+    {
+      "id": "5796",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Electrical Engineering"
+      ],
+      "gpa": 3,
+      "summary": "Full-time electrical engineering undergraduates need at least 60 credits. The scholarship is renewable under the sponsor’s rules.",
+      "digest": "2e81a95699fdbf9efafdcad093d741c35743462062ebb35386a893c087f96396"
+    },
+    {
+      "id": "5818",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Biology",
+        "Chemistry",
+        "Computer Science",
+        "Mathematics",
+        "Physics",
+        "Nursing",
+        "Health Professions"
+      ],
+      "gpa": 3,
+      "summary": "Full-time students must have completed their first year and demonstrate financial need. Eligible fields include biology, chemistry, computer science, mathematics, physics, nursing, and health professions.",
+      "digest": "95f0729afcbc1235795961013225f56cca1fe360687ecbacab0b04d085a9497b"
+    },
+    {
+      "id": "5309",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Music"
+      ],
+      "gpa": 0,
+      "summary": "For full-time College of Liberal Arts and Communication undergraduates who play in the jazz band and have earned at least 30 credits.",
+      "digest": "a4e51e42e2c6ee27928dfe69a5a1e04416b3c1007d8f2738702137fecff9d18c"
+    },
+    {
+      "id": "6177",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Clinical Laboratory Science"
+      ],
+      "gpa": 0,
+      "summary": "For Clinical Laboratory Sciences undergraduates ranked in the top half of their program cohort.",
+      "digest": "f4543cf2307371c1903da3efbdac11917c0ee5b686e7e84c9840c9e9fa8c0bbf"
+    },
+    {
+      "id": "6084",
+      "levels": [
+        "Graduate"
+      ],
+      "programs": [
+        "Physical Therapy"
+      ],
+      "gpa": 0,
+      "summary": "For students in their first or second year of Arkansas State’s Doctor of Physical Therapy program.",
+      "digest": "061134d572d782d9d9a8c989bc1bf37c81fab8464103a375e30a7327146ced1f"
+    },
+    {
+      "id": "5444",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Creative Media Production",
+        "Multimedia Journalism"
+      ],
+      "gpa": 0,
+      "summary": "Full-time undergraduates in creative media production or multimedia journalism need at least 30 credits.",
+      "digest": "73649a039459c3a9321fca7385026618c95669b1c0913ef604466c78f8b2dab1",
+      "preferences": [
+        "Students who have worked for The Herald"
+      ]
+    },
+    {
+      "id": "6000",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 3,
+      "summary": "Full-time undergraduates in the College of Liberal Arts and Communication must have at least 60 credits and demonstrate financial need.",
+      "digest": "c1a98c9a8a330f1ab576aa6bc2bc74cc6966e9bf1337f4c3de7f9885165fc1e1"
+    },
+    {
+      "id": "5390",
+      "levels": [
+        "Graduate"
+      ],
+      "programs": [
+        "Business"
+      ],
+      "gpa": 0,
+      "summary": "For full-time Jonesboro students in a College of Business graduate program. The sponsor gives preference to active members of the Graduate Association of Business Students.",
+      "digest": "943c5ce2f6c9d5887994079a48f9d76390ebb5e06a371ca76c714fb95d2d210a"
+    },
+    {
+      "id": "5698",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Engineering"
+      ],
+      "gpa": 2.75,
+      "summary": "Jonesboro engineering undergraduates need at least 30 credits and a GPA of 3.25 in the major, in addition to the stated overall minimum.",
+      "digest": "db0c3993ccf4a3606551e1ec8db6272244ff1d7588fef5bd88cc93c88058b947",
+      "preferences": [
+        "Mechanical engineering first, followed by electrical engineering"
+      ]
+    },
+    {
+      "id": "5917",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 0,
+      "summary": "For full-time students in the second year of the associate degree in nursing who demonstrate financial need.",
+      "digest": "568bf373f41bfa67f42995b00edbd2873dd48dd8a92a8179f51cb4cebb375f5e"
+    },
+    {
+      "id": "5401",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Communication Disorders"
+      ],
+      "gpa": 3,
+      "summary": "For juniors, seniors, or graduate students in communication disorders. The sponsor lists a full-time requirement and a minimum of six credits for graduate applicants. Review the potential renewal terms.",
+      "digest": "2e225dd3ad5c5ae77a0f71279e3afea3aaf7e472496885efde995305f6055e26"
+    },
+    {
+      "id": "5892",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Elementary Education"
+      ],
+      "gpa": 0,
+      "summary": "Jonesboro elementary education majors need at least 30 credits and must demonstrate financial need. The award can renew under the sponsor’s terms.",
+      "digest": "db04d878f16ef81fe89cb3e61e2691da8a1223862401af6dd9ec8e0f89bf8091"
+    },
+    {
+      "id": "6080",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Business",
+        "Professional Selling"
+      ],
+      "gpa": 0,
+      "summary": "Full-time Jonesboro College of Business students need at least 75 credits and an emphasis in professional selling.",
+      "digest": "3c456615849522e44fce747d5c1e07f7eb6ef943da357279653ee9233db3ecdd"
+    },
+    {
+      "id": "5420",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 2.5,
+      "summary": "For undergraduates enrolled full time in the College of Liberal Arts and Communication.",
+      "digest": "b62011cf43e11d1f542ab778baf750e21706c4ac8d74d15ee5ba517d76f34756"
+    },
+    {
+      "id": "5845",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Marketing"
+      ],
+      "gpa": 2.5,
+      "summary": "Full-time marketing majors need at least 60 completed credits.",
+      "digest": "f24daf42ee9234f85d4302a8ae5da0e8078cf74e11560310ba974bd9aaed98fb"
+    },
+    {
+      "id": "5765",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Philosophy"
+      ],
+      "gpa": 3,
+      "summary": "Full-time philosophy majors or minors need at least 60 completed credits.",
+      "digest": "3dde2156dbc698fc76fa9f190d4522bc5e12db7eb04ffaa40d15f5108f9c39d6"
+    },
+    {
+      "id": "5595",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Physics",
+        "Chemistry"
+      ],
+      "gpa": 0,
+      "summary": "For full-time Jonesboro undergraduates in the College of Sciences and Mathematics. The sponsor lists its physics and chemistry concentration requirement.",
+      "digest": "f6ecf28d31de8a917aad1fcb8bf8954e664c98e875e2fe53a8b49f00f2905a29"
+    },
+    {
+      "id": "5779",
+      "levels": [
+        "Graduate"
+      ],
+      "programs": [
+        "Business Administration",
+        "MBA"
+      ],
+      "gpa": 0,
+      "summary": "For Arkansas State students enrolled in an MBA program.",
+      "digest": "70de25f6a10344c82aaf16669c97311d02ab77049d159843d0adec79c5f39bda"
+    },
+    {
+      "id": "6001",
+      "levels": [
+        "High school",
+        "Undergraduate"
+      ],
+      "programs": [
+        "Engineering",
+        "Computer Science"
+      ],
+      "gpa": 0,
+      "summary": "College of Engineering and Computer Science applicants qualify through one of three routes. Incoming first-year students need ACT 23. Continuing students need GPA 2.0 with 30 to 80 credits or GPA 2.5 with at least 80 credits.",
+      "digest": "e3df82e96dd7bc54b93e04e309c19e5234b4cac4a51b0c6eb4cc232fab5c1cbd"
+    },
+    {
+      "id": "5768",
+      "levels": [
+        "High school",
+        "Undergraduate"
+      ],
+      "programs": [
+        "Engineering",
+        "Computer Science"
+      ],
+      "gpa": 0,
+      "summary": "Incoming full-time Jonesboro students in the College of Engineering and Computer Science need an ACT score of at least 21.",
+      "digest": "066bb1556d5e1e33c024bed0bf4fcff27be2c4d7eb4e1864bd977f2898fe0cf3"
+    },
+    {
+      "id": "5795",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Engineering"
+      ],
+      "gpa": 0,
+      "summary": "For engineering undergraduates who have completed at least 30 credits and earned an ACT score of at least 23.",
+      "digest": "40e6d72d22517c165032eaf3c32e7e788af19c80d21b7484a4311a5545df2183"
+    },
+    {
+      "id": "5539",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Human Resources"
+      ],
+      "gpa": 3,
+      "summary": "Full-time Jonesboro undergraduate applicants need at least 60 credits, an emphasis in human resources, and demonstrated financial need.",
+      "digest": "1c6763cb86fbb5543dc15d984ce027d61f9cda47964f4d93e7d228c8d29ff2d8"
+    },
+    {
+      "id": "6194",
+      "levels": [
+        "Graduate"
+      ],
+      "programs": [
+        "Athletic Training"
+      ],
+      "gpa": 0,
+      "summary": "For graduate students majoring in athletic training at the Jonesboro campus.",
+      "digest": "ca31fc9bf8dfeb3a81301448faba0712be8f15483e463d7616a0261ccdbceda2"
+    }
+  ],
+  "pccscholarships": [
+    {
+      "id": "10441",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Architectural Design and Drafting",
+        "Interior Design"
+      ],
+      "gpa": 0,
+      "summary": "For students in the architectural design and drafting or interior design degree programs. Open the individual opportunity for any additional application materials.",
+      "digest": "974a4ee45a285998960c19b14aa152d59f472e47e5b1cc10c6343405c03fd116",
+      "preferences": [
+        "First-generation college students",
+        "Students taking at least six credits"
+      ]
+    },
+    {
+      "id": "10703",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [
+        "Automotive Technology",
+        "Machine Manufacturing Technology",
+        "Computer Aided Drafting and Design"
+      ],
+      "gpa": 0,
+      "summary": "Applicants must be enrolled in automotive, machine manufacturing technology, or computer-aided drafting and design. Check the individual opportunity for its additional questions.",
+      "digest": "aa3c97997a91b2ceb370942da1abfae26d140dfa8cb396ced5eaa7bedf6aea86"
+    },
+    {
+      "id": "10633",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Veterinary Technology"
+      ],
+      "gpa": 2.5,
+      "summary": "Veterinary technology students must have completed at least 12 program credits and demonstrate financial need. Check the award page for its extra materials.",
+      "digest": "7107d3e7d1afab832f8dc9b46f2f3062ea8a21ecd542fe5667504cb92b0f8de6"
+    },
+    {
+      "id": "10246",
+      "levels": [
+        "Trade or vocational"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "For Portland Community College students enrolled in its pre-apprenticeship or trades program.",
+      "digest": "913bcc5eb9b842a98180d5c34a8d4f56bb47ed52136fa1bb8279e70aa467d902",
+      "preferences": [
+        "Students underrepresented in the program, with prior foster care experience, or with transitional housing experience"
+      ]
+    },
+    {
+      "id": "10417",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [],
+      "gpa": 2.5,
+      "summary": "Applicants must be active in improving campus activities or student life at PCC or through its student association. Check the listing for the additional application steps.",
+      "digest": "68b46d578881c7dbdcb5305343badc15e3fe21b41657068904a0f3ff9a74a790"
+    },
+    {
+      "id": "10488",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Geology",
+        "Environmental Science",
+        "Mathematics"
+      ],
+      "gpa": 0,
+      "summary": "For students pursuing a degree in biology, chemistry, physics, geology, environmental science, or mathematics. Review the award-specific questions in the portal.",
+      "digest": "8de778dd2e4376d65647c63b26536569d451ea1b805e0c3642fad50e14df221a"
+    },
+    {
+      "id": "10304",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "For career and technical education degree or certificate students who are in foster care or left it within the previous four years. The foundation considers eligible students through the general application.",
+      "digest": "2dd7a8b918ef926bff6388aee35c95f45c7e9df3d5531a8a119e9dc6b7230d62"
+    },
+    {
+      "id": "10609",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [
+        "Business Administration"
+      ],
+      "gpa": 3,
+      "summary": "For students pursuing a degree or certificate in business administration. Review the individual application materials in the portal.",
+      "digest": "e800c2779dce6c9572933718626f683344e87bbe0746dbd442168dfd686aa873",
+      "preferences": [
+        "International students"
+      ]
+    },
+    {
+      "id": "10265",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [
+        "Building Construction Technology"
+      ],
+      "gpa": 0,
+      "summary": "For students pursuing a building construction technology degree or certificate who demonstrate financial need. Qualifying students receive consideration through the general application.",
+      "digest": "e897a1ce12d08db89043f6bdf07b2e5174923ce443d05158047330a3be0d723e"
+    },
+    {
+      "id": "10476",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Criminal Justice"
+      ],
+      "gpa": 0,
+      "summary": "Criminal justice students pursuing an Associate of Applied Science must demonstrate financial need and complete CJA101 or comparable coursework.",
+      "digest": "94437be22f838a807b4ea60b8d000f79ae5bceecda10f65623bc9bdc120413e1",
+      "preferences": [
+        "Students with at least 24 PCC credits"
+      ]
+    },
+    {
+      "id": "10376",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 0,
+      "summary": "Students must be enrolled in or accepted into PCC nursing and plan to take at least 12 credits per term during the scholarship year.",
+      "digest": "2dc695ba190e1e76a4cafbdb0a0d484ca606fbb5f8b53da4581f28e3e537f585"
+    },
+    {
+      "id": "10465",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [],
+      "gpa": 2.5,
+      "summary": "Applicants must live in qualifying subsidized or low-income housing in Washington County and provide supporting documents. They must enroll in at least six credits during the scholarship year.",
+      "digest": "76e0c3cb9b1de449742ca4e7c35fa19aa37335fe0af67556051c0cb3e693fda6"
+    },
+    {
+      "id": "10154",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [
+        "Computer Information Systems"
+      ],
+      "gpa": 0,
+      "summary": "For students pursuing a computer information systems degree or certificate through PCC’s general application.",
+      "digest": "791e1bdf396ce9b79028422a3ace9a5be02bc506c4de32bfc807b5c44f56477f",
+      "preferences": [
+        "GPA of 3.0 or higher"
+      ]
+    },
+    {
+      "id": "10503",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "The award requires a documented spinal cord injury affecting daily life and studies, financial need, and at least six credits in the scholarship year. Students already enrolled at PCC need a winter-term GPA of at least 2.5.",
+      "digest": "1af90d3b0e26e923360b6019c9e003b3de6a5bf2955f55b1e25876f384ac9152"
+    },
+    {
+      "id": "10345",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [
+        "Welding"
+      ],
+      "gpa": 0,
+      "summary": "For PCC welding students. Check the specific opportunity in the portal for its additional materials.",
+      "digest": "6ff0bed8a8dd813ddddd7efe836092d7142ecf85482e1f866e2f264d7f9a0fb0"
+    },
+    {
+      "id": "10614",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [
+        "Science",
+        "Technology",
+        "Engineering",
+        "Mathematics"
+      ],
+      "gpa": 0,
+      "summary": "For students pursuing a degree or certificate in science, technology, engineering, or math. See the individual award for its full requirements, including financial need.",
+      "digest": "99116c0c7f013b7228a00058d3c11669ed2f13d42e93f99cf433c2da92375e8c"
+    },
+    {
+      "id": "10573",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "Applicants need financial need and must pursue a certificate or associate degree for a career in the arts. The general application considers eligible students.",
+      "digest": "7419df03ce516f9c0964172228cf5c7b5e27e8258163f6980ca44b7040ef433e",
+      "preferences": [
+        "Students pursuing a career in the music industry"
+      ]
+    },
+    {
+      "id": "10638",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [],
+      "gpa": 2.5,
+      "summary": "Applicants need at least 24 PCC credits, participation in a Sylvania Resource Center, and demonstrated leadership that benefited others, including women. Review the required enrollment after selection.",
+      "digest": "e6234fbd28d6132f6e707eca704ee2c66c3f8c90c6988b3f246f99609450bf21"
+    },
+    {
+      "id": "10566",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [
+        "Architectural Design and Drafting",
+        "Interior Design",
+        "Building Construction Technology"
+      ],
+      "gpa": 0,
+      "summary": "For students entering the second year of architectural design and drafting, interior design, or design and build remodeling. Review the award’s additional materials.",
+      "digest": "27986b1ce8a1707d45169cd975117262bda840e2d23f3ec3122e6582bae0de79"
+    },
+    {
+      "id": "10409",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [
+        "Diesel Service Technology",
+        "Electric Power Generation Service"
+      ],
+      "gpa": 0,
+      "summary": "Students must demonstrate financial need and be enrolled in one of the listed diesel service technology or electric power generation degrees or certificates.",
+      "digest": "b6280d156c6373fff9f1705c78596d249b34b3f89a1766eb3ca9ade6da3138c0"
+    },
+    {
+      "id": "10533",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 3,
+      "summary": "Applicants need at least 24 PCC credits by the end of winter term, financial need, and a career goal in teaching or writing. They must be in a transfer program or plan to complete a transfer degree.",
+      "digest": "93908d333e88b374b834d566cc0886e5bbef380853cdb520305c5f944877d6c4"
+    },
+    {
+      "id": "10681",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [
+        "Aviation Science",
+        "Aviation Maintenance Technology"
+      ],
+      "gpa": 0,
+      "summary": "For Aviation Science and Aviation Maintenance Technology students who demonstrate financial need.",
+      "digest": "831c002d4aa69a50a65b1cf7066f00e7358c3e4250cfeb8e5099d44bd6adbbda"
+    },
+    {
+      "id": "10162",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "Applicants must be accepted into a Portland Community College Education Abroad program. The foundation requires additional information for this award.",
+      "digest": "32b0a106c91d515ee255e101047a245f96d450824f539293ed592e37daed50f3"
+    },
+    {
+      "id": "10322",
+      "levels": [
+        "Continuing or nontraditional"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "For students who started in PCC ESOL levels 1 to 3, are in levels 4 to 7 when applying, and will continue ESOL in the upcoming academic year.",
+      "digest": "f687ac0475256221781b686c9ee46ea6ac4953b68b8c5e5a5f7616c6d5603ade"
+    },
+    {
+      "id": "10195",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [
+        "Exercise Science"
+      ],
+      "gpa": 0,
+      "summary": "For students enrolled in the Exercise Science associate degree or certificate. Check the award page for supplemental materials.",
+      "digest": "2af06bda9a804a243fc43911c34cb5d574ce433055c2fad8a837c5e4b25fd81a"
+    },
+    {
+      "id": "10610",
+      "levels": [
+        "High school",
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [
+        "Electronic Engineering Technology"
+      ],
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "gpa": 0,
+      "summary": "Applicants must demonstrate financial need and either be in year one or two of PCC’s Electronic Engineering Technology program or be a high school student planning to attend PCC.",
+      "digest": "5cba05bda6d199c84760e9f5f1471d3c0d5e67a119fb7584eb16514ab1cff31d"
+    },
+    {
+      "id": "10352",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [
+        "Fire Protection Technology"
+      ],
+      "gpa": 2.5,
+      "summary": "For PCC Fire Protection Technology students who have completed at least 18 program credits by the end of winter term. The sponsor considers eligible students through its general application.",
+      "digest": "8ec7abf11ddd4c5cfc8fa49fcdc3218c19707b5a45e9affa302b5072d8f696e6"
+    },
+    {
+      "id": "10567",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "For students pursuing a certificate or associate degree for a career in the arts who demonstrate financial need.",
+      "digest": "65ae5638de49c6360a2aef5cb42256091f59e66a7b7ea18bd62a69c760b43a78"
+    },
+    {
+      "id": "10467",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [
+        "Building Construction Technology",
+        "Architectural Design and Drafting",
+        "Building Inspection",
+        "Electrical Trades",
+        "Drafting Technology and Design"
+      ],
+      "gpa": 2.5,
+      "summary": "For building construction technology and other listed construction programs. Students must complete at least two terms in the program by the end of winter term.",
+      "digest": "1a15da42798989d8de0f27581ee7c475a5615b6cc8bf8aa470f8af3e697c931a"
+    },
+    {
+      "id": "10549",
+      "levels": [
+        "Trade or vocational"
+      ],
+      "programs": [
+        "Welding"
+      ],
+      "gpa": 0,
+      "summary": "For students pursuing a career and technical certificate in welding.",
+      "digest": "ed0394c62c482025ebf57a7704a0bf7813e309863d5ba3214343a23e00c9ef4d",
+      "preferences": [
+        "Students underrepresented in the program, first-generation students, and applicants with high financial need"
+      ]
+    },
+    {
+      "id": "10337",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Landscape Technology"
+      ],
+      "gpa": 3,
+      "summary": "Landscape Technology degree students need at least 24 program credits by the end of winter term and must show a commitment aligned with the Hardy Plant Society of Oregon’s mission.",
+      "digest": "736902f038113dc89bb657173e1dc397c1ce2e15275e36cd1ee043f4366b09be"
+    },
+    {
+      "id": "10678",
+      "levels": [
+        "Undergraduate",
+        "Trade or vocational"
+      ],
+      "programs": [
+        "Welding",
+        "Machine Manufacturing Technology",
+        "Woodworking",
+        "Construction Trades"
+      ],
+      "gpa": 0,
+      "summary": "Applicants must demonstrate financial need and take courses in a covered craft or trade, such as welding, machine manufacturing, woodworking, or construction.",
+      "digest": "71144d0cc7908a652c8932d48916394d82f30b508e9e8044219bb072a49b5a00"
+    },
+    {
+      "id": "10343",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 3,
+      "summary": "Students must attend Rock Creek Campus, pursue humanities coursework, and complete 12 PCC credits by the end of winter term.",
+      "digest": "18abb2a4c40d50a9337a63931b15740d305414799a89a4a3dd886ce6bd710df2"
+    },
+    {
+      "id": "10157",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "For students who show promise or interest in the humanities and arts. The supplemental essay asks what the humanities and arts mean to your education or life.",
+      "digest": "7c24d32842da0b216cb33f32bb86aaa48c5c07814ea9a5790c47025079c5c9f5"
+    }
+  ],
+  "colostate": [
+    {
+      "id": "63905",
+      "displayName": "Max and Patricia Goracke Engineering Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Civil Engineering",
+        "Environmental Engineering"
+      ],
+      "gpa": 0,
+      "summary": "For full-time first-year students in CSU’s Department of Civil and Environmental Engineering.",
+      "digest": "eea625f52876ac3fbc6ab733b7b33ff98e0b8f9f57c85ceb4f1f64e6bf56a095",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "conditions": [
+        "Graduate in the top 10% of your high school class or earn at least a 3.8 cumulative high school GPA.",
+        "CSU checks financial need."
+      ],
+      "preferences": [
+        "Prior U.S. military involvement can receive preference, including active ROTC participation."
+      ],
+      "prospectivePrograms": [
+        "Civil Engineering",
+        "Environmental Engineering"
+      ],
+      "sourceTitle": "MAX AND PATRICIA GORACKE ENGINEERING SCHOLARSHIP",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "63907",
+      "displayName": "Lockheed Martin CSU Alumni Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Business",
+        "Engineering",
+        "Natural Sciences"
+      ],
+      "gpa": 3,
+      "summary": "For full-time first-year undergraduates in CSU’s business, engineering, or natural sciences colleges.",
+      "digest": "f19f8ec991c14bc08ce5ec155ffd4688ea925be0101da119495912fe6448d5c9",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "conditions": [
+        "Show financial need and an overall GPA of at least 3.0."
+      ],
+      "prospectivePrograms": [
+        "Business",
+        "Engineering",
+        "Natural Sciences"
+      ],
+      "sourceTitle": "LOCKHEED MARTIN CSU ALUMNI SCHOLARSHIP",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "63931",
+      "displayName": "Dean’s Advisory Board Engineering Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Engineering"
+      ],
+      "gpa": 0,
+      "summary": "For full-time first-year and second-year students in the Walter Scott Jr. College of Engineering.",
+      "digest": "1c43a97d8eb9ce278d0c4ca6d2ac260c37a993973661043253cf55b51a4e79b7",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman",
+        "College sophomore"
+      ],
+      "conditions": [
+        "Applicants must show financial need."
+      ],
+      "preferences": [
+        "The sponsor favors first-generation or underrepresented students and students interested in engineering organizations."
+      ],
+      "prospectivePrograms": [
+        "Engineering"
+      ],
+      "sourceTitle": "DEAN'S ADVISORY BOARD ENGINEERING SCHOLARSHIP",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "64052",
+      "displayName": "David Hicks Family Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Accounting",
+        "Computer Information Systems",
+        "Finance",
+        "Real Estate",
+        "Marketing",
+        "Management"
+      ],
+      "gpa": 3,
+      "summary": "For incoming full-time CSU first-year students accepted into the College of Business.",
+      "digest": "244a39ee797a3a39869296cd38e7839b30d931cc9f8842df2881df06db26eff9",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "prospectiveOnly": true,
+      "conditions": [
+        "The initial 3.0 minimum is based on high school GPA. CSU assesses financial need.",
+        "Renewal requires reapplying, maintaining an undergraduate GPA of at least 3.0, and continuing to meet the other conditions."
+      ],
+      "prospectivePrograms": [
+        "Accounting",
+        "Computer Information Systems",
+        "Finance",
+        "Real Estate",
+        "Marketing",
+        "Management"
+      ],
+      "sourceTitle": "DAVID HICKS FAMILY SCHOLARSHIP",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "64075",
+      "displayName": "Richard O. Woodfin Family Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "A CSU freshman award open across majors and colleges.",
+      "digest": "841a451ffa2eeff46c963b968957ba103dd48023dab9366f726fb24daed7b60c",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "conditions": [
+        "Applicants must have graduated from a high school in Kit Carson County or Mesa County and currently participate in 4-H."
+      ],
+      "sourceTitle": "RICHARD O. WOODFIN FAMILY SCHOLARSHIP",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "64247",
+      "displayName": "Class of 1956 Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "For full-time CSU first-year students.",
+      "digest": "d76632638c9226ba101740c9b6b8c7b5531bf086428770750f73acad6eeed7fd",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "preferences": [
+        "Selection considers academic record, financial need, leadership, extracurricular involvement, and potential for success."
+      ],
+      "sourceTitle": "CLASS OF 1956 SCHOLARSHIP",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "64337",
+      "displayName": "Bill and Jean Fead Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Civil Engineering",
+        "Environmental Engineering"
+      ],
+      "gpa": 3,
+      "summary": "For incoming CSU freshmen enrolled in civil or environmental engineering.",
+      "digest": "78c21ce58a342b1a2c9ce6ba3b56da464443339c30e09de0429f9b4155cce3c7",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "prospectiveOnly": true,
+      "conditions": [
+        "Maintain at least a 3.0 overall GPA and show extracurricular involvement."
+      ],
+      "prospectivePrograms": [
+        "Civil Engineering",
+        "Environmental Engineering"
+      ],
+      "sourceTitle": "BILL and JEAN FEAD SCHOLARSHIP",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "64484",
+      "displayName": "MyState Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 3.4,
+      "summary": "For full-time incoming CSU first-year undergraduates. All majors may qualify.",
+      "digest": "781d8da1556f92213a63b276f9a60dd2803cfce5ee2661ede20b4867507a59ca",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "prospectiveOnly": true,
+      "requiredResidence": [
+        "CO"
+      ],
+      "conditions": [
+        "Applicants must be Colorado residents with an incoming GPA of at least 3.4. CSU considers financial need beyond Federal Pell Grant thresholds."
+      ],
+      "sourceTitle": "MYSTATE SCHOLARSHIP",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "64602",
+      "displayName": "The Cecil Family Civil and Environmental Engineering Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Civil Engineering",
+        "Environmental Engineering"
+      ],
+      "gpa": 0,
+      "summary": "For full-time first-year CSU undergraduates enrolled in the Department of Civil and Environmental Engineering.",
+      "digest": "81f4bd0c3577a792162143b880f9e496098b0afeda12e8649c994a2879f6b03a",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "requiredResidence": [
+        "CO"
+      ],
+      "preferences": [
+        "First-generation students receive preference. Continued eligibility and academic standing may allow renewal."
+      ],
+      "prospectivePrograms": [
+        "Civil Engineering",
+        "Environmental Engineering"
+      ],
+      "sourceTitle": "THE CECIL FAMILY CIVIL AND ENVIRONMENTAL ENGINEERING SCHOLARSHIP",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "64856",
+      "displayName": "College of Business Mentoring Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Business Administration"
+      ],
+      "gpa": 3,
+      "summary": "For full-time CSU freshmen studying business administration.",
+      "digest": "60eec11449cbc232ffb765b4b28a7fa3c2f7a1a7468a7908a9f9a1d05c1d9377",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "conditions": [
+        "Applicants need an overall 3.0 GPA, participation as a mentee in the College of Business Mentoring Program, and a recommendation from their mentor."
+      ],
+      "prospectivePrograms": [
+        "Business Administration"
+      ],
+      "sourceTitle": "COLLEGE OF BUSINESS MENTORING SCHOLARSHIP",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "65240",
+      "displayName": "Engineering Freshman Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Engineering"
+      ],
+      "gpa": 3.8,
+      "summary": "For incoming freshmen with financial need who plan to register for 28 credits over the first two semesters.",
+      "digest": "0ec3b5e56bb0f8f1a60c8a59ab6445e70d460dd532e4317e89ba951da4026245",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "prospectiveOnly": true,
+      "conditions": [
+        "Applicants need at least a 3.8 high school GPA and either a 1250 SAT or 29 ACT."
+      ],
+      "preferences": [
+        "Priority goes to first-generation students and applicants from economically disadvantaged Colorado high schools."
+      ],
+      "prospectivePrograms": [
+        "Engineering"
+      ],
+      "sourceTitle": "ENGINEERING FRESHMAN SCHOLARSHIP",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "65382",
+      "displayName": "Ed and Carolyn Odell Mechanical Engineering Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Mechanical Engineering"
+      ],
+      "gpa": 3,
+      "summary": "For incoming full-time CSU mechanical engineering students who are first-generation and have financial need.",
+      "digest": "af3846ea37ffd745d7b9052e1ac1411c5c481df27c76cfbcaec5b093d186ca00",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "prospectiveOnly": true,
+      "conditions": [
+        "The sponsor lists a 3.0 minimum for both overall and major GPA. Confirm with CSU how it applies this rule to incoming students."
+      ],
+      "prospectivePrograms": [
+        "Mechanical Engineering"
+      ],
+      "sourceTitle": "ED AND CAROLYN ODELL MECHANICAL ENGINEERING SCHOLARSHIP",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "65829",
+      "displayName": "Economics Alumni Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Economics"
+      ],
+      "gpa": 0,
+      "summary": "For students admitted as CSU freshmen by April 1 who show interest in economics through their admissions application.",
+      "digest": "50b3ebf19afeaefef323436023a2c8c0fe390a7411e8a27628149659fab512df",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "prospectiveOnly": true,
+      "preferences": [
+        "Renewal can continue for up to four years for full-time economics majors who maintain a 3.5 cumulative GPA."
+      ],
+      "prospectivePrograms": [
+        "Economics"
+      ],
+      "sourceTitle": "ECONOMICS ALUMNI SCHOLARSHIP",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "66000",
+      "displayName": "A. A. (Al) and Carol Dyer Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Forestry"
+      ],
+      "gpa": 0,
+      "summary": "For first-generation CSU freshmen in the Warner College of Natural Resources forestry program.",
+      "digest": "27158ee8e69a9cbc4d3e92236cc8114db943c45d882579d4f3a749a7f1c02050",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "prospectivePrograms": [
+        "Forestry"
+      ],
+      "sourceTitle": "A. A. (AL) and CAROL DYER SCHOLARSHIP",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "66507",
+      "displayName": "Valdez First Generation College Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Business Administration"
+      ],
+      "gpa": 3.5,
+      "summary": "For first-generation incoming freshmen accepted into CSU’s College of Business who intend to pursue business administration.",
+      "digest": "a3050c7cd5a179263ad8d19e15aa2c25d547fee93526ac4d18c992aaec094808",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "prospectiveOnly": true,
+      "conditions": [
+        "Applicants need a 3.5 cumulative high school GPA, verified financial need, and a written explanation of how their goals lead toward a business career."
+      ],
+      "preferences": [
+        "The first preference is for Colorado residents who graduated from a Colorado high school. The secondary preference is for out-of-state students.",
+        "Renewal requires at least a 3.2 CSU GPA and continued eligibility."
+      ],
+      "prospectivePrograms": [
+        "Business Administration"
+      ],
+      "sourceTitle": "VALDEZ FIRST GENERATION COLLEGE SCHOLARSHIP",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "66632",
+      "displayName": "Campos Scholars Program",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Engineering"
+      ],
+      "gpa": 3.2,
+      "summary": "For full-time first-year students in CSU’s Walter Scott Jr. College of Engineering.",
+      "digest": "592ebb0e1b4787e5847c8e6c0c93d3e3d48194aa1731e0950914244b0cb8f82d",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "requiredResidence": [
+        "CO"
+      ],
+      "conditions": [
+        "Applicants must be first-generation, have financial need, and meet the 3.2 GPA minimum.",
+        "Recipients must stay involved in one of the engineering student organizations named by CSU."
+      ],
+      "preferences": [
+        "Prior participation in the Campos Envision Summer Camp can receive preference. Renewal has separate credit, GPA, and participation requirements."
+      ],
+      "prospectivePrograms": [
+        "Engineering"
+      ],
+      "sourceTitle": "CAMPOS SCHOLARS PROGRAM",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "66652",
+      "displayName": "CSU Canvas Scholar’s Award",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 3,
+      "summary": "For first-time freshmen admitted to CSU who are Colorado residents, are first-generation, and show financial need.",
+      "digest": "1ad60960d413147c1ccbefd14bffbc1b6e294eba58a493c650705ed174e84aec",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "prospectiveOnly": true,
+      "requiredResidence": [
+        "CO"
+      ],
+      "conditions": [
+        "Applicants need at least a 3.0 high school GPA and must complete the CSUSA essay.",
+        "The sponsor describes $2,500 a year for up to four years. Continuing payments require full-time enrollment and a 3.0 GPA."
+      ],
+      "sourceTitle": "CSU Canvas Scholar's Award",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "67082",
+      "displayName": "Colorado Power Council Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Agricultural Sciences",
+        "Business",
+        "Engineering",
+        "Natural Resources",
+        "Natural Sciences"
+      ],
+      "gpa": 3,
+      "summary": "For incoming CSU freshmen in the five participating colleges.",
+      "digest": "dad7b9370769e2b51ddbed7061773f3fbbb78d16033c2302c809f5a88bafe7c9",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "prospectiveOnly": true,
+      "requiredResidence": [
+        "CO"
+      ],
+      "conditions": [
+        "Applicants must be Colorado residents with at least a 3.0 cumulative GPA."
+      ],
+      "preferences": [
+        "An award may renew for three more undergraduate years while the recipient continues to meet the requirements."
+      ],
+      "prospectivePrograms": [
+        "Agricultural Sciences",
+        "Business",
+        "Engineering",
+        "Natural Resources",
+        "Natural Sciences"
+      ],
+      "sourceTitle": "COLORADO POWER COUNCIL SCHOLARSHIP",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "67322",
+      "displayName": "Carl Rohwer Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Civil Engineering"
+      ],
+      "gpa": 3,
+      "summary": "For Colorado residents starting CSU as civil engineering freshmen with career plans in the field.",
+      "digest": "960054bd9ac967816869c8fd65f7ab230512b2fc1a20c18424dfbe93e0b78173",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "requiredResidence": [
+        "CO"
+      ],
+      "conditions": [
+        "The sponsor lists a 3.0 cumulative GPA and 14 credits per semester in its standard engineering curriculum."
+      ],
+      "preferences": [
+        "Selection weighs math and science aptitude, leadership, character, and diligence. Financial need is considered when candidates are otherwise equally qualified."
+      ],
+      "prospectivePrograms": [
+        "Civil Engineering"
+      ],
+      "sourceTitle": "CARL ROHWER SCHOLARSHIP",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "67327",
+      "displayName": "Davidson Agricultural Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Agricultural Sciences",
+        "Agricultural Business",
+        "Agricultural Biology",
+        "Agricultural Education",
+        "Animal Science",
+        "Equine Science",
+        "Environmental and Natural Resource Economics",
+        "Livestock Business Management",
+        "Soil and Crop Sciences",
+        "Landscape Architecture",
+        "Environmental Horticulture",
+        "Horticulture"
+      ],
+      "gpa": 2.5,
+      "summary": "For full-time or part-time CSU freshmen enrolled in the College of Agricultural Sciences.",
+      "digest": "d35e24b57fc31b3f50eb088584ce7410a4228791fa3554a768ed3df3552e7458",
+      "prospectiveLevels": [
+        "High school"
+      ],
+      "prospectiveSchoolYears": [
+        "High school senior"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "conditions": [
+        "Applicants must show financial need and maintain an overall GPA of 2.5 or higher."
+      ],
+      "prospectivePrograms": [
+        "Agricultural Sciences",
+        "Agricultural Business",
+        "Agricultural Biology",
+        "Agricultural Education",
+        "Animal Science",
+        "Equine Science",
+        "Environmental and Natural Resource Economics",
+        "Livestock Business Management",
+        "Soil and Crop Sciences",
+        "Landscape Architecture",
+        "Environmental Horticulture",
+        "Horticulture"
+      ],
+      "sourceTitle": "DAVIDSON AGRICULTURAL SCHOLARSHIP",
+      "closesOn": "02-01"
+    },
+    {
+      "id": "63769",
+      "displayName": "Abby Scott Memorial Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Agricultural Sciences"
+      ],
+      "gpa": 2.75,
+      "summary": "For CSU juniors and seniors in agricultural sciences who are on the Livestock Judging Team or can show interest in joining.",
+      "digest": "8ff70dadab7d4ea307f92dd227d05bdab09cd31f54c6dddc24912cda8a4f4383",
+      "requiredSchoolYears": [
+        "College junior",
+        "College senior"
+      ],
+      "conditions": [
+        "Applicants need a cumulative GPA of at least 2.75."
+      ],
+      "sourceTitle": "ABBY SCOTT MEMORIAL SCHOLARSHIP",
+      "closesOn": "03-01"
+    },
+    {
+      "id": "64232",
+      "displayName": "Adolphus Busch V Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Fermentation and Food Science",
+        "Fermentation Science"
+      ],
+      "gpa": 0,
+      "summary": "For full-time undergraduates in CSU’s fermentation and food science program.",
+      "digest": "e611979a8bc073c9ef06dc9c634782fdda3eb62c14304c35e513071582098777",
+      "conditions": [
+        "Applicants must be first-generation students and demonstrate financial need as determined by CSU."
+      ],
+      "sourceTitle": "ADOLPHUS BUSCH V SCHOLARSHIP",
+      "closesOn": "03-01"
+    },
+    {
+      "id": "64312",
+      "displayName": "Agricultural Biology Graduate Scholarship",
+      "levels": [
+        "Graduate"
+      ],
+      "programs": [
+        "Plant Pathology",
+        "Weed Science"
+      ],
+      "gpa": 0,
+      "summary": "For students currently in CSU’s graduate plant pathology and weed science program.",
+      "digest": "da2c8767816dd092777d74a4bad284f46e44411ccb453d9fb9c123fd2f4f3981",
+      "conditions": [
+        "Complete at least one semester in the program and maintain good academic performance."
+      ],
+      "preferences": [
+        "The sponsor considers academic record, commitment to the field, and campus or department involvement."
+      ],
+      "sourceTitle": "AGRICULTURAL BIOLOGY GRADUATE SCHOLARSHIP",
+      "closesOn": "03-01"
+    },
+    {
+      "id": "64573",
+      "displayName": "ACS-Hach Land Grant Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Chemistry"
+      ],
+      "gpa": 3,
+      "summary": "For full-time CSU chemistry undergraduates who plan to teach chemistry at the high-school level.",
+      "digest": "0fd58a3f31aaeed89c157e4b2f1580b58c536dfd3be2c9abe3c05533cbda5f58",
+      "conditions": [
+        "Applicants need a cumulative 3.0 GPA or equivalent and must be U.S. citizens or lawful permanent residents."
+      ],
+      "preferences": [
+        "Financial need serves as a tiebreaker. Renewal can extend through the coursework needed for the degree and teaching certification."
+      ],
+      "sourceTitle": "ACS-HACH LAND GRANT SCHOLARSHIP",
+      "closesOn": "03-01"
+    },
+    {
+      "id": "64595",
+      "displayName": "A. M. Binkley Memorial Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Floriculture",
+        "Ornamental Horticulture"
+      ],
+      "gpa": 0,
+      "summary": "For CSU sophomores, juniors, and seniors in floriculture or ornamental horticulture.",
+      "digest": "50e939613bce15bab99c8704879f59943ea5bfc277404152bcd6af99d98e484c",
+      "requiredSchoolYears": [
+        "College sophomore",
+        "College junior",
+        "College senior"
+      ],
+      "preferences": [
+        "Selection considers academic performance, leadership, interest in horticulture, need, and commitment to the field."
+      ],
+      "sourceTitle": "A. M. BINKLEY MEMORIAL SCHOLARSHIP",
+      "closesOn": "03-01"
+    },
+    {
+      "id": "64791",
+      "displayName": "Accounting Department Scholarship",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Accounting"
+      ],
+      "gpa": 3,
+      "summary": "For full-time CSU students pursuing a bachelor’s or Master of Science degree with an accounting concentration.",
+      "digest": "16db0f6324a85af8ff3e590d856bbe3d6995b6e272cba1b69f7492c688dbc204",
+      "conditions": [
+        "Applicants need a GPA of at least 3.0 and a record of student leadership and volunteering."
+      ],
+      "sourceTitle": "ACCOUNTING DEPARTMENT SCHOLARSHIP",
+      "closesOn": "03-01"
+    },
+    {
+      "id": "64977",
+      "displayName": "Alok Mehta 9-11 Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Biochemistry",
+        "Molecular Biology"
+      ],
+      "gpa": 3,
+      "summary": "A nonrenewable award for CSU undergraduates majoring in biochemistry and molecular biology.",
+      "digest": "7e41471a1b758f83afaf79eba9e9d6beb191d38cab608d302a714f8136debe97",
+      "conditions": [
+        "Applicants must show financial need and have a cumulative GPA of 3.0 or above."
+      ],
+      "preferences": [
+        "The sponsor favors Triangle Fraternity participation, work with the Boys and Girls Club, or other community involvement."
+      ],
+      "sourceTitle": "ALOK MEHTA 9-11 SCHOLARSHIP/BIOCHEMISTRY AND MOLECULAR BIOLOGY",
+      "closesOn": "03-01"
+    },
+    {
+      "id": "66227",
+      "displayName": "Alexander Bennett Campbell V Online MBA Scholarship",
+      "levels": [
+        "Graduate"
+      ],
+      "programs": [
+        "MBA",
+        "Business Administration"
+      ],
+      "gpa": 0,
+      "summary": "For students enrolled in CSU’s online MBA program.",
+      "digest": "7e96612efffa02ca09c26ca962c8abf8391c761b19a741b4e22f2478f1717905",
+      "conditions": [
+        "CSU must verify financial need."
+      ],
+      "preferences": [
+        "Students employed in extractive industries, including oil, gas, or mining, receive preference."
+      ],
+      "sourceTitle": "ALEXANDER BENNETT CAMPBELL V, ONLINE MBA SCHOLARSHIP",
+      "closesOn": "03-01"
+    },
+    {
+      "id": "66373",
+      "displayName": "Agricultural Education Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Agricultural Education"
+      ],
+      "gpa": 0,
+      "summary": "For agricultural education majors enrolled in CSU’s Department of Agricultural and Resource Economics.",
+      "digest": "8467599cb80895a051718cd076cad99913633d21088fffbb3f5c8ac045eef0a2",
+      "sourceTitle": "AGRICULTURAL EDUCATION SCHOLARSHIP",
+      "closesOn": "03-01"
+    },
+    {
+      "id": "66533",
+      "displayName": "Alex Kramer Chemistry Scholarship",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Chemistry"
+      ],
+      "gpa": 2,
+      "summary": "For CSU undergraduates enrolled in the Chemistry Department.",
+      "digest": "b088a7fdbf977cb4e3a63cf192f1ee84e2c258089d20b4bf766a16821cca0ed2",
+      "conditions": [
+        "Maintain a 2.0 cumulative GPA and submit the sponsor’s essay about the impact of mental health or substance use."
+      ],
+      "preferences": [
+        "The sponsor favors Colorado residents, juniors or seniors, and full-time students."
+      ],
+      "sourceTitle": "ALEX KRAMER CHEMISTRY SCHOLARSHIP",
+      "closesOn": "03-01"
+    }
+  ],
+  "fresnostate": [
+    {
+      "id": "31881",
+      "programs": [],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "summary": "This memorial award recognizes academic promise in the College of Arts and Humanities.",
+      "conditions": [
+        "Declare a major in the College of Arts and Humanities.",
+        "Remain in good academic standing."
+      ],
+      "preferences": [
+        "First-generation students with a commitment to community service."
+      ],
+      "sourceTitle": "Susan Hunter Hancock and Jack E. Hancock Scholarship",
+      "closesOn": "03-02",
+      "digest": "f9978bec2fc08742bd44c9ea80ecbf7b73ef456b2d3f2ea299b9f8be88dec6e9"
+    },
+    {
+      "id": "32123",
+      "programs": [],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate"
+      ],
+      "requiredSchoolYears": [
+        "College junior",
+        "College senior"
+      ],
+      "verifiedEligibility": [
+        "need-based"
+      ],
+      "summary": "The Gary L. Crooker Memorial Scholarship funds one agricultural student in each of the junior and senior years.",
+      "conditions": [
+        "Study agriculture as a junior or senior. Viticulture majors are excluded.",
+        "Selection considers academics, leadership, character and educational promise.",
+        "Submit a FAFSA or California Dream Act Application early enough for Fresno State to calculate financial need before the scholarship deadline."
+      ],
+      "sourceTitle": "Gary L. Crooker Memorial Scholarship",
+      "closesOn": "03-02",
+      "digest": "84ef2741ca8434769cd760bf5063cec9be07665a28f65cf75d9d49a5cfd3d91a"
+    },
+    {
+      "id": "32162",
+      "programs": [
+        "Psychology"
+      ],
+      "gpa": 3,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "verifiedEligibility": [
+        "need-based"
+      ],
+      "summary": "An alumni association award for a Fresno State psychology student with academic achievement and interests beyond the major.",
+      "conditions": [
+        "Pursue an undergraduate or graduate psychology degree with a 3.0 cumulative GPA.",
+        "Show academic accomplishment and varied interests. The sponsor offers examples such as travel, arts and humanities.",
+        "Submit a FAFSA or California Dream Act Application early enough for Fresno State to calculate financial need before the scholarship deadline."
+      ],
+      "sourceTitle": "Fresno State Alumni Association - Alan Button Memorial Scholarship",
+      "closesOn": "03-02",
+      "digest": "387a3e0e02c34e27bb3f7decf76899ae1359fe7b56d8d99909df703816e8e305",
+      "writing": {
+        "digest": "2437bb6b52b5004fb145a9047b25e5a028de66b412bf16d812864426290df373",
+        "prompt": "Describe the interests you pursue beyond psychology. The sponsor gives travel, the arts and the humanities as examples."
+      }
+    },
+    {
+      "id": "32265",
+      "programs": [
+        "Speech Communication"
+      ],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate"
+      ],
+      "verifiedEligibility": [
+        "need-based"
+      ],
+      "summary": "The Speech Communication department supports students who plan to major and pursue a career in the field.",
+      "conditions": [
+        "Plan to major in speech communication and demonstrate academic potential and career interest.",
+        "Submit a FAFSA or California Dream Act Application early enough for Fresno State to calculate financial need before the scholarship deadline."
+      ],
+      "sourceTitle": "Anthony J. Perella Jr. Memorial Scholarship",
+      "closesOn": "03-02",
+      "digest": "3e6b721aef60be23751c9a6274dfadafca532793d8524eb93db5c0f85ee05c94",
+      "writing": {
+        "digest": "79961b1aecbaeb820956f38ee94ecbf990beca8273addee442b8919da1e59b84",
+        "prompt": "If you are interested in a degree in communication or in a career that uses oral and written communication, describe what draws you to it."
+      }
+    },
+    {
+      "id": "32311",
+      "programs": [],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "summary": "A $500 award for students who have studied film through Fresno State’s media and journalism department.",
+      "conditions": [
+        "Enroll in at least one film course in the Department of Media, Communications and Journalism. Selection considers educational promise."
+      ],
+      "sourceTitle": "John Kelly Memorial Scholarship",
+      "closesOn": "03-02",
+      "digest": "ba98bfcee954ec7dc2989103c87bc901562bfce4c07a23ea1a3e154bcde99be5"
+    },
+    {
+      "id": "32437",
+      "programs": [
+        "Accounting"
+      ],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate"
+      ],
+      "requiredSchoolYears": [
+        "College junior",
+        "College senior"
+      ],
+      "summary": "An accounting scholarship for junior and senior students enrolled full-time.",
+      "conditions": [
+        "Declare accounting and enroll full-time as a junior or senior."
+      ],
+      "preferences": [
+        "Seniors receive priority."
+      ],
+      "sourceTitle": "Rolein G. Hiatt Memorial Scholarship",
+      "closesOn": "03-02",
+      "digest": "c9132915a03d31a5f2d2982a3d23faf126ecc9ae0ba52ceb72fc71a3345ec596"
+    },
+    {
+      "id": "32549",
+      "programs": [
+        "Agricultural Business",
+        "Plant Science"
+      ],
+      "gpa": 3,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "summary": "Supports Fresno State agricultural business and plant science students with plans to contribute to agriculture.",
+      "conditions": [
+        "Major in agricultural business or plant science and earn at least a 3.0 overall GPA.",
+        "Explain in your cover letter how your career plans would contribute to agriculture."
+      ],
+      "documents": [
+        "One-page resume",
+        "Cover letter of no more than one page"
+      ],
+      "sourceTitle": "Rodger and Margaret Jensen Scholarship",
+      "closesOn": "03-02",
+      "digest": "8c168330b28cc90522ce19ebe3948b291ea6402413b5b7469b58dbd9cc4c72c1",
+      "writing": {
+        "digest": "9cacb232015d03b88249667f93694b0118ac7efc2e01dc628bf70167ae6a77a3",
+        "prompt": "Draft a cover letter of no more than one page. Explain your career goals and the contribution you hope to make to agriculture. The application also asks for a separate one-page résumé."
+      }
+    },
+    {
+      "id": "32565",
+      "programs": [],
+      "gpa": 3,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "summary": "Supports Fresno State Library student assistants who have a record of scholarship and service and an interest in the social sciences.",
+      "conditions": [
+        "Work directly for the Fresno State Library as a current student assistant. Employment by another office located inside the library does not qualify.",
+        "Enroll at least part-time with a 3.0 GPA and maintain good academic standing."
+      ],
+      "sourceTitle": "William Dienstein Library Work Scholarship",
+      "closesOn": "11-29",
+      "digest": "7092b5055a83be15b7af07be1e94eed44d5c5ca006312dfe25f9daf598b157e2"
+    },
+    {
+      "id": "32605",
+      "programs": [
+        "Civil Engineering",
+        "Surveying"
+      ],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "requiredResidence": [
+        "CA"
+      ],
+      "verifiedEligibility": [
+        "need-based"
+      ],
+      "summary": "An award for civil engineering and surveying students from four California counties.",
+      "conditions": [
+        "Be from Fresno, Madera, Kings or Tulare County and major in civil engineering or surveying.",
+        "Submit a FAFSA or California Dream Act Application early enough for Fresno State to calculate financial need before the scholarship deadline."
+      ],
+      "sourceTitle": "James A. Ross Memorial Scholarship",
+      "closesOn": "03-02",
+      "digest": "834607f3176734fa32b259ff1d4baab52ae0ca41ac6e2271f5ca8f89c182a5ed"
+    },
+    {
+      "id": "32653",
+      "programs": [],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "verifiedEligibility": [
+        "need-based"
+      ],
+      "summary": "Offers aid to students in Fresno State’s Jordan College of Agricultural Sciences and Technology.",
+      "conditions": [
+        "Declare a major in Jordan College and remain in good academic standing.",
+        "Submit a FAFSA or California Dream Act Application early enough for Fresno State to calculate financial need before the scholarship deadline."
+      ],
+      "sourceTitle": "School of Agricultural Sciences and Technology Award",
+      "closesOn": "03-02",
+      "digest": "49e19fde05c9d38959953774a3da99e316a9f2ab7daf10643df51bfdec5a0fb9"
+    },
+    {
+      "id": "32684",
+      "programs": [
+        "Biology"
+      ],
+      "gpa": 3,
+      "levels": [
+        "Undergraduate"
+      ],
+      "summary": "Supports Fresno State biology students in the College of Science and Mathematics.",
+      "conditions": [
+        "Enroll full-time in biology and maintain at least a 3.0 GPA.",
+        "Show motivation to complete the biology degree."
+      ],
+      "sourceTitle": "Gina Arce Memorial Scholarship",
+      "closesOn": "03-02",
+      "digest": "567234fc42ea3bfd9b0a9bcb7b5cbfe6eb45ad7e50c16422467b0d4a3baf6265"
+    },
+    {
+      "id": "32702",
+      "programs": [],
+      "gpa": 2.5,
+      "levels": [
+        "Undergraduate"
+      ],
+      "requiredSchoolYears": [
+        "College sophomore",
+        "College junior",
+        "College senior"
+      ],
+      "summary": "Supports Fresno State sophomores, juniors or seniors pursuing a helping profession who have volunteered in their community.",
+      "conditions": [
+        "Enroll full-time at Fresno State.",
+        "Be a sophomore, junior or senior with a cumulative GPA of at least 2.50. Study for a helping profession and show past volunteer work."
+      ],
+      "preferences": [
+        "Plans to work with underserved or immigrant communities or on immigration issues, and volunteer experience serving those groups."
+      ],
+      "sourceTitle": "Carlos R. Marquez-Perez Scholarship",
+      "closesOn": "03-02",
+      "digest": "c06eb386b498072fa58523edbbe9f059affa7a4fcd0ca7d68fb2c968fc89e046",
+      "writing": {
+        "digest": "284a26ff4fa9329ce68d3f24874e971eb5c2a3f9b11f8db52fc0927f34326c8b",
+        "prompt": "If you plan to help underserved populations or immigrant communities through your field, describe how you intend to help."
+      }
+    },
+    {
+      "id": "32822",
+      "programs": [],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "verifiedEligibility": [
+        "need-based"
+      ],
+      "summary": "An educational grant for students who have taken coursework in Armenian studies and are interested in its history and culture.",
+      "conditions": [
+        "Complete or enroll in at least one Fresno State Armenian Studies course by the time you receive the award.",
+        "Demonstrate an interest in Armenian history and culture.",
+        "Submit a FAFSA or California Dream Act Application early enough for Fresno State to calculate financial need before the scholarship deadline."
+      ],
+      "sourceTitle": "Yervant and Rose Levonian Educational Grant",
+      "closesOn": "03-02",
+      "digest": "c872cf27ddb08893695a31767a4daf7f7549734962fb2e2a043d09ae5b829d51"
+    },
+    {
+      "id": "32842",
+      "programs": [
+        "Political Science"
+      ],
+      "gpa": 3,
+      "levels": [
+        "Undergraduate"
+      ],
+      "requiredSchoolYears": [
+        "College junior",
+        "College senior"
+      ],
+      "summary": "An alumni association award for Fresno State political science juniors and seniors.",
+      "conditions": [
+        "Declare political science and maintain a 3.0 cumulative GPA as a junior or senior."
+      ],
+      "preferences": [
+        "Graduates of Fresno High School in Fresno, California."
+      ],
+      "sourceTitle": "Fresno State Alumni Association - Lawrence E. Salinas Scholarship",
+      "closesOn": "03-02",
+      "digest": "bdc7a06aef10672087c7a6ef1507f73b467d075c2a448ce2333bd2c74b05d97a"
+    },
+    {
+      "id": "32878",
+      "programs": [],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate"
+      ],
+      "summary": "Supports undergraduates who use Fresno State’s Learning Center or Services for Students with Disabilities.",
+      "conditions": [
+        "Use one of the two campus support services while pursuing an undergraduate degree."
+      ],
+      "preferences": [
+        "Students with learning disabilities receive priority. The sponsor may also prefer incoming freshmen with a 2.5 cumulative GPA."
+      ],
+      "sourceTitle": "Kari Jorgensen Memorial Scholarship",
+      "closesOn": "03-02",
+      "digest": "00441e3ce3e46fe700bb868a1840af51bbc66eb02f231138f802e8d806441e19"
+    },
+    {
+      "id": "33016",
+      "programs": [],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "verifiedEligibility": [
+        "need-based"
+      ],
+      "summary": "A need-based award for Fresno State students with an interest in an architecture career.",
+      "conditions": [
+        "Show interest in architecture or a related career and demonstrate educational promise.",
+        "Submit a FAFSA or California Dream Act Application early enough for Fresno State to calculate financial need before the scholarship deadline."
+      ],
+      "sourceTitle": "W.D. Coates Memorial Scholarship in Architecture",
+      "closesOn": "03-02",
+      "digest": "813c357ea8e1e2980b8107c7f283f2d6b5897d53040619d28be21cb2844826e5",
+      "writing": {
+        "digest": "01497aed5efd20887c17d3128856177f9bc1a1e68f698c4039b15bcf5299c009",
+        "prompt": "If you are considering a career in architecture, explain what interests you about it."
+      }
+    },
+    {
+      "id": "33035",
+      "programs": [],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "summary": "A memorial scholarship for students with a major in Fresno State’s business school.",
+      "conditions": [
+        "Major in the School of Business and Administrative Sciences."
+      ],
+      "sourceTitle": "Dwight N. Nielsen Memorial Scholarship",
+      "closesOn": "03-02",
+      "digest": "42f6d6129f9fb12ae14c2fa0a18bb99a34113ddfe672b13a0c63cb2aa4def959"
+    },
+    {
+      "id": "33097",
+      "programs": [
+        "Journalism"
+      ],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate"
+      ],
+      "requiredSchoolYears": [
+        "College sophomore",
+        "College junior",
+        "College senior"
+      ],
+      "summary": "A journalism award for Fresno State students who have reached at least their sophomore year.",
+      "conditions": [
+        "Be a journalism major with sophomore standing or higher."
+      ],
+      "preferences": [
+        "Students following the news-editorial option."
+      ],
+      "sourceTitle": "Dayle H. Molen Journalism Scholarship",
+      "closesOn": "03-02",
+      "digest": "537e841bf15c75ce1cae4683e6c39a66a78b588d5ad246137d3988403c6c9dd8"
+    },
+    {
+      "id": "33192",
+      "programs": [
+        "Nursing",
+        "Public Health",
+        "Physical Therapy",
+        "Kinesiology"
+      ],
+      "gpa": 3,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "summary": "Supports Fresno State juniors, seniors and graduate students in four health and movement disciplines.",
+      "conditions": [
+        "Be admitted and enrolled in nursing, public health, physical therapy or kinesiology as a junior, senior or graduate student.",
+        "Maintain a GPA of at least 3.0."
+      ],
+      "sourceTitle": "Paulo and Corinne Soares Scholarship",
+      "closesOn": "03-02",
+      "digest": "5fe92588814a40b59ecb2bfba11df96146d39a9f6c1bb5aa8e9630d786cdf07b"
+    },
+    {
+      "id": "33195",
+      "programs": [
+        "Music",
+        "Piano Performance"
+      ],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "summary": "A music scholarship for talented performers whose main instrument is piano.",
+      "conditions": [
+        "Plan to major in music with piano performance as the emphasis. Demonstrate strong piano ability."
+      ],
+      "sourceTitle": "Miriam Fox Withrow Scholarship in Piano",
+      "closesOn": "03-02",
+      "digest": "1b9938a5adcaf92774d507b172cc5e58761634f383c27a5c574c3e18041d25c5"
+    },
+    {
+      "id": "33241",
+      "programs": [
+        "Music"
+      ],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "summary": "Supports members of Fresno State’s Clendenin Brass Quintet who are studying music.",
+      "conditions": [
+        "Major in music and participate in the Clendenin Brass Quintet.",
+        "Remain in good academic standing."
+      ],
+      "sourceTitle": "Clendenin Brass Scholarship",
+      "closesOn": "03-02",
+      "digest": "7286bd52b2b69b1f8a07ae20192ae7ca4d435b37d4b5eabbffc670b2668555bf"
+    },
+    {
+      "id": "33312",
+      "programs": [
+        "Graphic Design",
+        "Animation",
+        "Intermedia"
+      ],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate"
+      ],
+      "summary": "A Fresno State arts scholarship for students in graphic design or the alternate animation and intermedia pathway.",
+      "conditions": [
+        "Major in Fine Arts in Graphic Design or Art in Animation/Intermedia."
+      ],
+      "preferences": [
+        "The sponsor prioritizes Fine Arts in Graphic Design."
+      ],
+      "sourceTitle": "Nicholas Vicente Aleman Scholarship for the Arts",
+      "closesOn": "03-02",
+      "digest": "464375d96e9766a94073f37812a4ff70ca1e149455c4316b38cdeaefbcdfdbfb"
+    },
+    {
+      "id": "33318",
+      "programs": [
+        "Engineering"
+      ],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "summary": "Available to Fresno State students who major in engineering.",
+      "conditions": [
+        "Major in engineering at Fresno State."
+      ],
+      "sourceTitle": "Charles C. Buckley Engineering Scholarship",
+      "closesOn": "03-02",
+      "digest": "7d3f6f4b865101dea87762f4196a63a81834d6e34fb9280865e9823fd3558800"
+    },
+    {
+      "id": "33334",
+      "programs": [],
+      "gpa": 3.8,
+      "levels": [
+        "Undergraduate"
+      ],
+      "summary": "An award for students already admitted to the Lyles College of Engineering Honors Program.",
+      "conditions": [
+        "Be an enrolled Fresno State student in the Lyles honors program, in at least junior standing or a transfer student.",
+        "Hold U.S. citizenship and have a minimum overall GPA of 3.8."
+      ],
+      "preferences": [
+        "Electrical engineering majors."
+      ],
+      "sourceTitle": "Ranjit Sufi Honors Scholarship",
+      "closesOn": "03-02",
+      "digest": "a5aa132ec624f7931f665853b24e5132af04d92727ff013fb35355ec40117c3f"
+    },
+    {
+      "id": "33342",
+      "programs": [
+        "Mechanical Engineering"
+      ],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "summary": "Supports Fresno State mechanical engineering students in good academic standing.",
+      "conditions": [
+        "Major in mechanical engineering.",
+        "Remain in good academic standing."
+      ],
+      "sourceTitle": "Steve Azmi Abulail Scholarship",
+      "closesOn": "03-02",
+      "digest": "52e5954bbb2b6b8ee1262319b17154eed874f2615481e888b4074ecdfb25ca0a"
+    },
+    {
+      "id": "33355",
+      "programs": [
+        "Civil Engineering"
+      ],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "summary": "A $2,500 scholarship for civil engineering students in the water resources option.",
+      "conditions": [
+        "Enroll in the civil engineering water resources option and maintain good academic standing."
+      ],
+      "sourceTitle": "Richard L. Schafer Memorial Scholarship",
+      "closesOn": "03-02",
+      "digest": "aa10c54d0f1eb139c35a0ba41b3ef31ad54630a16174ed9ad8a565f4df586fda"
+    },
+    {
+      "id": "33386",
+      "programs": [],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "verifiedEligibility": [
+        "need-based"
+      ],
+      "summary": "Supports students returning to school after a long break who can show academic promise and financial need.",
+      "conditions": [
+        "Enter Fresno State after at least five years away from an educational institution.",
+        "Submit a FAFSA or California Dream Act Application early enough for Fresno State to calculate financial need before the scholarship deadline."
+      ],
+      "sourceTitle": "Lucille Cummings Memorial Scholarship",
+      "closesOn": "03-02",
+      "digest": "669f42abacab8425b2b84056480d43bac2490ea6c0a313dc762f0700d95327a4"
+    },
+    {
+      "id": "33411",
+      "programs": [
+        "Journalism",
+        "Multimedia"
+      ],
+      "gpa": 3,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "verifiedEligibility": [
+        "need-based"
+      ],
+      "summary": "An ABC30 award for Fresno State journalism or multimedia students who need help paying educational costs.",
+      "conditions": [
+        "Study journalism or multimedia through Fresno State’s Media, Communications and Journalism department and carry a 3.0 GPA.",
+        "In the general application statement, explain your background, motivation to pursue the field, and financial circumstances.",
+        "Submit a FAFSA or California Dream Act Application early enough for Fresno State to calculate financial need before the scholarship deadline."
+      ],
+      "preferences": [
+        "Knowledge of or interest in emerging Central Valley communities."
+      ],
+      "sourceTitle": "ABC30 Journalism Scholarship",
+      "closesOn": "03-02",
+      "digest": "76416c50eb8708f3c2a635167928b26aeda7aadf11005c0c0894ff5f137a1bc7",
+      "writing": {
+        "digest": "e86837ccd58f4af9d967ec4db097aeec76b1536dd9fbc585a3f3870ed2af6e81",
+        "prompt": "If you know about or are interested in emerging cultures or communities in the Central Valley, explain that knowledge or interest."
+      }
+    },
+    {
+      "id": "33433",
+      "programs": [
+        "Physics"
+      ],
+      "gpa": 3,
+      "levels": [
+        "Undergraduate"
+      ],
+      "requiredSchoolYears": [
+        "College sophomore",
+        "College junior",
+        "College senior"
+      ],
+      "verifiedEligibility": [
+        "need-based"
+      ],
+      "summary": "A need-based award for Fresno State physics undergraduates beyond their first year.",
+      "conditions": [
+        "Enroll full-time as a physics major with a 3.0 cumulative GPA and at least sophomore standing.",
+        "Submit a FAFSA or California Dream Act Application early enough for Fresno State to calculate financial need before the scholarship deadline."
+      ],
+      "sourceTitle": "Physics Millennium Scholarship",
+      "closesOn": "03-02",
+      "digest": "111717fa5f6d1e435190a2f0b34f318ae6c8f9efaeda14d5217ad71726234d69"
+    },
+    {
+      "id": "33496",
+      "programs": [],
+      "gpa": 2.75,
+      "levels": [
+        "Undergraduate"
+      ],
+      "requiredSchoolYears": [
+        "College freshman"
+      ],
+      "summary": "A first-year award for students in Fresno State’s Kremen School of Education and Human Development.",
+      "conditions": [
+        "Be a freshman with a declared major in Kremen and a GPA of at least 2.75.",
+        "Remain in good academic standing."
+      ],
+      "sourceTitle": "Association of Mexican American Educators Scholarship",
+      "closesOn": "03-02",
+      "digest": "dbd17fc8e662a78f47007c0811f30161eea612967e62d6420a7b392714bb4630"
+    },
+    {
+      "id": "33502",
+      "programs": [
+        "Communicative Sciences and Deaf Studies",
+        "Speech-Language Pathology"
+      ],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate"
+      ],
+      "summary": "A $2,500 award for full-time undergraduates in Fresno State’s speech-language pathology option.",
+      "conditions": [
+        "Enroll full-time at Fresno State.",
+        "Pursue the speech-language pathology option in Communicative Sciences and Deaf Studies."
+      ],
+      "documents": [
+        "250-word statement on diversity in speech-language pathology"
+      ],
+      "preferences": [
+        "Plans to work with K–12 students."
+      ],
+      "sourceTitle": "SPG Therapy & Education Opportunity Undergraduate Scholarship",
+      "closesOn": "03-02",
+      "digest": "22d4e52110275ba829bb6ee008a6200308d7e1b59a93e73248ce634a51305d1c",
+      "writing": {
+        "digest": "bc92771add224a3d6ea24c8194b9a923daded89ba699aa7908ca9b37c415c3a2",
+        "prompt": "Write a 250-word statement explaining why diversity matters in speech-language pathology.",
+        "minWords": 250,
+        "maxWords": 250
+      }
+    },
+    {
+      "id": "33504",
+      "programs": [
+        "Communicative Sciences and Deaf Studies",
+        "Speech-Language Pathology"
+      ],
+      "gpa": 0,
+      "levels": [
+        "Graduate"
+      ],
+      "summary": "A $2,500 award for full-time graduate students in Fresno State’s speech-language pathology option.",
+      "conditions": [
+        "Enroll full-time at Fresno State.",
+        "Pursue the speech-language pathology option in Communicative Sciences and Deaf Studies."
+      ],
+      "documents": [
+        "250-word statement on diversity in speech-language pathology"
+      ],
+      "preferences": [
+        "Plans to work with K–12 students."
+      ],
+      "sourceTitle": "SPG Therapy & Education Opportunity Graduate Scholarship",
+      "closesOn": "03-02",
+      "digest": "0044a9a4669cfd867caf1284d486718b1730f4685daef436fffba4308136eac6",
+      "writing": {
+        "digest": "bc92771add224a3d6ea24c8194b9a923daded89ba699aa7908ca9b37c415c3a2",
+        "prompt": "Write a 250-word statement explaining why diversity matters in speech-language pathology.",
+        "minWords": 250,
+        "maxWords": 250
+      }
+    },
+    {
+      "id": "33520",
+      "programs": [
+        "Nursing",
+        "Biology",
+        "Biochemistry",
+        "Chemistry",
+        "Physics",
+        "Psychology",
+        "Mathematics",
+        "Kinesiology",
+        "Public Health"
+      ],
+      "gpa": 0,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "summary": "Recognizes Fresno State students with academic promise in one of the listed health, science or mathematics majors.",
+      "conditions": [
+        "Declare an eligible major listed by the sponsor."
+      ],
+      "sourceTitle": "Bob and Peggy McClintic Memorial Scholarship",
+      "closesOn": "03-02",
+      "digest": "27fb2f391cec4616b82a86bf7564e13b84f9acc03659ac86bf9f614073f8bd4a"
+    },
+    {
+      "id": "33524",
+      "programs": [
+        "Architectural Studies",
+        "Civil Engineering",
+        "Computer Engineering",
+        "Construction Management",
+        "Electrical Engineering",
+        "Geomatics Engineering",
+        "Mechanical Engineering"
+      ],
+      "gpa": 3.8,
+      "levels": [
+        "Undergraduate"
+      ],
+      "prospectiveLevels": [
+        "High school",
+        "Undergraduate"
+      ],
+      "prospectiveOnly": true,
+      "prospectivePrograms": [
+        "Architectural Studies",
+        "Civil Engineering",
+        "Computer Engineering",
+        "Construction Management",
+        "Electrical Engineering",
+        "Geomatics Engineering",
+        "Mechanical Engineering"
+      ],
+      "displayAmount": "$30,294 over eight semesters for first-year students or $14,930 over four semesters for transfers",
+      "summary": "The Lyles College awards this honors scholarship to students entering an eligible engineering, architectural studies or construction major.",
+      "conditions": [
+        "Apply as a high school or transfer student with a 3.8 unweighted GPA. High school applicants must rank in the top 15% of their class.",
+        "Combine the honors application and supporting documents in one PDF, up to 10 MB."
+      ],
+      "documents": [
+        "Lyles College of Engineering Honors Application and supporting documents in one PDF"
+      ],
+      "sourceTitle": "Lyles College of Engineering Honors Scholarship",
+      "closesOn": "01-15",
+      "digest": "be0240ca4cfb01ba2ff35194eb967650ee2f79d461364d5fd55b7a7d5de65ff6"
+    },
+    {
+      "id": "33537",
+      "programs": [
+        "Business Administration",
+        "Economics"
+      ],
+      "gpa": 3.5,
+      "levels": [
+        "Undergraduate"
+      ],
+      "prospectiveLevels": [
+        "High school",
+        "Undergraduate"
+      ],
+      "prospectivePrograms": [
+        "Business Administration",
+        "Economics"
+      ],
+      "displayAmount": "$6,300 per year for two years, with possible additional renewal",
+      "summary": "The Craig School selects new, continuing and transfer undergraduates to represent the business school through service and professional development.",
+      "conditions": [
+        "Plan to study business administration or economics and have an unweighted 3.5 GPA.",
+        "Document leadership and service. If you took an admissions test, show a 1100 SAT or 22 ACT composite.",
+        "Upload the completed application and checklist documents as one PDF by the January 15 deadline shown for the upload and in the portal."
+      ],
+      "documents": [
+        "Craig Business Scholars application and checklist documents in one PDF"
+      ],
+      "sourceTitle": "Craig School of Business Scholars Program",
+      "closesOn": "01-15",
+      "digest": "555190bc90e3555393724609af31d12a5d55d47dbea926b77f615ac1a5e807a5"
+    },
+    {
+      "id": "32500",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "For early-career Fresno State agriculture students who completed the campus USDA Ag Discovery Program.",
+      "conditions": [
+        "Declare a major in the Jordan College of Agricultural Sciences and Technology.",
+        "Have freshman, sophomore or transfer standing, and maintain good academic standing.",
+        "Complete the campus USDA Ag Discovery Program and show interest in service or experience as a leader."
+      ],
+      "documents": [
+        "Questions on Ag Discovery participation, community service and leadership"
+      ],
+      "sourceTitle": "Ag Discovery Program Scholarship",
+      "closesOn": "03-02",
+      "digest": "e84a254a84f6276ab78b12cb98562db9891b0490e8525fc91f127f266fe2e761",
+      "writing": {
+        "digest": "7ac1f19ac388e40afca2315e0df821c921bc4b9dd1e25285818dcd688c8a0e61",
+        "prompt": "If you have an interest in community service or experience as a leader, explain that interest or describe what you have done."
+      }
+    },
+    {
+      "id": "32073",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 2.5,
+      "summary": "An Ag One award for students with a declared Jordan College major and at least a 2.5 overall GPA.",
+      "conditions": [
+        "Declare a major in the Jordan College of Agricultural Sciences and Technology.",
+        "Earn an overall GPA of at least 2.5."
+      ],
+      "sourceTitle": "Ag One-25th Anniversary Founders-Ed Rose Scholarship",
+      "closesOn": "03-02",
+      "digest": "b73bc10965fb412a21044ca7e7d1d7f59008b6e4836343f3e451264de178ab4e"
+    },
+    {
+      "id": "31914",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "A Fichtner family award for degree students pursuing agriculture or a related program in the school.",
+      "conditions": [
+        "Pursue a degree in the School of Agricultural Sciences and Technology. Home economics majors are excluded."
+      ],
+      "sourceTitle": "AG One-Adelaide K. Fichtner Family Scholarship",
+      "closesOn": "03-02",
+      "digest": "00751478a82bbafd5f23c23c3afe89e28fc8bceda2c34f0b2526149fd2d417bd"
+    },
+    {
+      "id": "31922",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "An Allied Grape Growers award for Jordan College students who show academic promise.",
+      "conditions": [
+        "Declare a major in the Jordan College of Agricultural Sciences and Technology.",
+        "Selection considers educational promise."
+      ],
+      "preferences": [
+        "Viticulture, plant science and agricultural business majors."
+      ],
+      "sourceTitle": "Ag One-Allied Grape Growers-Robert \"Bob\" McInturf Scholarship",
+      "closesOn": "03-02",
+      "digest": "8aa298c294531b95064424b6d49db5f65aa20f0ed393130a5a0ab679d1b4143e"
+    },
+    {
+      "id": "32036",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Viticulture"
+      ],
+      "gpa": 0,
+      "summary": "A viticulture award for upper-division undergraduates and graduate students.",
+      "conditions": [
+        "Major in viticulture and be an upper-division undergraduate or graduate student. Selection considers educational promise."
+      ],
+      "sourceTitle": "AG One-American Vineyard Magazine Viticulture Scholarship",
+      "closesOn": "03-02",
+      "digest": "ea2e4f0e0b48c5b9052a830dd6bfae0d80833703feaaaee5d80078f1e189f4a9"
+    },
+    {
+      "id": "31929",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 3,
+      "summary": "An irrigation scholarship for upper-division or post-baccalaureate agriculture students interested in water management.",
+      "conditions": [
+        "Study in the College of Agricultural Sciences and Technology at the upper-division or post-baccalaureate level.",
+        "Maintain at least a 3.0 GPA, make progress toward your degree and show interest in irrigation or water management."
+      ],
+      "documents": [
+        "Question about your agriculture studies and irrigation or water-management interests"
+      ],
+      "sourceTitle": "AG One-American Vineyard/Vegetables West Magazines-William Richard Malcolm Irrigation Scholarship",
+      "closesOn": "03-02",
+      "digest": "44da3e65fbb18cccc2af8cf6a3da896feae8444cb65a384d746b8a1abfd6b19f"
+    },
+    {
+      "id": "31928",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "The Tony Campos Fund helps Jordan College students gain educational experience abroad.",
+      "conditions": [
+        "Study in Jordan College at the undergraduate or graduate level.",
+        "Explain where you would study and how the proposed work abroad would benefit your degree."
+      ],
+      "documents": [
+        "Essay of up to 500 words on your proposed international study or research"
+      ],
+      "sourceTitle": "Ag One-Antonio \"Tony\" Campos Fund",
+      "closesOn": "03-02",
+      "digest": "1d57fcda1acb8d9e83827586e705187f5c4eeae5d6fd8d508f91af506a18fe24",
+      "writing": {
+        "digest": "747077d9b8568e3ece9fae2a438057103c45102c90b8a51666f45119a45358be",
+        "prompt": "In up to 500 words, explain how an international learning experience would contribute to your degree. Name the place you would study and describe the coursework or research you would pursue.",
+        "maxWords": 500
+      }
+    },
+    {
+      "id": "32615",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Agriculture"
+      ],
+      "gpa": 0,
+      "summary": "A bachelor’s-level agriculture scholarship that prioritizes graduates of Clovis High School.",
+      "conditions": [
+        "Pursue a Bachelor of Science in agriculture as a new or enrolled student."
+      ],
+      "prospectiveLevels": [
+        "High school",
+        "Undergraduate"
+      ],
+      "prospectivePrograms": [
+        "Agriculture"
+      ],
+      "preferences": [
+        "Clovis High School graduates receive first consideration. The university considers other eligible agriculture students if no Clovis graduate qualifies."
+      ],
+      "sourceTitle": "AG One-Bert Giguiere Scholarship",
+      "closesOn": "03-02",
+      "digest": "b7bb71fd7509ab610434707aa8a8ad59b5b3c73651266469ec2318f0cc8370c8"
+    },
+    {
+      "id": "32184",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Agricultural Business",
+        "Viticulture"
+      ],
+      "gpa": 0,
+      "summary": "A memorial scholarship for Jordan College undergraduates in agricultural business or viticulture.",
+      "conditions": [
+        "Pursue a Bachelor of Science in agricultural business or viticulture in Jordan College.",
+        "Maintain good academic standing."
+      ],
+      "sourceTitle": "Ag One-Bradley Edward Coleman Memorial Scholarship",
+      "closesOn": "03-02",
+      "digest": "45c71b1652d1267e538789c6e1665920429435fc1d090e2bc0071147387ed28f"
+    },
+    {
+      "id": "31851",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 2.5,
+      "summary": "The Britton Family Grant supports Jordan College majors with a cumulative GPA of at least 2.5.",
+      "conditions": [
+        "Declare a major in the Jordan College of Agricultural Sciences and Technology.",
+        "Earn at least a 2.5 cumulative GPA."
+      ],
+      "preferences": [
+        "Agricultural business, viticulture and enology, or plant science students and students from the San Joaquin Valley."
+      ],
+      "sourceTitle": "Ag One-Britton Family Grant",
+      "closesOn": "03-02",
+      "digest": "412624b521679ce3862f3aa95c687efb3d66cc13114d1339b25712bac1edfbdb"
+    },
+    {
+      "id": "33160",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Viticulture",
+        "Enology"
+      ],
+      "gpa": 0,
+      "summary": "A wine and grape science scholarship that gives first consideration to master’s students.",
+      "conditions": [
+        "Pursue a master’s in viticulture and enology or a bachelor’s in viticulture, and remain in good academic standing."
+      ],
+      "preferences": [
+        "Master’s students receive first consideration. The sponsor considers a viticulture undergraduate if no master’s student qualifies."
+      ],
+      "sourceTitle": "Ag One-Bryan Anthony Memorial Scholarship",
+      "closesOn": "03-02",
+      "digest": "9ccc9d57c19eb940486ee5aa9c274ccacd557b4d49d07f6e7b207adf07ea42e4"
+    },
+    {
+      "id": "32242",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 3,
+      "summary": "An agriculture scholarship for upper-division or post-baccalaureate Jordan College students.",
+      "conditions": [
+        "Enroll in an upper-division or post-baccalaureate Jordan College program and have at least a 3.0 GPA.",
+        "Selection also considers involvement in the community and leadership."
+      ],
+      "preferences": [
+        "Plant science or agricultural business students with an interest in nut crops. If none qualify, the school gives preference to agricultural education, food science and nutrition, or viticulture and enology."
+      ],
+      "documents": [
+        "Question about your interest in nut crops"
+      ],
+      "sourceTitle": "Ag One-Cal Almond/Morven Partners Scholarship",
+      "closesOn": "03-02",
+      "digest": "703b31bb8b20097794ac933cd5c64da48ed659a825a50d086f2fc8e6d381ee43"
+    },
+    {
+      "id": "31816",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 2.9,
+      "summary": "A scholarship for California undergraduates planning a career in the state’s dairy processing industry.",
+      "conditions": [
+        "Be a California resident in undergraduate study with at least a 2.90 cumulative GPA.",
+        "Plan to work in dairy processing in California and upload a current résumé."
+      ],
+      "requiredResidence": [
+        "CA"
+      ],
+      "documents": [
+        "Current résumé"
+      ],
+      "preferences": [
+        "Animal science students in production management and dairy science, or food and nutritional sciences students in food science. The sponsor also considers leadership."
+      ],
+      "sourceTitle": "Ag One-California Creamery Operators Scholarship",
+      "closesOn": "03-02",
+      "digest": "869a75aac2af0752add8f7c349d5c411c49bf259b5dbeffa2b9b4416c8d43249"
+    },
+    {
+      "id": "33276",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "A dairy industry award for Jordan College students who have shown interest in dairy science or processing.",
+      "conditions": [
+        "Declare a major in the Jordan College of Agricultural Sciences and Technology.",
+        "Show an interest in dairy science or dairy processing."
+      ],
+      "documents": [
+        "Question about dairy science or dairy processing"
+      ],
+      "sourceTitle": "Ag One-California Dairy Industries Association San Joaquin Section Scholarship",
+      "closesOn": "03-02",
+      "digest": "0c828504f5285c28eb765935b297081cc8da7c03120565c1449dc872d292c916"
+    },
+    {
+      "id": "31931",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 2.5,
+      "summary": "A Fanucchi family award for Jordan College majors with financial need and a GPA of at least 2.5.",
+      "conditions": [
+        "Declare a major in the Jordan College of Agricultural Sciences and Technology.",
+        "Have at least a 2.5 GPA and demonstrate financial need.",
+        "File the FAFSA or California Dream Act Application in time for Fresno State to calculate your financial need before the deadline."
+      ],
+      "verifiedEligibility": [
+        "need-based"
+      ],
+      "preferences": [
+        "Kern County high school graduates and junior college transfers from Kern County."
+      ],
+      "sourceTitle": "AG One-Carl & Barbara Fanucchi Scholarship",
+      "closesOn": "03-02",
+      "digest": "38160d9fdb6ad0558bb69348f02dbce9df9e4a48396320325a121f89d3e33cc0"
+    },
+    {
+      "id": "31932",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Animal Science"
+      ],
+      "gpa": 0,
+      "summary": "A scholarship for Fresno State animal science undergraduates following the pre-veterinary pathway.",
+      "conditions": [
+        "Be enrolled in Jordan College’s animal science bachelor’s program on the science option with a pre-veterinary emphasis.",
+        "Maintain good academic standing."
+      ],
+      "sourceTitle": "Ag One-Chris Dobbins Scholarship",
+      "closesOn": "03-02",
+      "digest": "54b5c4db002450e46f98abdf350854af679284a29734d2d98fc8b794f64d2eda"
+    },
+    {
+      "id": "33130",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 3,
+      "summary": "For graduates of Clovis Unified School District who go on to study in Jordan College.",
+      "conditions": [
+        "Declare a major in the Jordan College of Agricultural Sciences and Technology.",
+        "Graduate from Clovis Unified School District and earn at least a 3.0 cumulative GPA."
+      ],
+      "sourceTitle": "Ag One-Clovis Community Agriculture Scholarship",
+      "closesOn": "03-02",
+      "digest": "bb5357a6a34220dddc2860bd4176e5e944019cfdaebf364ae48dec0e42306887"
+    },
+    {
+      "id": "31815",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Agriculture"
+      ],
+      "gpa": 3,
+      "summary": "A Kohrs family memorial award for declared agriculture majors with a cumulative GPA of 3.0 or higher.",
+      "conditions": [
+        "Declare an agriculture major within Jordan College and maintain a cumulative GPA of at least 3.0."
+      ],
+      "sourceTitle": "Ag One-Clyde V. and Jessie E. Kohrs Memorial Scholarship",
+      "closesOn": "03-02",
+      "digest": "0e7c17d34024e8bdef454fbb8fc45c5fcf44f4f63c2430ebac2158ae4167c008"
+    },
+    {
+      "id": "33245",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 2.5,
+      "summary": "A need-based Fraysher family award for Jordan College majors with a cumulative GPA of at least 2.5.",
+      "conditions": [
+        "Declare a major in the Jordan College of Agricultural Sciences and Technology.",
+        "Earn at least a 2.5 cumulative GPA and demonstrate financial need.",
+        "File the FAFSA or California Dream Act Application in time for Fresno State to calculate your financial need before the deadline."
+      ],
+      "verifiedEligibility": [
+        "need-based"
+      ],
+      "preferences": [
+        "Plant science students who have lived in the San Joaquin Valley for the past 10 years."
+      ],
+      "sourceTitle": "Ag One-David L. and Bernice Fraysher Scholarship",
+      "closesOn": "03-02",
+      "digest": "8c8269d1c52f04332a945fd0a3eb0fd165ca150e6b84a3005dbe3e50457136bc"
+    },
+    {
+      "id": "32107",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Viticulture",
+        "Enology"
+      ],
+      "gpa": 0,
+      "summary": "The Dennis Martin Memorial Scholarship supports students in Fresno State’s Viticulture and Enology department.",
+      "conditions": [
+        "Pursue a degree in the Department of Viticulture and Enology within Jordan College.",
+        "Maintain good academic standing."
+      ],
+      "sourceTitle": "Ag One-Dennis Martin Memorial Scholarship",
+      "closesOn": "03-02",
+      "digest": "1d54f398953896317d7833652feafa9211c15971e56cf350919866817e4eb85c"
+    },
+    {
+      "id": "31934",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Agriculture"
+      ],
+      "gpa": 0,
+      "summary": "An Ag One award for students pursuing a Jordan College degree in agriculture.",
+      "conditions": [
+        "Pursue an agriculture degree in Jordan College. Selection considers educational promise."
+      ],
+      "sourceTitle": "AG One-Dick Markarian Scholarship",
+      "closesOn": "03-02",
+      "digest": "95181a51a2e83f234e14f840436ab103fad15d648d5f90a77405394a28642f01"
+    },
+    {
+      "id": "32561",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Animal Science"
+      ],
+      "gpa": 0,
+      "summary": "A memorial scholarship for Fresno State animal science majors, with priority for poultry interests.",
+      "conditions": [
+        "Major in animal science within Jordan College.",
+        "Maintain good academic standing."
+      ],
+      "preferences": [
+        "Interest in poultry production or processing."
+      ],
+      "documents": [
+        "Question and brief statement, if applicable, about your poultry industry interests"
+      ],
+      "sourceTitle": "Ag One-Dino Pollastrini Scholarship",
+      "closesOn": "03-02",
+      "digest": "56a78f62367efa61dd86c8ff4d9f4adc00a4a89c03adb5742353cb9b3b411157",
+      "writing": {
+        "digest": "7b22de448c8d77e87c124d49589f77854797be7d29829a70aae3908658314ddd",
+        "prompt": "If you are interested in poultry production or processing, write a brief statement explaining that interest."
+      }
+    },
+    {
+      "id": "31938",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "A Parreira family scholarship for students with a declared Jordan College major and good academic standing.",
+      "conditions": [
+        "Declare a major in the Jordan College of Agricultural Sciences and Technology.",
+        "Maintain good academic standing."
+      ],
+      "preferences": [
+        "Students from Los Banos High School or Selma High School."
+      ],
+      "sourceTitle": "Ag One-Don and Terri (Forrest) Parreira Scholarship",
+      "closesOn": "03-02",
+      "digest": "649ef36ab5ac55d4c0a96c07aca89804ce2c158d6043d7f869ffc93530ae97fc"
+    },
+    {
+      "id": "33085",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "The Smallwood family scholarship serves new and continuing agriculture-school degree students.",
+      "conditions": [
+        "Enter or remain enrolled in a degree program in the School of Agricultural Sciences and Technology."
+      ],
+      "preferences": [
+        "Food science or agricultural science students."
+      ],
+      "sourceTitle": "AG One-Dr. Charles M. Smallwood Family Scholarship",
+      "closesOn": "03-02",
+      "digest": "29801bf796975287406a83f4f5bad2cb25320e824b325ef980f3e5499a979fb5"
+    },
+    {
+      "id": "31939",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 3,
+      "summary": "An award for student assistants working in a Jordan College office or farm unit.",
+      "conditions": [
+        "Work as a student assistant in a Jordan College office or farm unit when you apply.",
+        "Earn at least a 3.0 cumulative GPA."
+      ],
+      "preferences": [
+        "Students enrolled in Jordan College."
+      ],
+      "documents": [
+        "Questions about your campus job and Jordan College coursework"
+      ],
+      "sourceTitle": "AG One-Dr. Dennis and Susan Nef Scholarship",
+      "closesOn": "03-02",
+      "digest": "f5f1d4ab3a49fa4a4cbd0ab3d4d22152ad6d33304313202148be3f5ebdd59b14"
+    },
+    {
+      "id": "32730",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Agricultural Business"
+      ],
+      "gpa": 0,
+      "summary": "An agricultural business scholarship for Fresno State students in good academic standing.",
+      "conditions": [
+        "Declare a major in agricultural business.",
+        "Maintain good academic standing."
+      ],
+      "preferences": [
+        "Students who have used Fresno State’s academic or career counseling services."
+      ],
+      "documents": [
+        "Questions about any academic or career counseling you received"
+      ],
+      "sourceTitle": "Ag One-Dr. John W. Hagen Scholarship",
+      "closesOn": "03-02",
+      "digest": "4f97cebaff479e8ecd467fe4eb1cb8ac0761f74a7e6d900ec872041b820b6fb9"
+    },
+    {
+      "id": "32206",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Plant Science"
+      ],
+      "gpa": 0,
+      "summary": "An agronomy-focused memorial award for new and continuing plant science undergraduates.",
+      "conditions": [
+        "Pursue an undergraduate agriculture degree through the Plant Science Department with an agronomy emphasis."
+      ],
+      "prospectiveLevels": [
+        "High school",
+        "Undergraduate"
+      ],
+      "prospectivePrograms": [
+        "Plant Science"
+      ],
+      "sourceTitle": "Ag One-Dr. Marinus Van Elswyk Memorial Award",
+      "closesOn": "03-02",
+      "digest": "bfd35333b3282416dcbc16bb6ac39702f95bb64a575cda06d628a25d1501d025"
+    },
+    {
+      "id": "31811",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Viticulture",
+        "Enology"
+      ],
+      "gpa": 2.5,
+      "summary": "An award for students studying viticulture or enology with a minimum GPA of 2.5.",
+      "conditions": [
+        "Pursue a degree in viticulture or enology and maintain at least a 2.5 overall GPA."
+      ],
+      "sourceTitle": "Ag One-Dr. Robert Wample Scholarship",
+      "closesOn": "03-02",
+      "digest": "74860daf8f7c56c929a167e57930a49fc9f96435d4f74fb829358ab14f53fbc4"
+    },
+    {
+      "id": "33177",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 2.5,
+      "summary": "A Jordan College scholarship that gives preference to students pursuing wine or grape science.",
+      "conditions": [
+        "Declare a major in the Jordan College of Agricultural Sciences and Technology.",
+        "Have a GPA of at least 2.5."
+      ],
+      "preferences": [
+        "Viticulture or enology degree students."
+      ],
+      "sourceTitle": "AG One-Dr. Vincent E. Petrucci Scholarship",
+      "closesOn": "03-02",
+      "digest": "67f55ff4257f8886424a4ce12c281a9827cbe8b6217aac7959d8e0e6665a94f5"
+    },
+    {
+      "id": "33236",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Agriculture"
+      ],
+      "gpa": 0,
+      "summary": "The Smittcamp agriculture scholarship supports new and continuing Bachelor of Science students.",
+      "conditions": [
+        "Enter or remain enrolled in a Bachelor of Science program in agriculture."
+      ],
+      "prospectiveLevels": [
+        "High school",
+        "Undergraduate"
+      ],
+      "prospectivePrograms": [
+        "Agriculture"
+      ],
+      "sourceTitle": "Ag One-Earl and Muriel Smittcamp Scholarship",
+      "closesOn": "03-02",
+      "digest": "dae001f32192ae333dc3086552a3588ada436df0d970179875a67a5dbc8ab7f1"
+    },
+    {
+      "id": "32593",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 2.5,
+      "summary": "An agricultural college scholarship with a 2.5 cumulative GPA threshold.",
+      "conditions": [
+        "Declare a major in the Jordan College of Agricultural Sciences and Technology.",
+        "Earn at least a 2.5 cumulative GPA."
+      ],
+      "preferences": [
+        "Agricultural business or plant science students."
+      ],
+      "sourceTitle": "Ag One-Ed Baloian Scholarship",
+      "closesOn": "03-02",
+      "digest": "bd73d9b1f62f145304814bc1d0400a6382b7db42da003caff9c367a19250091c"
+    },
+    {
+      "id": "33117",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Agricultural Science"
+      ],
+      "gpa": 0,
+      "summary": "A Metzler family award for incoming or continuing agricultural science majors.",
+      "conditions": [
+        "Major in agricultural science as a new or continuing student."
+      ],
+      "preferences": [
+        "Horticulture majors."
+      ],
+      "sourceTitle": "AG One-Edna and Henry Metzler Scholarship",
+      "closesOn": "03-02",
+      "digest": "ca0ccc29c2b2cd81ba6c8df3d432a2fa7fa39e2d8ce386a58eabff29ebfd963e"
+    },
+    {
+      "id": "33301",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "A memorial award for Jordan College students studying plant propagation.",
+      "conditions": [
+        "Declare a major in the Jordan College of Agricultural Sciences and Technology.",
+        "Study plant propagation and maintain good academic standing."
+      ],
+      "preferences": [
+        "Students interested in working in plant propagation."
+      ],
+      "documents": [
+        "Questions about your plant propagation studies and career interests"
+      ],
+      "sourceTitle": "Ag One-Eshan Bhardwaj Memorial Scholarship",
+      "closesOn": "03-02",
+      "digest": "9b9153243be568e9767500da3ff5ca23e015b09e3dc26a80845cecfdcd9804c5"
+    },
+    {
+      "id": "32180",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Viticulture",
+        "Enology"
+      ],
+      "gpa": 0,
+      "summary": "The Evins R. Naman Grant supports new or continuing bachelor’s students in viticulture or enology.",
+      "conditions": [
+        "Pursue a Bachelor of Science in viticulture or enology."
+      ],
+      "prospectiveLevels": [
+        "High school",
+        "Undergraduate"
+      ],
+      "prospectivePrograms": [
+        "Viticulture",
+        "Enology"
+      ],
+      "sourceTitle": "AG One-Evins R. Naman Grant",
+      "closesOn": "03-02",
+      "digest": "37fb17e33ab240cb0fa48fb20a51afb6c9c54fdf0522eb546b984584dc0fc4e2"
+    },
+    {
+      "id": "31841",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Animal Science",
+        "Agricultural Business",
+        "Plant Science",
+        "Viticulture",
+        "Enology"
+      ],
+      "gpa": 2.5,
+      "summary": "A scholarship for students in qualifying dairy science, agricultural business, plant science and wine science pathways.",
+      "conditions": [
+        "Study animal science with a dairy science focus, agricultural business, plant science, or viticulture and enology.",
+        "Maintain a GPA of at least 2.5 overall."
+      ],
+      "sourceTitle": "Ag One-Fernando C. \"Fred\" Machado Scholarship",
+      "closesOn": "03-02",
+      "digest": "3ee1f1a78b67af750e8fa011c607cf3228336efeb8b6f81ff99d85bc312386d3"
+    },
+    {
+      "id": "32277",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [],
+      "gpa": 3,
+      "summary": "The Fred R. Ruiz Scholarship supports Jordan College majors with a GPA of at least 3.0.",
+      "conditions": [
+        "Declare a major in the Jordan College of Agricultural Sciences and Technology.",
+        "Meet the 3.0 minimum GPA."
+      ],
+      "preferences": [
+        "Students pursuing food science and nutrition."
+      ],
+      "sourceTitle": "Ag One-Fred R. Ruiz Scholarship",
+      "closesOn": "03-02",
+      "digest": "a5d6935dc019ab25fb083bf1eb2b01e6337f061c274735b981f4dc99bc8fd91c"
+    },
+    {
+      "id": "32499",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Agriculture"
+      ],
+      "gpa": 0,
+      "summary": "A degree scholarship for new and continuing agriculture students, with priority for dairy or mechanized agriculture.",
+      "conditions": [
+        "Enter or remain enrolled in an agriculture degree."
+      ],
+      "preferences": [
+        "Dairy science or mechanized agriculture students."
+      ],
+      "sourceTitle": "AG One-Fred Rau Scholarship",
+      "closesOn": "03-02",
+      "digest": "34fc2e034b097fe9eea27ed352171528435b3467cd02f73b244814bc4694aaed"
+    },
+    {
+      "id": "33068",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Agriculture"
+      ],
+      "gpa": 0,
+      "summary": "A memorial scholarship for agriculture degree students interested in dairy science.",
+      "conditions": [
+        "Pursue a degree in agriculture and show interest in dairy science."
+      ],
+      "sourceTitle": "Ag One-Fred Zurcher Memorial Scholarship",
+      "closesOn": "03-02",
+      "digest": "f2f46ddd45cb9a9c66b156a218842ae0c3dacd68b9aa5e9202ad9bf36b3ca08c"
+    },
+    {
+      "id": "32021",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Agriculture"
+      ],
+      "gpa": 0,
+      "summary": "An Ag One agricultural scholarship for U.S. citizens entering or already enrolled in an agriculture degree.",
+      "conditions": [
+        "Enter or remain enrolled in an agriculture degree.",
+        "Hold U.S. citizenship."
+      ],
+      "sourceTitle": "AG One-Fresno Cotton Wives Agricultural Scholarship",
+      "closesOn": "03-02",
+      "digest": "2bef0ae2fcffe0936fd37b0061beeda8ed19cc5f36a26521ad061ad2dee96091"
+    },
+    {
+      "id": "31944",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Agriculture"
+      ],
+      "gpa": 0,
+      "summary": "The Fresno County Farm Bureau scholarship supports new and continuing agriculture degree students.",
+      "conditions": [
+        "Enter or remain enrolled in a degree program in agriculture."
+      ],
+      "sourceTitle": "AG One-Fresno County Farm Bureau Scholarship",
+      "closesOn": "03-02",
+      "digest": "c31c13469eac7582574f75519424848261601add9cbad1704d42117d21d55e06"
+    },
+    {
+      "id": "32467",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Agricultural Business",
+        "Animal Science",
+        "Agricultural Education",
+        "Industrial Technology",
+        "Plant Science",
+        "Viticulture",
+        "Enology"
+      ],
+      "gpa": 0,
+      "summary": "A Fresno Equipment scholarship for students in the approved Jordan College departments.",
+      "conditions": [
+        "Declare an eligible Jordan College major and remain in good academic standing.",
+        "Eligible studies cover agricultural business, animal sciences or agricultural education, industrial technology, plant science, and viticulture and enology."
+      ],
+      "sourceTitle": "Ag One-Fresno Equipment, Mark Vucovich Scholarship",
+      "closesOn": "03-02",
+      "digest": "2df003b2ee695440666ca64ce30a5a2d401ff40b37ff387a0decbb72d8e0ca0e"
+    },
+    {
+      "id": "33443",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Agricultural Business",
+        "Plant Science",
+        "Viticulture",
+        "Enology"
+      ],
+      "gpa": 0,
+      "summary": "An Ag One award for students in agricultural business, plant science, viticulture or enology.",
+      "conditions": [
+        "Study one of the listed disciplines in the College of Agricultural Sciences and Technology."
+      ],
+      "preferences": [
+        "GPA of at least 3.0, ties to Fresno, Madera, Kings or Tulare County, undergraduate or graduate enrollment, and involvement in FFA, 4-H or a similar organization."
+      ],
+      "sourceTitle": "AG One-Gar & Esther Tootelian Scholarship",
+      "closesOn": "03-02",
+      "digest": "c3e4115fc6c83f25098fec26317637bf7c04ed59325396d8005f86a2c0f3175c"
+    },
+    {
+      "id": "32884",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 3,
+      "summary": "A memorial scholarship for Fresno State bachelor’s nursing students with at least a 3.0 cumulative GPA.",
+      "conditions": [
+        "Be currently enrolled and in good standing in a bachelor’s program in the School of Nursing.",
+        "Hold a cumulative GPA of 3.0 or higher."
+      ],
+      "sourceTitle": "Beverly J. Kuhtz Memorial Nursing Scholarship",
+      "closesOn": "03-02",
+      "digest": "b8362ea411e7f5f31464f5e8c82e108670b004b7930e7c78ab42f71378d9aada"
+    },
+    {
+      "id": "32891",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 3,
+      "summary": "A scholarship for Fresno State nursing students at the bachelor’s, master’s and doctoral levels.",
+      "conditions": [
+        "Declare a School of Nursing major, remain enrolled and stay in good standing.",
+        "Meet the 3.0 cumulative GPA minimum."
+      ],
+      "preferences": [
+        "Students who report that they work or expect to work as registered nurses."
+      ],
+      "documents": [
+        "Question about plans to practice as a registered nurse"
+      ],
+      "sourceTitle": "Dr. Christine Ortiz and Ean Richards Scholarship in Nursing",
+      "closesOn": "03-02",
+      "digest": "c681ed58e48d262c9be61693300ad099e0eb9ada12357a195557f9e75a157b88"
+    },
+    {
+      "id": "32889",
+      "levels": [
+        "Graduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 0,
+      "summary": "The Ayvazian memorial award supports graduate nursing study at Fresno State.",
+      "conditions": [
+        "Be enrolled in the Fresno State School of Nursing master’s program."
+      ],
+      "sourceTitle": "Elizabeth Ayvazian Memorial Scholarship in Nursing",
+      "closesOn": "03-02",
+      "digest": "e91fbbb3e309e4b142426f02d0160085431993417b8031e9e5cca52f5f8be094"
+    },
+    {
+      "id": "33350",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Biochemistry"
+      ],
+      "gpa": 0,
+      "summary": "A Fresno State alumni award for second-semester biochemistry students showing achievement in the field.",
+      "conditions": [
+        "Be in your second semester as a Fresno State biochemistry student and remain in good academic standing.",
+        "Meet the 2.50 GPA requirement over the last year of academic instruction. The sponsor accepts full-time or part-time enrollment."
+      ],
+      "sourceTitle": "Fresno State Alumni Association - Helen Gigliotti Biochemistry Scholarship",
+      "closesOn": "03-02",
+      "digest": "c155e72044c628988ca7b4019dca6c765dbbc2780e41b3bc8a329db9d17fd037"
+    },
+    {
+      "id": "32703",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Biology"
+      ],
+      "gpa": 3.5,
+      "summary": "A declared biology major award for juniors and seniors with a cumulative GPA of 3.50 or higher.",
+      "conditions": [
+        "Be a Fresno State undergraduate junior or senior with a declared biology major.",
+        "Earn a cumulative GPA of at least 3.50.",
+        "Hold U.S. citizenship."
+      ],
+      "requiredSchoolYears": [
+        "College junior",
+        "College senior"
+      ],
+      "sourceTitle": "Fresno State Alumni Association - Jeffrey J. Merritt Biology Scholarship",
+      "closesOn": "03-02",
+      "digest": "660fa292a372bb0c2ada0dc6515fa191ff7f7fba8940628f3e6d4efc46f9e588"
+    },
+    {
+      "id": "33125",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 3.4,
+      "summary": "A need-based Nursing Alumni Chapter scholarship for undergraduates who have completed one semester in the nursing program.",
+      "conditions": [
+        "Be admitted to the nursing program, complete one semester and remain enrolled full-time in good academic standing.",
+        "Meet the 3.40 GPA requirement and demonstrate financial need."
+      ],
+      "verifiedEligibility": [
+        "full-time-students",
+        "need-based"
+      ],
+      "documents": [
+        "Two letters of recommendation"
+      ],
+      "sourceTitle": "Fresno State Alumni Association - Nursing Alumni Chapter Scholarship",
+      "closesOn": "03-02",
+      "digest": "2a8ceeac6d0cab05308c8437619de70411eae79d3474856710d31d9028b16479"
+    },
+    {
+      "id": "32163",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Chemistry"
+      ],
+      "gpa": 2.5,
+      "summary": "A Fresno State alumni scholarship that recognizes excellence in organic chemistry.",
+      "conditions": [
+        "Be regularly enrolled as a chemistry major with a GPA of at least 2.5.",
+        "Demonstrate achievement in organic chemistry."
+      ],
+      "sourceTitle": "Fresno State Alumni Association - Stephen and Risa Rodemeyer Organic Chemistry Scholarship",
+      "closesOn": "03-02",
+      "digest": "7d138bd0ded641f4b23736d69a1df8302949bf783c620c8948ff323410221d8a"
+    },
+    {
+      "id": "32116",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Engineering"
+      ],
+      "gpa": 0,
+      "summary": "The Harry L. Bahr Scholarship supports full-time Fresno State engineering degree students.",
+      "conditions": [
+        "Pursue an engineering degree and enroll full-time."
+      ],
+      "verifiedEligibility": [
+        "full-time-students"
+      ],
+      "sourceTitle": "Harry L. Bahr Engineering Scholarship",
+      "closesOn": "03-02",
+      "digest": "1afc90daabb1f51c5818c6fd94244788837734563b54dfa0715e10f2fca48d53"
+    },
+    {
+      "id": "32596",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Civil Engineering"
+      ],
+      "gpa": 3,
+      "summary": "A need-based structural engineering scholarship for full-time civil engineering seniors.",
+      "conditions": [
+        "Be a full-time senior in civil engineering with a structural engineering emphasis and at least a 3.0 GPA.",
+        "File the FAFSA or California Dream Act Application in time for Fresno State to calculate your financial need before the deadline."
+      ],
+      "requiredSchoolYears": [
+        "College senior"
+      ],
+      "verifiedEligibility": [
+        "full-time-students",
+        "need-based"
+      ],
+      "documents": [
+        "Question confirming your civil engineering emphasis"
+      ],
+      "sourceTitle": "Joseph J.S. Kao Scholarship in Structural Engineering",
+      "closesOn": "03-02",
+      "digest": "70ccc67b2d1213e767d4208b22c9448ba3174fc0c96c6ca787ed84b88cde99d0"
+    },
+    {
+      "id": "32899",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 3,
+      "summary": "A need-based nursing scholarship that recognizes community service helping people who are sick.",
+      "conditions": [
+        "Enroll full-time in nursing with at least a 3.0 GPA.",
+        "Show how community service demonstrates care for people who are sick.",
+        "File the FAFSA or California Dream Act Application in time for Fresno State to calculate your financial need before the deadline."
+      ],
+      "verifiedEligibility": [
+        "full-time-students",
+        "need-based"
+      ],
+      "documents": [
+        "Questions about your community service"
+      ],
+      "sourceTitle": "Marie N. Haddad Nursing Scholarship",
+      "closesOn": "03-02",
+      "digest": "c3d9d2994155da7f08e26f0178014763a7172ccda6048d7b9072a466aef63d71",
+      "writing": {
+        "digest": "b2be6f2e4098aaa7023a9dd2e0314f3626c8a705b350b4347f8cec0a616f86b2",
+        "prompt": "Describe how your community service has shown compassion for people who are sick."
+      }
+    },
+    {
+      "id": "31912",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 0,
+      "summary": "The Miller Family Nursing Scholarship supports declared Fresno State nursing majors with financial need.",
+      "conditions": [
+        "Declare a major in the School of Nursing and demonstrate academic potential.",
+        "File the FAFSA or California Dream Act Application in time for Fresno State to calculate your financial need before the deadline."
+      ],
+      "verifiedEligibility": [
+        "need-based"
+      ],
+      "sourceTitle": "Miller Family Nursing Scholarship",
+      "closesOn": "03-02",
+      "digest": "3416b0fa021fcd65dfc4d2b33305790d7f2e4cc46ddb3ce7e8cc1cbedfca01c0"
+    },
+    {
+      "id": "32903",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 3.5,
+      "summary": "An honors scholarship for Fresno State nursing juniors and seniors in the College of Health and Human Services Honors Program.",
+      "conditions": [
+        "Be a junior or senior nursing major admitted to the college honors program and maintain a cumulative GPA of at least 3.5.",
+        "Explain why you want to join the honors program and discuss your involvement, goals and a potential research topic."
+      ],
+      "requiredSchoolYears": [
+        "College junior",
+        "College senior"
+      ],
+      "documents": [
+        "Personal statement of up to 1,000 words",
+        "Signed recommendation from a current Fresno State faculty member on departmental letterhead"
+      ],
+      "sourceTitle": "Molly Taylor Griffin Nursing Honors Scholarship",
+      "closesOn": "03-02",
+      "digest": "1b047a3420d448550f415f327496e709950e6f9911289d50afd5c483875128a2",
+      "writing": {
+        "digest": "1a5164283ce81a5ddeaaa005a62ed21a1ff968628db28dd7c1581ab5a058da83",
+        "prompt": "In a statement of up to 1,000 words, explain your interest in the honors program, describe your involvement on campus or in the community, and discuss your goals and a possible research topic.",
+        "maxWords": 1000
+      }
+    },
+    {
+      "id": "32722",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 3.5,
+      "summary": "The Nursing Department Grant is for Fresno State nursing students with financial need and a 3.5 GPA.",
+      "conditions": [
+        "Study in the School of Nursing and maintain at least a 3.5 GPA.",
+        "File the FAFSA or California Dream Act Application in time for Fresno State to calculate your financial need before the deadline."
+      ],
+      "verifiedEligibility": [
+        "need-based"
+      ],
+      "sourceTitle": "Nursing Department Grant",
+      "closesOn": "03-02",
+      "digest": "b49a148dd2c1b6b0e8c9cd6ea9c8c9cd3d74f4055633c4de329d058ec4d21ec1"
+    },
+    {
+      "id": "32905",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 0,
+      "summary": "The general nursing scholarship considers currently enrolled Fresno State nursing students with academic promise.",
+      "conditions": [
+        "Be enrolled in a Fresno State School of Nursing program.",
+        "Maintain good academic standing."
+      ],
+      "sourceTitle": "Nursing General Scholarship",
+      "closesOn": "03-02",
+      "digest": "79a1fb35ecf203417fd1c8f050d4ccc0aaac7c288944757096803627c2e17ea5"
+    },
+    {
+      "id": "31842",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Biology"
+      ],
+      "gpa": 0,
+      "summary": "The Biology Department recognizes a graduating student for academic achievement and contributions beyond class.",
+      "conditions": [
+        "Be graduating and show strong academic achievement.",
+        "Demonstrate extracurricular work contributing to biology and especially to the campus department."
+      ],
+      "sourceTitle": "Outstanding Graduating Biology Student Award",
+      "closesOn": "03-02",
+      "digest": "fdc65a353aafe473f0eab527dc2ef4a1d66e2a64dabfd9b32afbd321b17083da"
+    },
+    {
+      "id": "32906",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 0,
+      "summary": "A Kincade family scholarship for declared nursing majors in good academic standing.",
+      "conditions": [
+        "Declare a major in nursing.",
+        "Maintain good academic standing."
+      ],
+      "sourceTitle": "Rosa J. Kincade and Rober A. Kincade Nursing Scholarship",
+      "closesOn": "03-02",
+      "digest": "36ec86d4a54569c2f05f2489cc4d6dce9dac2d288efa1c4c6f316cbbb600c4b8"
+    },
+    {
+      "id": "32860",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 0,
+      "summary": "A Fresno State award for students in nursing.",
+      "conditions": [
+        "Study nursing at Fresno State."
+      ],
+      "sourceTitle": "Sade E. Smith Nursing Scholarship",
+      "closesOn": "03-02",
+      "digest": "61ea27945534c0f887226a3276f26e9aa72f4868367ea6057bd4277044ee3abf"
+    },
+    {
+      "id": "32915",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Engineering"
+      ],
+      "gpa": 0,
+      "summary": "The School of Engineering Scholarship supports engineering students at Fresno State.",
+      "conditions": [
+        "Study engineering at Fresno State."
+      ],
+      "sourceTitle": "School of Engineering Scholarship",
+      "closesOn": "03-02",
+      "digest": "4af98fd759497b41fe85dcc071b368c8772a7fe6d4bf2e99a64104dde88f9815"
+    },
+    {
+      "id": "32911",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Nursing"
+      ],
+      "gpa": 0,
+      "summary": "A Fresno State nursing scholarship for BSN, MSN, nurse practitioner and DNP students.",
+      "conditions": [
+        "Be admitted to and enrolled in one of the listed nursing programs in the College of Health and Human Services."
+      ],
+      "sourceTitle": "Sheri L. Humphreys Nursing Scholarship",
+      "closesOn": "03-02",
+      "digest": "90c2c05bd3b4a5b4a37437a97bd33c1b020792af9e5e3ac7944be54feeb2f141"
+    },
+    {
+      "id": "32844",
+      "levels": [
+        "Undergraduate"
+      ],
+      "programs": [],
+      "gpa": 0,
+      "summary": "For full-time juniors or seniors who have finished a physical chemistry course.",
+      "conditions": [
+        "Enroll full-time as a junior or senior and complete at least one physical chemistry course."
+      ],
+      "requiredSchoolYears": [
+        "College junior",
+        "College senior"
+      ],
+      "verifiedEligibility": [
+        "full-time-students"
+      ],
+      "preferences": [
+        "Plans for graduate education in physical chemistry."
+      ],
+      "documents": [
+        "Questions about your completed physical chemistry coursework and graduate study plans"
+      ],
+      "sourceTitle": "Stanley and Frances Ziegler Physical Chemistry Scholarship",
+      "closesOn": "03-02",
+      "digest": "73725efb4ded920521110b058d545b72026bb38f131b7f9b42df4c8fc11860b8"
+    },
+    {
+      "id": "32847",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Computer Science"
+      ],
+      "gpa": 3.3,
+      "summary": "The Tarek Alameldin Scholarship supports advanced undergraduate or graduate computer science majors.",
+      "conditions": [
+        "Declare computer science as your major, reach junior, senior or graduate standing and maintain at least a 3.30 GPA."
+      ],
+      "sourceTitle": "Tarek Alameldin Computer Science Scholarship",
+      "closesOn": "03-02",
+      "digest": "7d54addc6f4267cb8eab61f364975b7eda4fce790b7de7bc6587aeeb2dce993b"
+    },
+    {
+      "id": "32850",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "programs": [
+        "Computer Science"
+      ],
+      "gpa": 3.3,
+      "summary": "The Lan Jin Scholarship recognizes computer science juniors, seniors and graduate students with a GPA of 3.30 or higher.",
+      "conditions": [
+        "Have a declared computer science major and junior, senior or graduate standing.",
+        "Meet the 3.30 minimum GPA."
+      ],
+      "sourceTitle": "The Lan Jin Computer Science Scholarship",
+      "closesOn": "03-02",
+      "digest": "7d54addc6f4267cb8eab61f364975b7eda4fce790b7de7bc6587aeeb2dce993b"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>In-depth profile | AwardMaxxing</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/onboarding-intro.css">
+  <link rel="stylesheet" href="/in-depth-profile.css">
+  <script type="module" src="/in-depth-profile.mjs"></script>
+</head>
+<body>
+  <main class="in-depth-page" id="in-depth-profile">
+    <header class="profileTitle">
+      <h1>In-depth profile</h1>
+      <a class="textLink" href="/dashboard/profile">Back to profile</a>
+    </header>
+    <p>Build on what you’ve already shared. These optional answers are available to reuse in your scholarship applications.</p>
+    <div class="in-depth-import">
+      <button class="button outline" type="button" data-ai-import disabled>Import from your AI</button>
+    </div>
+    <div class="in-depth-progress" hidden>
+      <span id="in-depth-meter-label"></span>
+      <progress aria-labelledby="in-depth-meter-label"></progress>
+    </div>
+    <nav class="in-depth-nav" aria-label="Profile sections" hidden></nav>
+    <form class="panel profileForm in-depth-form" hidden>
+      <h2 id="in-depth-section" tabindex="-1"></h2>
+      <div class="in-depth-fields"></div>
+      <div class="writingActions">
+        <button class="button outline" type="button" data-skip>Skip for now</button>
+        <button class="button primary" type="submit">Save and continue</button>
+        <button class="button outline" type="button" data-save-exit>Save and exit</button>
+      </div>
+    </form>
+    <section id="in-depth-finished" class="panel profileForm" aria-labelledby="in-depth-finished-title" hidden>
+      <h2 id="in-depth-finished-title" tabindex="-1">Your in-depth profile</h2>
+      <p>You can review your answers or return to your dashboard.</p>
+      <div class="writingActions">
+        <a class="button primary" href="/dashboard">Go to my dashboard</a>
+        <button class="button outline" type="button" data-review>Review my answers</button>
+      </div>
+    </section>
+    <p class="in-depth-status" role="status">Loading your profile…</p>
+  </main>
+</body>
+</html>

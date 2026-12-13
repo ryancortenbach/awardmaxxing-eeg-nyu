@@ -1,0 +1,59 @@
+.resumePage { width: min(1232px, 100%); margin: 0 auto; padding: 28px clamp(16px, 4vw, 44px) 64px; }
+.resumeHeader h1 { margin: 14px 0 4px; }
+.resumeHeader p, .resumeStatus p, .resumeOutput p { color: var(--muted, #495873); }
+.resumeStatus { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; min-height: 46px; }
+.resumeGrid { display: grid; align-items: start; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px; }
+.resumePage [hidden] { display: none !important; }
+.resumePage .panel { min-width: 0; margin: 0; padding: clamp(14px, 3vw, 26px); }
+.resumePage h2 { margin: 0 0 13px; }
+.resumePage textarea { display: block; width: 100%; min-height: 80px; resize: vertical; }
+.resumeSectionHeader, .resumeActions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.resumeSectionHeader { justify-content: space-between; margin-top: 18px; }
+.resumeSectionHeader h2 { margin: 0; }
+.resumeSection { min-width: 0; border: 1px solid #dce4ef; border-radius: 12px; padding: 13px; margin: 12px 0; }
+.resumeSection > label + label { margin-top: 8px; }
+.resumeSection legend { max-width: 95%; overflow-wrap: anywhere; font-weight: 700; }
+.resumeSection .resumeActions, .resumePage details, .resumePage form > .resumeActions { margin-top: 16px; }
+.resumePage label:has(input[type="checkbox"]) { display: flex; align-items: center; gap: 8px; }
+.resumePage input[type="checkbox"] { width: auto; }
+.resumePage summary { cursor: pointer; font-weight: 700; }
+.resumePage select { max-width: 100%; }
+.resumePage #resume-sources { overflow-wrap: anywhere; }
+.resumeProfileChange { padding: 12px; margin: 12px 0; border: 1px solid #dce4ef; border-radius: 12px; }
+.resumeProfileChange .button { margin-top: 10px; }
+.resumeProfileComparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 8px 0; }
+.resumeProfileComparison dt { font-weight: 700; }
+.resumeProfileComparison dd { margin: 4px 0 0; }
+.resumeProfileText { white-space: pre-wrap; }
+.resumePage #resume-pages canvas { display: block; width: 100%; height: auto; margin-bottom: 10px; border: 1px solid #dce4ef; }
+.resumeLive { margin: 12px 0; padding: 10px; border-radius: 14px; background: #edf3fb; }
+.resumeLiveLabel { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 2px 4px 10px; color: #40577a; font-weight: 750; font-size: 12px; }
+.resumePaper { min-height: 238px; padding: clamp(15px, 3.2vw, 34px); color: #162239; background: white; box-shadow: 0 2px 10px #1f426417; overflow-wrap: anywhere; }
+.resumePaper h3 { margin: 0; font-size: clamp(21px, 3.5vw, 30px); letter-spacing: -.045em; }
+.resumePaperContact { display: flex; flex-wrap: wrap; gap: 4px 12px; list-style: none; padding: 0; margin: 6px 0 0; font-size: 12px; color: #435977; }
+.resumePaper section { padding-top: 10px; margin-top: 15px; border-top: 1px solid #e0e8f2; }
+.resumePaper h4 { margin: 0 0 4px; font-size: 14px; }
+.resumePaper section ul { margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.6; }
+.resumePaper > p { margin: 14px 0 0; font-size: 13px; }
+.resumeScore:not(:empty) { padding: 3px 8px; border-radius: 6px; background: #e6f0ff; color: #174481; font-size: 12px; }
+@media (prefers-reduced-motion: no-preference) {
+  .resumeLive:not([hidden]), .resumePage #resume-pages canvas { animation: workspace-reveal 160ms ease-out; }
+}
+.resumePage #resume-feedback { padding-left: 20px; }
+.resumePage #resume-confirm, .resumePage #resume-delete { margin: 12px 0; padding: 12px; border-radius: 10px; background: #eff5fe; }
+.resumePage .resumeBulletDialog { width: min(520px, calc(100% - 24px)); max-height: calc(100dvh - 24px); margin: auto; overflow: auto; border: 1px solid #dbe6f5; border-radius: 18px; box-shadow: 0 18px 52px #172c5552; }
+.resumeBulletDialog::backdrop { background: #182a49a8; }
+.resumeBulletDialog form { display: grid; gap: 12px; }
+.resumeBulletDialog form > * { min-width: 0; margin: 0; }
+.resumeBulletDialog h2, .resumeBulletDialog p { margin: 0; }
+.resumeBulletDialog textarea { min-height: 60px; }
+.resumeBulletDialog #resume-bullet-preview { display: grid; gap: 10px; }
+.resumeBulletDialog #resume-bullet-preview button { justify-self: start; }
+.resumeBulletDialog #resume-bullet-status:empty { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .resumeBulletDialog[open] { animation: workspace-reveal 160ms ease-out; }
+}
+@media (max-width: 760px) {
+  .resumeGrid { grid-template-columns: minmax(0, 1fr); }
+  .resumePage .formGrid { grid-template-columns: minmax(0, 1fr); }
+}

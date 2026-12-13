@@ -1,0 +1,205 @@
+.aid-estimator{display:grid;gap:20px;min-width:0;margin-top:32px;color:#13233f}
+.aid-estimator .aid-estimate-panel{margin:0;padding:20px;min-width:0;background:#fff;border:1px solid #e9edf3;border-radius:18px;box-shadow:0 4px 14px #14285008}
+.aid-estimator .aid-estimate-form{display:grid;gap:16px}
+.aid-estimate-field{display:grid;min-width:0;align-content:start;gap:6px}
+.aid-estimate-field>span:first-child,.aid-estimate-optional legend{color:#8391a8;font-size:12px;font-weight:700;line-height:18px;letter-spacing:.04em;text-transform:uppercase}
+.aid-estimate-field input,.aid-estimate-field select{width:100%;height:44px;min-width:0;padding:10px 16px;margin:0;border:1px solid #dfe5ee;border-radius:14px;background:#fff;color:#13233f;box-shadow:0 2px 7px #14285006;font:inherit;font-size:14px;font-weight:600;line-height:21px}
+.aid-estimate-field select{appearance:none;padding-inline-end:33px;background-image:linear-gradient(45deg,transparent 50%,#8a97ad 50%),linear-gradient(135deg,#8a97ad 50%,transparent 50%);background-size:5px 5px;background-position:calc(100% - 20px) 19px,calc(100% - 15px) 19px;background-repeat:no-repeat}
+.aid-estimate-field :is(input,select):focus-visible,.aid-estimate-checkbox input:focus-visible{outline:2px solid #75aeff;outline-offset:2px}
+.aid-estimate-field input:disabled{background:#f5f7fa;color:#78869a}
+.aid-estimate-field input::placeholder,.aid-estimate-field select:has(option[value=""]:checked){color:#8a97ad}
+.aid-estimate-row,.aid-estimate-optional-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.aid-estimate-money{position:relative;display:block;min-width:0}
+.aid-estimate-money>span{position:absolute;left:16px;top:11px;color:#8391a8;font-size:14px;line-height:21px;font-weight:700;pointer-events:none}
+.aid-estimate-money input{padding-inline-start:32px}
+.aid-estimate-help,.aid-estimate-terms{margin:0;color:#758299;font-size:12px;font-weight:600;line-height:18px}
+.aid-estimate-help{margin-top:-8px}
+.aid-estimate-checkbox{display:flex;align-items:flex-start;gap:9px;font-size:14px;font-weight:600;line-height:21px}
+.aid-estimate-checkbox input{appearance:auto;accent-color:#106ff8;width:17px;height:17px;margin:2px 0 0;flex:none}
+.aid-estimate-optional{min-width:0;padding:0;margin:0;border:0}
+.aid-estimate-optional legend{padding:0;margin:0 0 8px}
+.aid-estimator [hidden]{display:none}
+.aid-estimate-caption{margin:0;color:#8795ab;font-size:12px;font-weight:800;line-height:18px;letter-spacing:.07em;text-transform:uppercase}
+.aid-estimate-total{display:block;margin-top:8px;color:#166ff6;font-size:36px;font-weight:800;line-height:44px;letter-spacing:-.03em;overflow-wrap:anywhere}
+.aid-estimate-breakdown{margin-top:18px;padding-top:14px;border-top:1px solid #ecf0f5}
+.aid-estimate-breakdown dl{margin:0}
+.aid-estimate-breakdown dl div{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:3px 0;font-size:14px;line-height:19px}
+.aid-estimate-breakdown dt{color:#526177;font-weight:650}
+.aid-estimate-breakdown dd{margin:0;font-weight:800;text-align:right;flex:none}
+.aid-estimate-breakdown p,.aid-estimate-message{margin:10px 0 0;color:#526177;font-size:13px;font-weight:600;line-height:18px}
+.aid-estimate-message{margin:0}
+.aid-estimate-terms{margin-top:-8px}
+.dashboardAid{max-width:760px;margin-inline:auto}
+.dashboardAid>h1{margin:0}
+.dashboardAid>p{margin:12px 0 0;color:#566177;font-size:16px;line-height:1.55}
+.dashboardAid .aid-estimator{margin-top:24px}
+.dashboardAidLinks{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:24px}
+.dashboardAidLinks a{color:#1b69dd;font-size:14px;font-weight:750}
+.school-aid-fields{display:grid;gap:14px}
+.dashboardAid [hidden]{display:none}
+.school-aid-planner .aid-estimate-field>span:first-child,.school-aid-planner .aid-estimate-caption{color:#47566d}
+.school-aid-planner select{text-overflow:ellipsis}
+.school-aid-resources{padding:13px 14px;background:#f4f7fc;border-radius:12px;color:#42516a;font-size:14px;line-height:1.45}
+.school-aid-resources strong{display:block;margin-bottom:4px;color:#18355a}
+.school-aid-resources p{margin:0}
+.school-aid-resources ul{display:flex;flex-wrap:wrap;gap:7px 20px;list-style:none;margin:9px 0 0;padding:0}
+.school-aid-resources a{display:inline-flex;align-items:center;min-height:28px;color:#1458ac;font-weight:700}
+.school-aid-schedule{display:grid;gap:10px;padding:13px 14px;background:#f4f7fc;border-radius:12px;color:#42516a;font-size:14px;line-height:1.45}
+.school-aid-schedule h2{margin:0;color:#18355a;font-size:16px}
+.school-aid-schedule [data-school-stage]:empty{display:none}
+.school-aid-dates{display:grid;gap:8px}
+.school-aid-dates p,.school-aid-dates ul{margin:0}
+.school-aid-dates ul{display:grid;gap:6px;padding-inline-start:20px}
+.school-aid-dates a{min-height:28px;display:flex;align-items:center;justify-self:start;color:#1458ac;font-weight:700}
+.school-aid-fields .aid-estimate-terms{margin:0;color:#526177}
+.dashboardAidFederal{margin-top:16px;padding:12px 16px;background:#fff;border:1px solid #e9edf3;border-radius:18px}
+.dashboardAidFederal summary{min-height:32px;padding-block:5px;cursor:pointer;color:#18355a;font-weight:760}
+.dashboardAidFederal>p{margin:10px 0 0;color:#526177;font-size:14px}
+.dashboardAidFederal .aid-estimator,.dashboardAidFederal .dashboardAidLinks{margin-top:14px}
+@media(max-width:1023px){.dashboardAid>h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.dashboardAid>p{margin-top:0}}
+@media(min-width:640px){.aid-estimate-optional-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:639px){.aid-estimator .aid-estimate-form{padding:16px}.aid-estimate-optional-grid{grid-template-columns:minmax(0,1fr)}}
+
+.aid-household-estimator {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+}
+.aid-household-estimator .aid-estimate-form { display: block; }
+.net-price-estimator .net-school-fields {
+  grid-template-columns: minmax(0, 1fr);
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e9edf3;
+}
+.aid-household-estimator .aid-estimate-help { margin: 6px 0 16px; }
+.aid-household-estimator .aid-estimate-field > span:first-child,
+.aid-household-estimator .aid-estimate-optional legend,
+.aid-household-estimator .aid-estimate-money > span,
+.aid-household-estimator .aid-estimate-field input::placeholder,
+.aid-household-estimator .aid-estimate-help,
+.aid-household-estimator .aid-estimate-caption,
+.aid-household-estimator .aid-estimate-terms { color: #657389; }
+.aid-household-estimator .aid-estimate-help + .aid-estimate-field,
+.aid-household-estimator .aid-estimate-form > .aid-estimate-row:not(.net-school-fields) { margin-bottom: 16px; }
+.aid-household-estimator .aid-estimate-checkbox { margin-top: 16px; gap: 10px; cursor: pointer; }
+.aid-household-estimator .aid-estimate-checkbox input { width: 16px; height: 16px; }
+.aid-optional-section { margin-top: 16px; padding-top: 16px; border-top: 1px solid #e9edf3; }
+.aid-optional-section legend { margin-bottom: 12px; letter-spacing: .06em; }
+.aid-optional-section .aid-estimate-optional-grid { grid-template-columns: minmax(0, 1fr); }
+.aid-household-estimator [data-aid-menu] {
+  width: 100%;
+  height: 44px;
+  min-width: 0;
+  padding: 10px 32px 10px 16px;
+  border: 1.5px solid #dfe5ee;
+  border-radius: 14px;
+  background: #fff;
+  color: #13233f;
+  box-shadow: 0 3px 9px #1428500a;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+  text-align: left;
+  position: relative;
+  cursor: pointer;
+}
+.aid-household-estimator [data-aid-menu] > span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.aid-household-estimator [data-aid-menu]::after {
+  content: "";
+  position: absolute;
+  right: 15px;
+  top: calc(50% - 5px);
+  width: 7px;
+  height: 7px;
+  border: solid #8391a8;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.aid-household-estimator [data-aid-menu]:focus-visible { outline: 2px solid #75aeff; outline-offset: 2px; }
+.aid-household-estimator [data-aid-menu][data-placeholder] { color: #64748b; }
+.aid-household-summary { display: grid; gap: 16px; min-width: 0; }
+.aid-household-estimator .aid-estimate-result { text-align: center; }
+.aid-household-estimator .aid-estimate-caption { letter-spacing: .08em; }
+.net-price-estimator .aid-estimate-total {
+  margin-top: 6px;
+  color: #13233f;
+  font-size: 24px;
+  line-height: 24px;
+  font-variant-numeric: tabular-nums;
+}
+.net-price-estimator .aid-estimate-breakdown { margin-top: 14px; padding-top: 14px; text-align: left; }
+.net-price-estimator .aid-estimate-breakdown dl { display: grid; gap: 8px; }
+.net-price-estimator .aid-estimate-breakdown dl div { padding: 0; line-height: 21px; }
+.net-price-estimator .aid-estimate-breakdown dl div:nth-child(4) { padding-top: 8px; border-top: 1px solid #e9edf3; }
+.net-price-estimator .aid-estimate-breakdown p { margin-top: 8px; font-size: 12px; line-height: 18px; }
+.net-price-estimator [data-net-value="pell"] { color: #10763b; }
+.aid-household-estimator .aid-estimate-message:not(:first-child) { margin-top: 8px; }
+.aid-household-estimator .aid-estimate-terms { margin: 0; padding-inline: 4px; line-height: 1.55; }
+.aid-household-estimator:not(.net-price-estimator) .aid-estimate-result { min-height: 110px; }
+.aid-household-estimator:not(.net-price-estimator) .aid-estimate-total {
+  margin-top: 6px;
+  color: #13233f;
+  font-size: 32px;
+  line-height: 32px;
+  font-variant-numeric: tabular-nums;
+}
+.aid-estimate-secondary { margin: 8px 0 0; color: #526177; font-size: 14px; line-height: 21px; font-weight: 700; }
+.aid-estimate-basis {
+  margin: 10px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid #e9edf3;
+  color: #657389;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.55;
+}
+.aid-estimate-promo {
+  border: 1px dashed #a9cafa;
+  background: #f3f7ff;
+  animation: net-price-promo-in .3s ease-out both;
+}
+.aid-estimate-promo a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 9px 16px;
+  margin-top: 14px;
+  border-radius: 11px;
+  background: #0b60da;
+  color: #fff;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 700;
+}
+.aid-estimate-promo a:hover { background: #0954c2; }
+.aid-estimate-promo a:focus-visible { outline: 2px solid #75aeff; outline-offset: 2px; }
+.net-price-promo {
+  border: 1px solid #dce9ff;
+  background: #eef5ff;
+  animation: net-price-promo-in .3s ease-out both;
+}
+.net-price-promo a {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 12px;
+  color: #0b5ecb;
+  font-size: 14px;
+  font-weight: 800;
+}
+.net-price-promo a:hover { text-decoration: underline; }
+@keyframes net-price-promo-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (min-width: 640px) {
+  .net-price-estimator .net-school-fields,
+  .aid-optional-section .aid-estimate-optional-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+  .aid-household-estimator { grid-template-columns: minmax(0, 1fr) 296px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .net-price-promo,.aid-estimate-promo { animation: none; }
+}

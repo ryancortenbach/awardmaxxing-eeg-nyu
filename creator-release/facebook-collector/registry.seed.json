@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "note": "Pilot registry. Group entries are the ten fixture-approved private groups plus four candidates awaiting access. facebookId and url stay null until a real group is confirmed; the fixture connector keys off the stable local id.",
+  "connections": [
+    {
+      "id": "conn-main",
+      "label": "Elden Curry (primary)",
+      "owner": "Ryan Cortenbach",
+      "provider": "Facebook account cookie session",
+      "accountRef": "~/.fb-groups/accounts/main",
+      "status": "unknown",
+      "egress": "Pinned to one US egress. The account profile records America/Denver while this Mac is America/New_York; renew the session on the intended egress and keep IP, timezone and the fr cookie consistent.",
+      "notes": "Synthetic aged account created 2026-11-18 (id 61596210157542, profile name Elden Curry). Cookie jar is the approved connector credential; renewal is a fresh sign-in and cookie export. Session expired 2026-11-22."
+    },
+    {
+      "id": "conn-backup",
+      "label": "Backup account (not enrolled)",
+      "owner": "Ryan Cortenbach",
+      "provider": "Facebook account cookie session",
+      "accountRef": null,
+      "status": "unknown",
+      "egress": "Reserved static US egress; must match the account's sign-in region.",
+      "notes": "Capacity reserve only. Enroll through the connector sign-in flow before assigning groups."
+    }
+  ],
+  "groups": [
+    { "id": "fpg-oh-franklin-parents", "label": "Franklin County Parents & Scholarships", "area": "Franklin County, OH", "county": "Franklin", "district": "Columbus City Schools", "type": "parent", "connectionId": "conn-main", "access": "approved" },
+    { "id": "fpg-oh-franklin-pta", "label": "Franklin County PTA Network", "area": "Franklin County, OH", "county": "Franklin", "district": "Columbus City Schools", "type": "pta", "connectionId": "conn-main", "access": "approved" },
+    { "id": "fpg-oh-lakeview-families", "label": "Lakeview Senior Families", "area": "Lake County, OH", "county": "Lake", "district": "Lakeview Local Schools", "type": "parent", "connectionId": "conn-main", "access": "approved" },
+    { "id": "fpg-wi-dane-district", "label": "Dane County District Families", "area": "Dane County, WI", "county": "Dane", "district": "Madison Metropolitan", "type": "district", "connectionId": "conn-main", "access": "approved" },
+    { "id": "fpg-pa-dauphin-community", "label": "Dauphin County Community Board", "area": "Dauphin County, PA", "county": "Dauphin", "district": "Harrisburg City", "type": "community", "connectionId": "conn-main", "access": "approved" },
+    { "id": "fpg-pa-cedar-ridge-pta", "label": "Cedar Ridge PTA", "area": "Dauphin County, PA", "county": "Dauphin", "district": "Central Dauphin", "type": "pta", "connectionId": "conn-main", "access": "approved" },
+    { "id": "fpg-nc-wake-scholarship", "label": "Triangle Scholarship Exchange", "area": "Wake County, NC", "county": "Wake", "district": "Wake County Public Schools", "type": "community", "connectionId": "conn-main", "access": "approved" },
+    { "id": "fpg-nc-moore-parents", "label": "Pine County Parents", "area": "Moore County, NC", "county": "Moore", "district": "Moore County Schools", "type": "parent", "connectionId": "conn-main", "access": "approved" },
+    { "id": "fpg-co-jefferson-seniors", "label": "Front Range Senior Families", "area": "Jefferson County, CO", "county": "Jefferson", "district": "Jeffco Public Schools", "type": "parent", "connectionId": "conn-main", "access": "approved" },
+    { "id": "fpg-co-weld-community", "label": "High Plains Community Board", "area": "Weld County, CO", "county": "Weld", "district": "Greeley-Evans", "type": "community", "connectionId": "conn-main", "access": "approved" },
+    { "id": "fpg-pa-centre-families", "label": "Centre County Families", "area": "Centre County, PA", "county": "Centre", "district": "State College Area", "type": "parent", "connectionId": "conn-main", "access": "pending" },
+    { "id": "fpg-co-douglas-parents", "label": "Canyon District Families", "area": "Douglas County, CO", "county": "Douglas", "district": "Douglas County Schools", "type": "parent", "connectionId": "conn-main", "access": "pending" },
+    { "id": "fpg-oh-hamilton-community", "label": "Hamilton County Community Network", "area": "Hamilton County, OH", "county": "Hamilton", "district": "Cincinnati Public Schools", "type": "community", "connectionId": "conn-main", "access": "pending" },
+    { "id": "fpg-wi-milwaukee-pta", "label": "Milwaukee PTA Council", "area": "Milwaukee County, WI", "county": "Milwaukee", "district": "Milwaukee Public Schools", "type": "pta", "connectionId": "conn-main", "access": "pending" }
+  ]
+}

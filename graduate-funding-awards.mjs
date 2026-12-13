@@ -1,0 +1,155 @@
+const reviewedOn = '2026-12-02';
+const gateway = 'https://rebelgateway.unlv.edu/UNLVStudentPortal/s/login/';
+const unlv = { name: 'University of Nevada, Las Vegas', aliases: ['UNLV'] };
+const unr = { name: 'University of Nevada, Reno', aliases: ['UNR'] };
+const assistantship = {
+  sourceName: 'University of Nevada, Las Vegas', sourceVerifiedAt: reviewedOn,
+  country: 'United States', currency: 'USD', region: 'Nevada', levels: ['Graduate'],
+  requiredSchool: unlv, prospective: { levels: ['Graduate'] },
+  deadline: '2027-01-15', deadlineTimeZone: 'America/Los_Angeles',
+  application: { url: gateway, verifiedAt: reviewedOn },
+  requiresEligibilityReview: true,
+};
+const renoAssistantship = { ...assistantship, sourceName: unr.name, requiredSchool: unr };
+
+export const graduateAssistantships = [{
+  ...assistantship,
+  id: 'unlv-communication-studies-ma-teaching-assistantship-2027',
+  name: 'UNLV Communication Studies Graduate Teaching Assistantship',
+  sourceUrl: 'https://www.unlv.edu/communicationstudies/graduate-program',
+  deadlineLabel: 'Priority deadline',
+  deadlineAvailability: 'closed',
+  application: undefined,
+  amountLabel: 'Nine-month stipend and tuition support',
+  fields: ['Communication Studies'],
+  description: 'UNLV is redesigning the Communication Studies M.A. and has paused new applications. This listing records the former funding opportunity for new applicants.',
+  conditions: ['Check the UNLV program page for an announcement about reopening.'],
+  graduateFunding: { degrees: ['masters'], types: ['assistantship', 'tuition'],
+    admission: 'UNLV has paused new applications to the program.' },
+}, {
+  ...assistantship,
+  id: 'unlv-english-ma-graduate-assistantship-2027',
+  name: 'UNLV English M.A. Graduate Assistantship',
+  sourceUrl: 'https://www.unlv.edu/degree/ma-english',
+  amount: 17000, amountLabel: '$17,000 published stipend', amountCadence: 'Academic year', fields: ['English'],
+  description: 'Graduate assistant funding for applicants to the UNLV English M.A. program.',
+  conditions: ['English M.A. applicants can apply for competitive assistantship funding.',
+    'Use the Graduate Assistant tab in Grad Rebel Gateway. Confirm the stipend and appointment dates with the department.',
+    'The Graduate College describes an out-of-state tuition waiver for non-Nevada residents while holding an assistantship.'],
+  documents: ['English M.A. application', 'Graduate assistantship application'],
+  graduateFunding: { degrees: ['masters'], types: ['assistantship', 'tuition'],
+    admission: 'Apply to the UNLV English M.A. program. Assistantship consideration is competitive.',
+    support: 'Non-Nevada residents can receive an out-of-state tuition waiver during the appointment.' },
+}, {
+  ...assistantship,
+  id: 'unlv-english-phd-graduate-assistantship-2027',
+  name: 'UNLV English Ph.D. Graduate Assistantship',
+  sourceUrl: 'https://www.unlv.edu/degree/phd-english',
+  amount: 21000, amountLabel: '$21,000 published stipend', amountCadence: 'Academic year', fields: ['English'],
+  renewalTerms: 'Renew each academic year. Duration depends on the doctoral track.',
+  description: 'Assistantship funding for applicants pursuing the UNLV English Ph.D.',
+  conditions: ['Apply for the assistantship through Grad Rebel Gateway by the doctoral admission deadline.',
+    'Full admission to the UNLV English Ph.D. is required before the appointment starts.',
+    'Department funding includes in-state tuition and health insurance. Confirm the final package with the department.'],
+  documents: ['English Ph.D. application', 'Graduate assistantship application'],
+  graduateFunding: { degrees: ['doctoral'], types: ['assistantship', 'tuition'],
+    admission: 'Full admission to the UNLV English Ph.D. is required before the appointment starts.',
+    support: 'Includes in-state tuition and health insurance. Duration depends on the doctoral track.' },
+}, {
+  ...renoAssistantship,
+  id: 'unr-spanish-ma-teaching-assistantship-2027',
+  name: 'UNR Spanish M.A. Graduate Teaching Assistantship',
+  sourceUrl: 'https://www.unr.edu/world-languages/ma-spanish/financial-support',
+  deadline: '2027-03-15', deadlineLabel: 'Priority deadline',
+  application: { url: 'https://www.unr.edu/world-languages/ma-spanish/applications-and-prerequisites', verifiedAt: reviewedOn,
+    instructions: 'Open the Spanish specialization admissions instructions. Select the assistantship checkbox in the graduate application.' },
+  amount: 16000, amountLabel: '$16,000 annual stipend', fields: ['Spanish'],
+  description: 'Teaching assistantships for the Spanish specialization in the World Languages and Literatures M.A.',
+  conditions: ['The department accepts assistantship applications year-round. Have all materials on file by March 15 for full fall consideration.',
+    'Admission requires a 3.0 GPA in Spanish courses and either a Spanish bachelor’s degree or 18 upper-division Spanish credits with another bachelor’s degree.',
+    'Assistants must complete at least six graduate credits in the department each semester and maintain the Graduate School’s required GPA.'],
+  documents: ['Unofficial transcripts', 'Statement of purpose', 'Two references for recommendations'],
+  renewalTerms: 'Second-year reappointment is at the department’s discretion.',
+  graduateFunding: { degrees: ['masters'], types: ['assistantship', 'tuition'],
+    admission: 'Apply to the Spanish specialization and select assistantship consideration on the same application.',
+    support: 'Includes reduced tuition, an out-of-state tuition waiver, and health insurance.' },
+}, {
+  ...renoAssistantship,
+  id: 'unr-music-graduate-teaching-assistantship-2027',
+  name: 'UNR School of Music Graduate Teaching Assistantship',
+  sourceUrl: 'https://www.unr.edu/music/graduate-programs/assistantships',
+  deadline: '2027-02-01', deadlineLabel: 'Priority deadline',
+  application: { url: 'https://www.unr.edu/music/graduate-programs/auditions', verifiedAt: reviewedOn,
+    instructions: 'Follow the School of Music’s graduate application and audition steps. Check the requirements for your instrument or program.' },
+  amountLabel: 'Stipend varies by degree and appointment', fields: ['Music', 'Music Education'],
+  description: 'Competitive teaching appointments for graduate music students, with assignments based on specialty and workload.',
+  conditions: ['Apply for priority funding consideration by February 1. The school also publishes separate dates for live and recorded auditions.',
+    'The School of Music lists $8,500 to $17,000 in stipends for master’s degrees and $9,500 to $21,000 for the Doctor of Musical Arts.'],
+  documents: ['Graduate application', 'School of Music scholarship application', 'Audition or program-specific materials'],
+  renewalTerms: 'Potential renewal for up to two years for master’s degrees and up to three years for the Doctor of Musical Arts.',
+  graduateFunding: { degrees: ['masters', 'doctoral'], types: ['assistantship', 'tuition'],
+    admission: 'Apply to the Graduate School and complete the School of Music audition process.',
+    support: 'The school lists a full tuition waiver and insurance eligibility with graduate teaching appointments.' },
+}, {
+  ...assistantship,
+  id: 'unlv-computer-science-graduate-assistantship-2027',
+  name: 'UNLV Computer Science Graduate Assistantship',
+  sourceUrl: 'https://www.unlv.edu/cs/graduate-assistantships',
+  deadline: '2027-02-01', fields: ['Computer Science'],
+  application: { url: 'https://www.unlv.edu/graduatecollege/ga/prospective', verifiedAt: reviewedOn,
+    instructions: 'Use the graduate assistantship application for both teaching and research consideration.' },
+  amountLabel: 'Monthly stipend and tuition support',
+  description: 'Teaching, grading, and faculty-supported research assistantships for Computer Science graduate students.',
+  conditions: ['The department gives February 1 as the fall assistantship deadline. Check the separate deadline for degree admission.',
+    'Appointments require 20 hours of work per week and six to nine credits of study per semester.'],
+  documents: ['Graduate assistantship application'],
+  graduateFunding: { degrees: ['masters', 'doctoral'], types: ['assistantship', 'tuition'],
+    admission: 'For students pursuing UNLV Computer Science graduate study. Assistantships use a separate application.',
+    support: 'UNLV normally waives tuition for courses used in the degree. Some student fees remain.' },
+}, {
+  ...assistantship,
+  id: 'unlv-accounting-ms-graduate-assistantship-2027',
+  name: 'UNLV Accounting M.S. Graduate Assistantship',
+  sourceUrl: 'https://www.unlv.edu/accounting/tuition',
+  deadline: '2027-03-01', fields: ['Accounting'],
+  application: { url: 'https://www.unlv.edu/graduatecollege/ga/prospective', verifiedAt: reviewedOn,
+    instructions: 'Follow the Graduate College’s assistantship instructions and check departmental availability.' },
+  amountLabel: 'See the Graduate College for stipend terms',
+  description: 'The Accounting M.S. department lists a competitive graduate assistantship route for admitted students.',
+  conditions: ['Apply by March 1 for fall assistantship consideration. The department may consider late applications if a position opens unexpectedly.',
+    'An appointment requires admission to a graduate program. The department says assistantships cannot be combined with other employment.'],
+  documents: ['Graduate assistantship application'],
+  graduateFunding: { degrees: ['masters'], types: ['assistantship'],
+    admission: 'Apply for admission separately. The department requires admission to a graduate program for an appointment.' },
+}];
+
+const reviewed = new Map([
+  ['smithsonian-link-foundation-graduate-may-2027', {
+    source: 'https://naturalhistory.si.edu/research/smithsonian-marine-station/education-and-fellowships/fellowships/link-fellowship-information',
+    deadline: '2027-05-01', degrees: ['masters', 'doctoral'], types: ['fellowship'],
+    admission: 'Be enrolled in a degree-granting graduate program and complete at least one semester before the appointment.',
+  }],
+  ['unlv-mcnair-doctoral-fellowship-2027', {
+    source: 'https://www.unlv.edu/graduatecollege/funding/new-student-funding',
+    deadline: '2027-04-01', degrees: ['doctoral'], types: ['fellowship', 'tuition'],
+    admission: 'Apply while seeking admission. Funding requires admission to a full-time UNLV doctoral program.',
+    support: 'The package includes tuition coverage for up to nine credits per semester.',
+  }],
+  ['uca-6353', {
+    source: 'https://uca.academicworks.com/opportunities/6353',
+    deadline: '2027-01-25', degrees: ['masters'], types: ['scholarship'],
+    admission: 'Be accepted to UCA’s MSN Nurse Educator program and have a cumulative GPA of at least 3.0.',
+  }],
+  ['astate-5390', {
+    source: 'https://astate.academicworks.com/opportunities/5390',
+    deadline: '2027-02-01', degrees: ['masters'], types: ['scholarship'],
+    admission: 'Full-time business graduate students on A-State’s Jonesboro campus. Complete the general scholarship application.',
+  }],
+]);
+
+export function withReviewedGraduateFunding(award) {
+  const match = reviewed.get(award.id);
+  if (!match || !award.sourceVerifiedAt || award.sourceUrl !== match.source || award.deadline !== match.deadline) return award;
+  const { degrees, types, admission, support } = match;
+  return { ...award, graduateFunding: { degrees, types, admission, ...(support ? { support } : {}) } };
+}

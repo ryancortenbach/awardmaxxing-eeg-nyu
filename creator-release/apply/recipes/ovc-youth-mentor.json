@@ -1,0 +1,321 @@
+{
+  "awardId": "ovc-youth-mentor",
+  "awardName": "Youth Mentor Scholarship",
+  "version": 1,
+  "url": "https://scholarshipapp.ovcscholarshipnetwork.com/apply/671?token=60b4f2d33913",
+  "form": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #scholarship-form",
+  "policy": {
+    "submission": "agent",
+    "authorship": "applicant-written",
+    "rulesUrl": "https://www.ackerwarren.com/scholarship",
+    "note": "OVC Scholarship Network form. Rules read 2026-11-24: the applicant writes the essay and agrees to each statement. Nothing requires the applicant to press submit personally."
+  },
+  "steps": [
+    {
+      "fields": [
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #first_name",
+          "type": "text",
+          "label": "First Name",
+          "required": true,
+          "fact": "first_name"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #last_name",
+          "type": "text",
+          "label": "Last Name",
+          "required": true,
+          "fact": "last_name"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #email",
+          "type": "email",
+          "label": "Email",
+          "required": true,
+          "fact": "email"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #phone",
+          "type": "tel",
+          "label": "Phone",
+          "required": true,
+          "fact": "phone",
+          "format": "phone:dashes"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #applicant_birthdate",
+          "type": "date",
+          "label": "Applicant Birthdate",
+          "required": true,
+          "fact": "date_of_birth"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #citizenship",
+          "type": "select",
+          "label": "Citizenship",
+          "required": true,
+          "options": [
+            "DACA recipient",
+            "U.S. Citizen",
+            "U.S. Permanent Resident"
+          ],
+          "fact": "citizenship"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #city",
+          "type": "text",
+          "label": "City",
+          "required": true,
+          "fact": "city"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #state",
+          "type": "select",
+          "label": "State",
+          "required": true,
+          "options": [
+            "Alabama",
+            "Alaska",
+            "Arizona",
+            "Arkansas",
+            "California",
+            "Colorado",
+            "Connecticut",
+            "DC",
+            "Delaware",
+            "Florida",
+            "Georgia",
+            "Hawaii",
+            "Idaho",
+            "Illinois",
+            "Indiana",
+            "Iowa",
+            "Kansas",
+            "Kentucky",
+            "Louisiana",
+            "Maine",
+            "Maryland",
+            "Massachusetts",
+            "Michigan",
+            "Minnesota",
+            "Mississippi",
+            "Missouri",
+            "Montana",
+            "Nebraska",
+            "Nevada",
+            "New Hampshire",
+            "New Jersey",
+            "New Mexico",
+            "New York",
+            "North Carolina",
+            "North Dakota",
+            "Ohio",
+            "Oklahoma",
+            "Oregon",
+            "Pennsylvania",
+            "Rhode Island",
+            "South Carolina",
+            "South Dakota",
+            "Tennessee",
+            "Texas",
+            "Utah",
+            "Vermont",
+            "Virgin Islands",
+            "Virginia",
+            "Washington",
+            "West Virginia",
+            "Wisconsin",
+            "Wyoming"
+          ],
+          "fact": "state",
+          "format": "state:name",
+          "map": {
+            "District of Columbia": "DC",
+            "Washington, D.C.": "DC",
+            "Washington DC": "DC"
+          }
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #college_name",
+          "type": "text",
+          "label": "College Name",
+          "required": true,
+          "fact": "school"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #school_level",
+          "type": "select",
+          "label": "School Level",
+          "required": true,
+          "options": [
+            "College 1st year",
+            "High school senior"
+          ],
+          "fact": "year_in_school",
+          "map": {
+            "High school senior": "High school senior",
+            "Senior in high school": "High school senior",
+            "12th grade": "High school senior",
+            "College freshman": "College 1st year",
+            "Freshman": "College 1st year",
+            "First year": "College 1st year",
+            "First-year": "College 1st year",
+            "College sophomore": "College 2nd year",
+            "Sophomore": "College 2nd year",
+            "Second year": "College 2nd year",
+            "College junior": "College 3rd year",
+            "Junior": "College 3rd year",
+            "Third year": "College 3rd year",
+            "College senior": "College 4th year",
+            "Senior": "College 4th year",
+            "Fourth year": "College 4th year",
+            "Graduate student": "Graduate student",
+            "Graduate": "Graduate student",
+            "Grad student": "Graduate student",
+            "Law student": "Law Student",
+            "Law school": "Law Student"
+          }
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #field_of_study",
+          "type": "select",
+          "label": "Field Of Study",
+          "required": true,
+          "options": [
+            "Agriculture and Related Sciences",
+            "Anthropology",
+            "Architecture and Related Services",
+            "Area, Ethnic, Cultural and Gender Studies",
+            "Biological and Biomedical Sciences",
+            "Business, Management and Marketing",
+            "Communication and Journalism",
+            "Computer and Information Sciences",
+            "Construction Trades",
+            "Criminal Justice",
+            "Economics",
+            "Education",
+            "Engineering",
+            "English",
+            "English Language and Literature",
+            "Family and Consumer Sciences",
+            "Foreign Languages, Literature and Linguistics",
+            "Government",
+            "Health Professions and Clinical Sciences",
+            "History",
+            "Humanities",
+            "Law/Pre-Law",
+            "Liberal Arts / General Studies",
+            "Library Science",
+            "Marketing",
+            "Mathematics and Statistics",
+            "Mechanic and Repair Tech / Technicians",
+            "Military Technologies",
+            "Multi / Interdisciplinary Studies",
+            "Natural Resources and Conservation",
+            "Not Listed / Other",
+            "Paralegal/Legal Assistant Concentration",
+            "Parks, Recreation, and Fitness Studies",
+            "Personal and Culinary Services",
+            "Philosophy and Religious Studies",
+            "Physical Sciences",
+            "Political Science",
+            "Precision Production",
+            "Psychology",
+            "Public Administration and Social Service",
+            "Security and Protective Services",
+            "Social Sciences",
+            "Sociology",
+            "Technology Education / Industrial Arts",
+            "Theology and Religious Vocations",
+            "Transportation and Materials Moving",
+            "Visual and Performing Arts"
+          ],
+          "fact": "major"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> input[type=\"radio\"][name=\"enrolled_in_college\"]",
+          "type": "radio",
+          "label": "Enrolled In College",
+          "required": true,
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "fact": "enrolled_in_college"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #essay_upload",
+          "type": "file",
+          "label": "Essay Upload",
+          "required": true,
+          "document": "upload",
+          "prompt": "Applicants must submit an essay of 500-1000 words to apply for this scholarship answering one of the provided questions: A.) Why do you believe youth services and mentorship programs are vital to the community? Please provide examples from your own experience or observations. --OR-- B.) How does starting fresh benefit you, and what may be some of the drawbacks?"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #academic_transcript",
+          "type": "file",
+          "label": "Academic Transcript",
+          "document": "transcript"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #proof_of_enrollment",
+          "type": "file",
+          "label": "Proof Of Enrollment",
+          "required": true,
+          "document": "enrollment",
+          "prompt": "You must upload a document such as an enrollment confirmation letter, class schedule, etc., that confirms your enrollment."
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #proof_of_participation_in_a_youth_mentorship_program",
+          "type": "file",
+          "label": "Proof Of Participation In A Youth Mentorship Program",
+          "required": true,
+          "document": "upload",
+          "prompt": "This may be in the form of a letter of recommendation, hours logged and signed by a supervisor, pictures of your participation, etc."
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #consent_to_publish",
+          "type": "checkbox",
+          "label": "Consent To Publish",
+          "required": true,
+          "consent": "Consent To Publish: By submitting your application, you consent that your name, photograph, and essay may be published on our website, social media, and other marketing channels."
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #disclaimer",
+          "type": "checkbox",
+          "label": "Disclaimer",
+          "required": true,
+          "consent": "Disclaimer: I confirm that none of the documentation included in my application includes any personally identifiable or private information, such as social security numbers or credit card information."
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #agree_to_terms",
+          "type": "checkbox",
+          "label": "Agree To Terms",
+          "required": true,
+          "consent": "Agree To Terms: You agree to the Privacy Policy. (https://www.ovcscholarshipnetwork.com/ovc-scholarship-network-program-privacy-policy-disclaimers)"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> input[type=\"radio\"][name=\"newsletter_subscription\"]",
+          "type": "radio",
+          "label": "Newsletter Subscription",
+          "required": true,
+          "options": [
+            "Yes, subscribe me to the newsletter",
+            "No, do not subscribe me"
+          ],
+          "value": "No, do not subscribe me"
+        }
+      ]
+    }
+  ],
+  "submit": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #scholarship-form > div:nth-of-type(1) > button:nth-of-type(1)",
+  "success": {
+    "text": "received your application",
+    "capture": ""
+  },
+  "reviewed": {
+    "by": "Claude for Ryan (network field table; all forms rehearsed 2026-11-24)",
+    "at": "2026-11-24T13:52:12.743Z",
+    "schema": "45a5e881399dc011669df905345d6286bb3decc9ccf6794869c56abe53473622"
+  }
+}

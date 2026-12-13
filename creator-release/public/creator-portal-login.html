@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <title>{{title}}</title>
+  <script defer src="/home-assets/tab-attention.mjs?v=2"></script>
+  <link rel="icon" type="image/png" sizes="96x96" href="/creator-portal-assets/awardmaxxing-gradient.png">
+  <link rel="stylesheet" href="/creator-portal.css">
+  <link rel="stylesheet" href="/creator-portal-assets/email-code.css">
+</head>
+<body class="creator-signin-page">
+  <main class="creator-signin" data-auth="{{auth}}">
+    <div class="brand"><img src="/creator-portal-assets/awardmaxxing-gradient.png" alt="" width="26" height="26">Creators</div>
+    <p data-signin-description>Sign in with the email approved for the creator program.</p>
+    <form method="post" data-creator-email>
+      <input name="email" type="email" aria-label="Email" required autocomplete="email" placeholder="you@example.com" autofocus>
+      <button type="submit" class="action primary">Sign in</button>
+    </form>
+    <form method="post" data-creator-code hidden>
+      <input name="code" type="text" class="creator-code" inputmode="numeric" autocomplete="one-time-code" aria-label="Verification code"
+        placeholder="123456" required maxlength="6" spellcheck="false">
+      <button type="submit" class="action primary" disabled>Sign in</button>
+      <button type="button" class="signin-ghost" data-resend>Resend code</button>
+      <button type="button" class="signin-ghost" data-change-email>Use a different email</button>
+      <div data-preview-inbox hidden></div>
+    </form>
+    <p class="creator-denied-message"><strong>{{accountLabel}}</strong> doesn't have access to the creator program.</p>
+    <button type="button" class="action creator-signout">Sign out</button>
+    <p class="dialog-error" role="alert"></p>
+  </main>
+  <script type="module" src="/creator-portal-login.mjs"></script>
+</body>
+</html>

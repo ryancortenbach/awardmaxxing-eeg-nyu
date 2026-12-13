@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Import a Google Doc | AwardMaxxing</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/google-docs-import.mjs"></script>
+</head>
+<body class="googleDocsImport">
+  <main class="narrow">
+    <section class="panel writingEditor" aria-labelledby="importHeading">
+      <h1 id="importHeading">Import a Google Doc</h1>
+      <p id="importInstructions">Choose one document. Review its text in AwardMaxxing before saving a copy.</p>
+      <p id="importAccess">Google grants access to the file you select. <a href="/privacy#google-data" target="_blank" rel="noopener noreferrer">Privacy details</a></p>
+      <label id="previewDocs" hidden>Practice document <select id="previewDoc"></select></label>
+      <div class="writingActions">
+        <button type="button" class="button primary" id="chooseDoc" disabled>Choose a Google Doc</button>
+        <button type="button" class="button outline" id="cancelImport">Cancel import</button>
+      </div>
+      <p id="importStatus" role="status">Loading Google Drive…</p>
+    </section>
+  </main>
+</body>
+</html>

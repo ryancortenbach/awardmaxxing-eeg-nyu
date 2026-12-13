@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AwardMaxxing: scholarships you qualify for, applied for with you</title>
+<meta name="description" content="AwardMaxxing matches you to scholarships you qualify for, checked against each sponsor's own page, and fills in the sponsor's application for you to review and approve.">
+<link rel="canonical" href="{{canonical}}">
+<link rel="icon" href="/mark.png">
+<link rel="icon" href="/mark-dark.png" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/landing.css">
+<script type="module" src="/landing-demo.mjs"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="top">
+  <a class="brand" href="/"><img src="/mark.png" alt="" width="30" height="30"><span>AwardMaxxing</span></a>
+  <nav aria-label="Main navigation"><a class="wide-link" href="/scholarships">Scholarships</a><a class="wide-link" href="/financial-aid">Financial aid</a><a class="wide-link" href="/tools">Student tools</a><a class="wide-link" href="#how">How it works</a><a class="wide-link" href="/pricing">Pricing</a><a href="/login">Sign in</a><a class="button small wide-link" href="/onboarding">Get started</a>
+    <details class="mobile-menu">
+      <summary>Menu</summary>
+      <div><a href="/scholarships">Scholarships</a><a href="/financial-aid">Financial aid</a><a href="/tools">Student tools</a><a href="#how">How it works</a><a href="/pricing">Pricing</a><a class="button small" href="/onboarding">Get started</a></div>
+    </details>
+  </nav>
+</header>
+
+<main id="main-content" tabindex="-1">
+  <div class="hero-background">
+  <section class="hero">
+    <div class="copy">
+      <p class="eyebrow"><span aria-hidden="true"></span>{{open}} checked at the source</p>
+      <h1>Less searching.<br> <em>More scholarships.</em></h1>
+      <p class="lead">Add your profile once. Find scholarships you qualify for, reuse saved answers, and review each application before sending.</p>
+      <div class="actions"><a class="button" href="/onboarding">See my matches <span aria-hidden="true">↗</span></a><a class="hero-link" href="/scholarships">Browse all awards</a></div>
+      <p class="hero-note">Free to search and match. About 3 minutes to get started.</p>
+    </div>
+    <section class="product-demo" aria-labelledby="demo-title" data-landing-demo>
+      <header class="demo-heading">
+        <h2 id="demo-title">Try a sample application</h2>
+        <span>Practice mode</span>
+      </header>
+      <ol class="demo-track" aria-label="Application steps">
+        <li aria-current="step">Match</li><li>Review</li><li>Approve</li>
+      </ol>
+      <div class="demo-panel" data-demo-stage="0">
+        <div class="demo-award">
+          <div><p class="demo-note">Sample match</p><h3 tabindex="-1">Community Builders Scholarship</h3></div>
+          <strong>$2,000</strong>
+        </div>
+        <ul class="demo-requirements" aria-label="Matched requirements">
+          <li>Undergraduate student</li><li>Community service</li>
+        </ul>
+        <button type="button" class="demo-primary" data-demo-go="1" hidden>Review sample application</button>
+        <a class="demo-secondary" data-demo-fallback href="#how">See how applications work</a>
+      </div>
+      <div class="demo-panel" data-demo-stage="1" hidden>
+        <p class="demo-note">Community Builders Scholarship</p>
+        <h3 tabindex="-1">Review your sample answer</h3>
+        <label for="demo-answer">How have you helped your community?</label>
+        <textarea id="demo-answer" maxlength="400" rows="4" autocomplete="off">I organized a Saturday repair clinic at our library. We paired neighbors who knew how to mend clothes and fix small appliances with people who wanted to learn.</textarea>
+        <p class="demo-error" id="demo-error" role="alert" hidden>Enter an answer before approving the sample.</p>
+        <div class="demo-actions">
+          <button type="button" class="demo-secondary" data-demo-go="0">Back</button>
+          <button type="button" class="demo-primary" data-demo-go="2">Approve sample</button>
+        </div>
+      </div>
+      <div class="demo-panel" data-demo-stage="2" hidden>
+        <div class="demo-check" aria-hidden="true">✓</div>
+        <h3 tabindex="-1">Sample approved</h3>
+        <p class="demo-confirmation">In a real application, you can review the final answers before sending them. This sample stays in your tab.</p>
+        <div class="demo-actions">
+          <button type="button" class="demo-secondary" data-demo-reset>Start over</button>
+          <a class="demo-primary" href="/onboarding">Find my scholarships</a>
+        </div>
+      </div>
+    </section>
+  </section>
+  </div>
+
+  <div class="page-sections">
+  <section id="how" class="steps" aria-labelledby="workflow-title">
+    <div class="section-heading">
+      <h2 id="workflow-title">One profile. Fewer forms.</h2>
+      <p>Use the same school details, activities, and writing samples wherever they’re relevant.</p>
+    </div>
+    <ol class="workflow" data-workflow>
+      <li class="workflow-step">
+        <div class="workflow-preview workflow-profile" aria-hidden="true">
+          <span class="preview-title">Your profile</span>
+          <div class="preview-row"><span>School &amp; academics</span><b class="preview-done">✓</b></div>
+          <div class="preview-row"><span>Activities &amp; interests</span><b class="preview-done">✓</b></div>
+          <div class="preview-row"><span>Writing samples</span><b class="preview-done">✓</b></div>
+        </div>
+        <div class="workflow-copy"><h3>Build your profile</h3><p>Add your school, grades, and the experiences you want to use in applications. Background questions are optional.</p></div>
+      </li>
+      <li class="workflow-step">
+        <div class="workflow-preview workflow-matches" aria-hidden="true">
+          <span class="preview-title">Eligibility check</span>
+          <div class="preview-row"><span class="preview-pin">✓</span><span>Education level</span><b class="preview-result">Match</b></div>
+          <div class="preview-row"><span class="preview-pin">✓</span><span>Field of study</span><b class="preview-result">Match</b></div>
+          <div class="preview-row"><span class="preview-pin">?</span><span>Service hours</span><b class="preview-result review">Check</b></div>
+        </div>
+        <div class="workflow-copy"><h3>See which awards fit</h3><p>Check why an award matches your profile and which requirements still need your attention.</p></div>
+      </li>
+      <li class="workflow-step">
+        <div class="workflow-preview workflow-application" aria-hidden="true">
+          <span class="preview-title">Application draft</span>
+          <div class="preview-row"><span class="preview-pin">✓</span><span>Basic details filled</span></div>
+          <div class="preview-row"><span class="preview-pin">✓</span><span>Saved answers added</span></div>
+          <div class="preview-row preview-action"><span>Ready for your review</span><b>↗</b></div>
+        </div>
+        <div class="workflow-copy"><h3>Review and apply</h3><p>Review each answer and submit on the sponsor’s site or approve an eligible application for AwardMaxxing to send.</p></div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="resource-strip" aria-labelledby="resource-title">
+    <div><h2 id="resource-title">Explore before you sign up</h2><p>Browse open awards, financial aid guides, and free application tools.</p></div>
+    <nav aria-label="Explore AwardMaxxing">
+      <a href="/scholarships">Scholarships <span aria-hidden="true">↗</span></a>
+      <a href="/financial-aid">Financial aid <span aria-hidden="true">↗</span></a>
+      <a href="/tools">Student tools <span aria-hidden="true">↗</span></a>
+    </nav>
+  </section>
+
+  <section class="points">
+    <div><h3>Checked at the source</h3><p>Every listing links to the sponsor's own page, and we check deadlines and requirements there, not on copies.</p></div>
+    <div><h3>Nothing sent without you</h3><p>You approve the exact application first. If a sponsor wants you to submit it yourself, we tell you and do not send it.</p></div>
+    <div><h3>Your words, your essays</h3><p>Write your own essay, or ask for a draft where AI assistance is available and the sponsor allows it. <a href="/features/scholarship-essay-writer">See how essay drafting works</a>.</p></div>
+    <div><h3>Replies in one place</h3><p>Connect your email and sponsor confirmations and decisions show up next to each application.</p></div>
+  </section>
+
+  <section id="pricing" class="pricing">
+    <h2>Pricing</h2>
+    <p class="lead">Finding awards, seeing your matches, and rehearsing an application are free. A plan lets us send applications for you.</p>
+    {{pricing}}
+    <a href="/pricing">Compare plans and renewal terms</a>
+    <p class="fine">We do not promise that you will win. Each sponsor decides who is eligible and who wins.</p>
+  </section>
+  </div>
+
+  <section class="final">
+    <h2>See what you qualify for</h2>
+    <a class="button" href="/onboarding">Get started</a>
+  </section>
+</main>
+
+<footer><span>AwardMaxxing</span><a href="/scholarships">Browse scholarships</a><a href="/financial-aid">Financial aid</a><a href="/admissions-essays">College guides</a><a href="/tools">Student tools</a><a href="/blog">Scholarship resources</a><a href="/parents">For parents</a><a href="/about">About</a><a href="/refund-policy">Billing help</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="mailto:support@awardmaxxing.com">support@awardmaxxing.com</a></footer>
+</body>
+</html>

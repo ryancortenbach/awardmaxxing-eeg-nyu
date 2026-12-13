@@ -1,0 +1,16 @@
+.reference-code-entry{position:relative;width:min(100%,372px);margin:0 auto}
+.reference-code-entry input{position:absolute;inset:0;z-index:1;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
+.reference-code-digits{display:grid;grid-template-columns:repeat(6,minmax(0,52px));gap:12px;justify-content:center}
+.reference-code-digits span{height:64px;display:grid;place-items:center;border:1.5px solid transparent;border-radius:14px;background:#f4f6fa;color:#99a3b4;font:800 clamp(22px,5vw,32px)/1 'SF Mono','Fira Code','Roboto Mono',monospace}
+.reference-code-digits [data-entered]{color:#172033}
+.reference-code-digits [data-next]{border-color:#3069ea}
+.reference-code-entry[data-error] .reference-code-digits span{border-color:#df3c46}
+.reference-code-entry[data-error]{animation:reference-code-shake .4s ease}
+.reference-preview-inbox,.reference-code-resend{display:block;width:fit-content;margin:16px auto 0;border:0;padding:0;background:none;color:#255edc;font-family:inherit;font-size:14px;font-weight:750;line-height:1.35}
+.reference-preview-inbox{text-decoration:underline}
+.reference-code-resend:not(:disabled){cursor:pointer}
+.reference-code-resend:disabled{color:#6b778c}
+.reference-code-notice{margin:12px 0 0;color:#67758b;text-align:center;font-size:13px;font-weight:650}
+@keyframes reference-code-shake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+@media(max-width:390px){.reference-code-digits{gap:7px}.reference-code-digits span{height:54px;border-radius:12px}}
+@media(prefers-reduced-motion:reduce){.reference-code-entry[data-error]{animation:none}}

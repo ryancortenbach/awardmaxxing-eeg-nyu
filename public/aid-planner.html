@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Financial Aid Planner | AwardMaxxing</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/workspace-ui.css">
+  <link rel="stylesheet" href="/aid-planner.css">
+  <script type="module" src="/aid-planner.mjs"></script>
+</head>
+<body>
+  <main class="aidPlanner">
+    <header>
+      <nav aria-label="Dashboard"><a class="textLink workspaceIconButton" href="/dashboard/tools"><svg class="workspaceIcon" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='m10 6-6 6 6 6m-6-6h16'/></svg>Back to Tools</a></nav>
+      <h1>Financial Aid Planner</h1>
+      <p>Track filing steps and deadlines, compare aid offers, and draft an appeal.</p>
+      <a class="textLink" id="aid-practice-inbox" hidden>Open practice reminder inbox</a>
+    </header>
+    <p id="aid-status" role="status">Loading your plan…</p>
+    <button class="textLink" type="button" id="aid-reload" hidden>Reload saved plan</button>
+    <div id="aid-app" hidden>
+      <form class="panel aidSettings" id="aid-settings">
+        <label>Country<select name="country"><option value="US">United States</option><option value="CA">Canada</option></select></label>
+        <label>Aid year<select name="year"></select></label>
+        <label id="aid-region-label">State or province<select name="region"></select></label>
+        <p id="aid-currency"></p>
+      </form>
+      <nav class="aidViews" aria-label="Planner sections">
+        <button type="button" data-view="plan" aria-controls="aid-plan" class="workspaceIconButton"><svg class="workspaceIcon" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round'><rect x='4' y='5' width='16' height='15' rx='3'/><path d='M8 3v4m8-4v4M4 10h16m-12 4h3m2 3h3'/></svg>Plan</button>
+        <button type="button" data-view="checklist" aria-controls="aid-checklist" class="workspaceIconButton"><svg class="workspaceIcon" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='m3 7 2 2 3-4m3 3h9m-17 7 2 2 3-4m3 3h9'/></svg>Checklist</button>
+        <button type="button" data-view="offers" aria-controls="aid-offers" class="workspaceIconButton"><svg class="workspaceIcon" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round'><path d='M4 19h16M7 15V9m5 6V5m5 10v-3'/></svg>Compare offers</button>
+        <button type="button" data-view="appeal" aria-controls="aid-appeal" class="workspaceIconButton"><svg class="workspaceIcon" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='3' y='5' width='18' height='14' rx='3'/><path d='m4 8 8 5 8-5'/></svg>Appeal letter</button>
+      </nav>
+      <section data-panel="plan" id="aid-plan">
+        <div class="aidPlanGrid">
+          <section class="panel" id="aid-sources">
+            <h2>Dates and calculators</h2>
+            <div id="aid-reviewed"></div>
+            <div id="aid-study-period" class="aidSourceFields" hidden>
+              <p class="aidNote">Use the study period on your aid application to calculate dates. The planner checks the calculation when you save the deadline.</p>
+              <label hidden>Study period start<input id="aid-study-start" type="date"></label>
+              <label hidden>Study period end<input id="aid-study-end" type="date"></label>
+            </div>
+            <div id="aid-official"></div>
+            <label class="aidSourceFields">School for aid dates<select id="aid-school"></select></label>
+            <div id="aid-school-dates"></div>
+            <div id="aid-calculators"></div>
+          </section>
+          <section class="panel">
+            <div class="aidHeading"><h2>My deadlines</h2><button class="button outline" type="button" id="aid-export">Export calendar</button></div>
+            <div id="aid-deadline-list"></div>
+            <form class="aidFields" id="aid-deadline" autocomplete="off">
+              <h3 id="aid-deadline-heading">Add a deadline</h3>
+              <label>Deadline name<input name="title" required maxlength="110"></label>
+              <label>School or program<input name="school" maxlength="110"></label>
+              <label>Due date<input name="date" type="date" min="2000-01-01" max="2099-12-31" required></label>
+              <p class="aidNote" id="aid-deadline-source" aria-live="polite" hidden></p>
+              <label>Reminder<select name="lead">
+                <option value="0">None</option><option value="1">1 day before</option><option value="3">3 days before</option>
+                <option value="7">7 days before</option><option value="14">14 days before</option>
+              </select></label>
+              <label class="aidCheckbox"><input name="email" type="checkbox">Also email me a reminder</label>
+              <p class="aidNote" id="aid-email-help"></p>
+              <div class="aidActions">
+                <button class="button primary" type="submit">Save deadline</button>
+                <button class="textLink" type="button" id="aid-cancel-deadline" hidden>Cancel edit</button>
+              </div>
+            </form>
+          </section>
+        </div>
+      </section>
+      <section class="panel" data-panel="checklist" id="aid-checklist" hidden>
+        <div class="aidProgress">
+          <h2 id="aid-checklist-heading">Aid checklist</h2>
+          <div><p id="aid-checklist-progress"></p><progress id="aid-progress-bar" aria-label="Completed aid checklist steps"></progress></div>
+        </div>
+        <div id="aid-checklist-items"></div>
+      </section>
+      <section data-panel="offers" id="aid-offers" hidden>
+        <section class="panel">
+          <div class="aidHeading"><h2>Aid offers</h2><button class="button outline" type="button" id="aid-download">Export saved plan</button></div>
+          <p>Offers are grouped by currency and study period. Net cost is cost of attendance minus grants and scholarships. Remaining cost also deducts entered loans and potential work-study earnings.</p>
+          <div id="aid-offer-list"></div>
+        </section>
+        <section class="panel">
+          <form class="aidFields" id="aid-offer" autocomplete="off">
+            <h2 id="aid-offer-heading">Add an offer</h2>
+            <p>Enter 0 for an aid amount you know is zero. Leave an unknown amount blank.</p>
+            <label>School<input name="school" maxlength="110" required></label>
+            <label>Currency<select name="currency"><option value="USD">USD</option><option value="CAD">CAD</option></select></label>
+            <label>Study period<select name="period"><option value="year">Academic year</option><option value="semester">One semester or term</option><option value="summer">Summer session</option></select></label>
+            <label>Cost of attendance<input name="cost" inputmode="decimal" maxlength="10"></label>
+            <label>Grants<input name="grants" inputmode="decimal" maxlength="10"></label>
+            <label>Scholarships<input name="scholarships" inputmode="decimal" maxlength="10"></label>
+            <label>Loans<input name="loans" inputmode="decimal" maxlength="10"></label>
+            <label>Work-study<input name="workStudy" inputmode="decimal" maxlength="10"></label>
+            <label class="aidWide">Renewal terms<textarea name="renewal" rows="2" maxlength="600"></textarea></label>
+            <p class="aidNote">Save offer amounts and renewal terms here. Keep income details, identity numbers, and financial documents in the official application.</p>
+            <div class="aidActions"><button class="button primary" type="submit">Save offer</button>
+              <button class="textLink" type="button" id="aid-cancel-offer" hidden>Cancel edit</button></div>
+          </form>
+        </section>
+      </section>
+      <section data-panel="appeal" id="aid-appeal" hidden>
+        <div class="aidPlanGrid">
+          <form id="aid-appeal-form" class="panel aidFields" autocomplete="off">
+            <h2>Appeal letter</h2>
+            <p>Draft a request for your school’s financial aid office. Save a copy before closing this tab.</p>
+            <label>School<input name="school" maxlength="110"></label>
+            <label>Date<input name="date" type="date"></label>
+            <label>Request type<select name="reason"></select></label>
+            <label>Your name<input name="name" maxlength="110"></label>
+            <label class="aidWide">Facts to include<textarea name="facts" rows="3" maxlength="2000"></textarea></label>
+            <label class="aidWide">What should the office review?<textarea name="request" rows="3" maxlength="1200"></textarea></label>
+            <div class="aidActions"><button class="button outline" type="submit">Refresh preview</button></div>
+          </form>
+          <section class="panel" aria-labelledby="aid-letter-title">
+            <h2 id="aid-letter-title">Letter preview</h2>
+              <label class="aidEditor">Review and edit your letter<textarea id="aid-letter" rows="15" maxlength="5000"></textarea></label>
+              <div class="aidActions"><button class="button primary" type="button" id="aid-compose-letter" aria-describedby="aid-compose-help">Open email draft</button>
+                <button class="button outline" type="button" id="aid-copy">Copy letter</button>
+                <button class="button outline" type="button" id="aid-download-letter">Download letter</button></div>
+              <p class="aidNote" id="aid-compose-help">Choose your school’s official email address and review the draft in your mail app.</p>
+              <p id="aid-letter-status" role="status"></p>
+          </section>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

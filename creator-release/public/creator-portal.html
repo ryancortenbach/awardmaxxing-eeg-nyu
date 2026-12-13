@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>{{title}}</title>
+  <script defer src="/home-assets/tab-attention.mjs?v=2"></script>
+  <link rel="icon" type="image/png" sizes="96x96" href="/creator-portal-assets/awardmaxxing-gradient.png">
+  <link rel="preload" href="/creator-portal-assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/creator-portal.css">
+</head>
+<body>
+  <div class="impersonation-banner" id="creator-impersonation" hidden>
+    <div role="status"><span class="badge">Impersonating</span><p>Viewing as <strong></strong><span class="impersonation-email"></span></p></div>
+    <button type="button" class="action" data-action="exit-impersonation">Exit impersonation</button>
+  </div>
+  <div class="portal">
+    <button class="nav-scrim" type="button" data-action="close-nav" aria-label="Close sidebar" aria-hidden="true" tabindex="-1" hidden></button>
+    <aside class="sidebar" id="creator-nav"></aside>
+    <main class="workspace" id="creator-workspace" aria-busy="true"><p>Loading…</p></main>
+  </div>
+  <dialog id="creator-dialog"></dialog>
+  <div class="toast" id="creator-status" role="status" hidden></div>
+  <script type="module" src="/creator-portal-ui.mjs"></script>
+</body>
+</html>

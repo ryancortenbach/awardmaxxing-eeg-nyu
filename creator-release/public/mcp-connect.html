@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connect AwardMaxxing to your AI assistant</title>
+  <meta name="description" content="Connect AwardMaxxing to Claude, ChatGPT, Antigravity, or Cursor. Find scholarships, check sponsor requirements, and prepare a profile draft.">
+  <link rel="canonical" href="https://awardmaxxing.com/mcp">
+  <link rel="icon" href="/mark.png">
+  <link rel="stylesheet" href="/mcp-connect.css">
+  <script src="/mcp-connect.mjs" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="https://awardmaxxing.com/" aria-label="AwardMaxxing home"><img src="/mark.png" alt="" width="32" height="32">AwardMaxxing</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="client-bar">
+        <div class="shell">
+          <div class="client-tabs" role="tablist" aria-label="MCP client">
+            <button type="button" role="tab" id="tab-claude" aria-controls="hero-panel" aria-selected="true" data-client="claude"><img src="/home-assets/brand/claude-mark.svg" alt="" width="16" height="16">Claude</button>
+            <button type="button" role="tab" id="tab-chatgpt" aria-controls="hero-panel" aria-selected="false" tabindex="-1" data-client="chatgpt"><img src="/home-assets/brand/chatgpt-mark.svg" alt="" width="16" height="16">ChatGPT</button>
+            <button type="button" role="tab" id="tab-antigravity" aria-controls="hero-panel" aria-selected="false" tabindex="-1" data-client="antigravity"><img src="/home-assets/brand/antigravity-mark.svg" alt="" width="16" height="16">Antigravity</button>
+            <button type="button" role="tab" id="tab-cursor" aria-controls="hero-panel" aria-selected="false" tabindex="-1" data-client="cursor"><img src="/home-assets/brand/cursor-mark.svg" alt="" width="16" height="16">Cursor</button>
+          </div>
+        </div>
+      </div>
+      <div class="shell hero-inner" id="hero-panel" role="tabpanel" aria-labelledby="tab-claude">
+        <h1 id="hero-title">Pay your <em>tuition</em>
+          <span class="hero-context" id="hero-context">
+            <span class="hero-brand">with <span class="hero-product"><img src="/home-assets/brand/claude-mark.svg" id="hero-client-logo" alt="" width="40" height="40"> <span id="hero-client">Claude</span></span></span>
+            <span class="hero-brand">from <span class="hero-product"><img src="/apple-touch-icon.png" alt="" width="40" height="40"> AwardMaxxing</span></span>
+          </span>
+        </h1>
+        <div class="hero-actions">
+          <a class="primary-button" id="setup-action" href="#setup" data-open-setup data-copy-setup><span class="button-content"><img src="/home-assets/brand/claude-mark.svg" id="setup-client-logo" alt="" width="20" height="20"><span id="setup-action-label">Add AwardMaxxing to Claude</span></span></a>
+          <a class="secondary-button" href="#setup" data-open-setup><span class="help-icon" aria-hidden="true">?</span>How to connect?</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell setup-section" id="setup" aria-labelledby="setup-title">
+      <div class="section-intro setup-heading">
+        <h2 id="setup-title">Connect <span class="setup-title-brand"><img src="/apple-touch-icon.png" alt="" width="24" height="24">AwardMaxxing</span> to <span class="setup-title-brand"><img src="/home-assets/brand/claude-mark.svg" id="setup-title-client-logo" alt="" width="24" height="24"><span id="setup-title-client">Claude</span></span></h2>
+        <button type="button" class="close-setup" id="close-setup" aria-label="Close connection instructions" hidden>×</button>
+      </div>
+      <div class="setup-card">
+        <div class="setup-content" id="client-panel">
+          <div class="setup-instructions">
+            <ol class="steps" id="client-steps">
+              <li><strong>Open the custom connector menu</strong><p>In Plugins or Customize → Connectors, choose Add, then Add custom connector. Some layouts put it under Custom → Web.</p></li>
+              <li><strong>Add AwardMaxxing</strong><p>Enter AwardMaxxing and paste the server URL. Continue through setup, choose No sign in, then select Add.</p></li>
+              <li><strong>Enable it in a chat</strong><p>Open the + menu, choose Plugins or Connectors, and turn on AwardMaxxing.</p></li>
+            </ol>
+            <div class="drawer-actions">
+              <a class="primary-button" id="drawer-start" href="https://claude.ai/customize/connectors" target="_blank" rel="noopener"><img src="/home-assets/brand/claude-mark.svg" id="drawer-client-logo" alt="" width="20" height="20"><span id="drawer-start-label">Add AwardMaxxing in Claude</span></a>
+            </div>
+          </div>
+          <div class="drawer-tools">
+            <video class="setup-video" id="setup-video" width="960" height="540" controls muted playsinline preload="none" aria-label="Claude connection walkthrough" hidden>
+              Animated connection walkthrough. The setup steps are also available in this guide.
+            </video>
+            <div class="snippet">
+              <div class="snippet-header">
+                <h3 id="snippet-title">Remote MCP URL</h3>
+                <button type="button" class="copy-button" data-copy-target="snippet-code">Copy</button>
+              </div>
+              <pre tabindex="0" aria-labelledby="snippet-title"><code id="snippet-code">https://awardmaxxing.com/mcp</code></pre>
+            </div>
+          </div>
+        </div>
+        <noscript><p class="no-script">Copy the URL or command manually. Use Streamable HTTP with no AwardMaxxing authentication.</p></noscript>
+      </div>
+      <div class="sr-only" id="setup-copy-status" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="featured-section" aria-labelledby="featured-title">
+      <div class="shell">
+        <div class="section-intro">
+          <h2 id="featured-title">Try your first prompt</h2>
+          <p>Pick a task and paste the prompt into your connected assistant.</p>
+        </div>
+        <div class="featured-card">
+          <div class="featured-header">
+            <p class="featured-client"><img src="/home-assets/brand/claude-mark.svg" id="feature-client-logo" alt="" width="20" height="20"><span id="feature-client">Claude</span></p>
+            <div class="featured-tabs" role="tablist" aria-label="Starter prompts">
+              <button type="button" role="tab" id="feature-find" data-feature="find" aria-controls="feature-panel" aria-selected="true">Find scholarships</button>
+              <button type="button" role="tab" id="feature-verify" data-feature="verify" aria-controls="feature-panel" aria-selected="false" tabindex="-1">Check requirements</button>
+              <button type="button" role="tab" id="feature-draft" data-feature="draft" aria-controls="feature-panel" aria-selected="false" tabindex="-1">Draft a profile</button>
+            </div>
+          </div>
+          <div class="featured-content" id="feature-panel" role="tabpanel" aria-labelledby="feature-find">
+            <div class="featured-chat">
+              <p class="feature-prompt" id="feature-prompt">Use AwardMaxxing to find open undergraduate engineering scholarships in Canada. Include the award amount, deadline, and official sponsor link for each result.</p>
+              <div class="featured-response">
+                <p class="featured-status"><span class="feature-check" aria-hidden="true">✓</span><span id="feature-status">Found a scholarship</span></p>
+                <button type="button" class="copy-button" data-copy-target="feature-prompt">Copy prompt</button>
+              </div>
+            </div>
+            <div class="featured-output">
+              <article class="featured-result">
+                <img src="/mark.png" alt="" width="26" height="26">
+                <p class="featured-result-label">Example result</p>
+                <h3 id="feature-result-title">Alwin B. Newton Memorial Scholarship</h3>
+                <p id="feature-result-detail">US$5,000 · April 1 deadline · ASHRAE</p>
+                <a class="featured-result-link" id="feature-result-link" href="https://www.ashrae.org/communities/student-zone/scholarships-and-grants/undergraduate-engineering-scholarships">View sponsor <span aria-hidden="true">↗</span></a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell workflow-section" id="workflows" aria-labelledby="workflows-title">
+      <div class="section-intro library-heading">
+        <div>
+          <h2 id="workflows-title">Prompt library</h2>
+          <p>Start with a prompt and make it your own.</p>
+        </div>
+        <label class="search-control">
+          <span class="sr-only">Search workflows</span>
+          <span class="search-icon" aria-hidden="true"></span>
+          <input id="workflow-search" type="search" placeholder="Search workflows" autocomplete="off">
+        </label>
+      </div>
+      <div class="workflow-filters" role="group" aria-label="Workflow category">
+        <button type="button" data-filter="all" aria-pressed="true">All workflows</button>
+        <button type="button" data-filter="discovery" aria-pressed="false">Discovery</button>
+        <button type="button" data-filter="eligibility" aria-pressed="false">Eligibility</button>
+        <button type="button" data-filter="planning" aria-pressed="false">Planning</button>
+        <button type="button" data-filter="profile" aria-pressed="false">Profile</button>
+      </div>
+      <p id="workflow-result-count" class="sr-only" role="status"></p>
+      <div id="workflow-grid" class="workflow-grid"></div>
+      <template id="workflow-card-template">
+        <article class="workflow-card">
+          <h3></h3>
+          <p class="workflow-description"></p>
+          <div class="workflow-meta">
+            <span class="workflow-category"></span>
+            <button type="button" class="copy-button">Copy prompt</button>
+          </div>
+          <details class="workflow-details">
+            <summary>View prompt</summary>
+            <p class="workflow-prompt"></p>
+          </details>
+        </article>
+      </template>
+      <div id="workflow-empty" class="empty-state" hidden>
+        <p>No workflows match your search.</p>
+        <button type="button" class="text-button" id="clear-filters">Clear search and filters</button>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="shell faq-inner">
+        <div class="section-intro">
+          <h2 id="faq-title">Good to know</h2>
+          <p>What the connection can do and what happens next.</p>
+        </div>
+        <div class="faq-list">
+          <details><summary>Do I need an AwardMaxxing account to connect?</summary><p>Search, scholarship details, and draft preparation are available without an AwardMaxxing login. Adding a reviewed draft continues through new profile onboarding on AwardMaxxing.</p></details>
+          <details><summary>Can the assistant submit an application for me?</summary><p>The connection helps with research and profile drafts. You review the official sponsor instructions and submit your application through the sponsor.</p></details>
+          <details><summary>How does the profile review link work?</summary><p>The link is private and expires after 15 minutes. Open it while signed out to review, edit, or deselect details before continuing. Share only education and activity details you want included.</p></details>
+          <details><summary>Where do scholarship requirements come from?</summary><p>Results are drawn from AwardMaxxing’s reviewed public catalog and link to the official sponsor page. Check that page for the latest deadline and eligibility rules.</p></details>
+        </div>
+      </div>
+    </section>
+    <section class="closing-cta" aria-labelledby="closing-cta-title">
+      <div class="shell">
+        <div class="closing-proof">
+          <p>Trusted by students at 1,200+ universities</p>
+          <ul aria-label="Universities represented">
+            <li><img src="/home-assets/restored/0-michigan.webp" alt="University of Michigan" width="76" height="21" loading="lazy"></li>
+            <li><img src="/home-assets/restored/1-stanford.webp" alt="Stanford University" width="76" height="21" loading="lazy"></li>
+            <li><img src="/home-assets/restored/8-toronto.webp" alt="University of Toronto" width="76" height="21" loading="lazy"></li>
+          </ul>
+        </div>
+        <h2 id="closing-cta-title">Get ready to apply for scholarships without leaving your <span id="closing-client">Claude</span> chat</h2>
+        <div class="closing-actions">
+          <a class="closing-primary" href="#setup" data-open-setup data-copy-setup><span id="closing-action-label">Add AwardMaxxing to Claude</span><span class="closing-arrow" aria-hidden="true">↗</span></a>
+          <a class="closing-help" href="#setup" data-open-setup><span class="help-icon" aria-hidden="true">?</span>How to connect?</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="https://awardmaxxing.com/"><img src="/mark.png" alt="" width="25" height="25">AwardMaxxing</a>
+      <nav aria-label="Footer">
+        <a href="https://awardmaxxing.com/about">About</a>
+        <a href="https://awardmaxxing.com/privacy#ai-connections">Privacy</a>
+        <a href="mailto:support@awardmaxxing.com">Support</a>
+      </nav>
+    </div>
+  </footer>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+</body>
+</html>

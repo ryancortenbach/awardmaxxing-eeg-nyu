@@ -1,0 +1,222 @@
+{
+  "awardId": "ovc-62f88a3b3976d54d",
+  "awardName": "Justice for All Scholarship",
+  "version": 1,
+  "url": "https://scholarshipapp.ovcscholarshipnetwork.com/apply/647?token=ff840de6978a",
+  "form": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #scholarship-form",
+  "policy": {
+    "submission": "agent",
+    "authorship": "applicant-written",
+    "rulesUrl": "https://www.bettersworthlaw.com/scholarship",
+    "note": "OVC Scholarship Network form. Rules read 2026-11-24: the applicant writes the essay and agrees to each statement. Nothing requires the applicant to press submit personally."
+  },
+  "steps": [
+    {
+      "fields": [
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #first_name",
+          "type": "text",
+          "label": "First Name",
+          "required": true,
+          "fact": "first_name"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #last_name",
+          "type": "text",
+          "label": "Last Name",
+          "required": true,
+          "fact": "last_name"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #email",
+          "type": "email",
+          "label": "Email",
+          "required": true,
+          "fact": "email"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #phone",
+          "type": "tel",
+          "label": "Phone",
+          "required": true,
+          "fact": "phone",
+          "format": "phone:dashes"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #applicant_birthdate",
+          "type": "date",
+          "label": "Applicant Birthdate",
+          "required": true,
+          "fact": "date_of_birth"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #citizenship",
+          "type": "select",
+          "label": "Citizenship",
+          "required": true,
+          "options": [
+            "DACA recipient",
+            "U.S. Citizen",
+            "U.S. Permanent Resident"
+          ],
+          "fact": "citizenship"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #college_name",
+          "type": "text",
+          "label": "College Name",
+          "required": true,
+          "fact": "school"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #school_level",
+          "type": "select",
+          "label": "School Level",
+          "required": true,
+          "options": [
+            "College 1st year",
+            "College 2nd year",
+            "College 3rd year",
+            "College 4th year",
+            "Graduate student",
+            "Law Student"
+          ],
+          "fact": "year_in_school",
+          "map": {
+            "High school senior": "High school senior",
+            "Senior in high school": "High school senior",
+            "12th grade": "High school senior",
+            "College freshman": "College 1st year",
+            "Freshman": "College 1st year",
+            "First year": "College 1st year",
+            "First-year": "College 1st year",
+            "College sophomore": "College 2nd year",
+            "Sophomore": "College 2nd year",
+            "Second year": "College 2nd year",
+            "College junior": "College 3rd year",
+            "Junior": "College 3rd year",
+            "Third year": "College 3rd year",
+            "College senior": "College 4th year",
+            "Senior": "College 4th year",
+            "Fourth year": "College 4th year",
+            "Graduate student": "Graduate student",
+            "Graduate": "Graduate student",
+            "Grad student": "Graduate student",
+            "Law student": "Law Student",
+            "Law school": "Law Student"
+          }
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #field_of_study",
+          "type": "select",
+          "label": "Field Of Study",
+          "required": true,
+          "options": [
+            "Criminal Justice",
+            "Government",
+            "Law/Pre-Law"
+          ],
+          "fact": "major"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #gpa",
+          "type": "select",
+          "label": "GPA",
+          "required": true,
+          "options": [
+            "3.0",
+            "3.1",
+            "3.2",
+            "3.3",
+            "3.4",
+            "3.5",
+            "3.6",
+            "3.7",
+            "3.8",
+            "3.9",
+            "4.0"
+          ],
+          "fact": "gpa",
+          "format": "decimal:1"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> input[type=\"radio\"][name=\"enrolled_in_college\"]",
+          "type": "radio",
+          "label": "Enrolled In College",
+          "required": true,
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "fact": "enrolled_in_college"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #essay_upload",
+          "type": "file",
+          "label": "Essay Upload",
+          "required": true,
+          "document": "upload",
+          "prompt": "Your application must include a high-quality essay of approximately 500 words, answering the following prompt: Why do you want to enter this profession? Please make sure to include how your life has been impacted by a member of the legal community."
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #academic_transcript",
+          "type": "file",
+          "label": "Academic Transcript",
+          "required": true,
+          "document": "transcript",
+          "prompt": "You must submit your most recently received academic transcript indicating your cumulative GPA and year in school."
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #proof_of_enrollment",
+          "type": "file",
+          "label": "Proof Of Enrollment",
+          "required": true,
+          "document": "enrollment",
+          "prompt": "If your most recent transcript does not indicate your enrollment in an accredited U.S. college or university, you must upload a document such as an enrollment confirmation letter, class schedule, etc., that confirms your enrollment for the upcoming semester."
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #consent_to_publish",
+          "type": "checkbox",
+          "label": "Consent To Publish",
+          "required": true,
+          "consent": "Consent To Publish: By submitting your application, you consent that your name, photograph, and essay may be published on our website, social media, and other marketing channels."
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #disclaimer",
+          "type": "checkbox",
+          "label": "Disclaimer",
+          "required": true,
+          "consent": "Disclaimer: I confirm that none of the documentation included in my application includes any personally identifiable or private information, such as social security numbers or credit card information."
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #agree_to_terms",
+          "type": "checkbox",
+          "label": "Agree To Terms",
+          "required": true,
+          "consent": "Agree To Terms: You agree to the Privacy Policy. (https://www.ovcscholarshipnetwork.com/ovc-scholarship-network-program-privacy-policy-disclaimers)"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> input[type=\"radio\"][name=\"newsletter_subscription\"]",
+          "type": "radio",
+          "label": "Newsletter Subscription",
+          "required": true,
+          "options": [
+            "Yes, subscribe me to the newsletter",
+            "No, do not subscribe me"
+          ],
+          "value": "No, do not subscribe me"
+        }
+      ]
+    }
+  ],
+  "submit": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #scholarship-form > div:nth-of-type(1) > button:nth-of-type(1)",
+  "success": {
+    "text": "received your application",
+    "capture": ""
+  },
+  "reviewed": {
+    "by": "Claude for Ryan (network field table; all forms rehearsed 2026-11-24)",
+    "at": "2026-11-24T13:52:03.238Z",
+    "schema": "17736c5d5d3ff3b15d47fc70e8fe536be80648ccfb4328a9ddfa72557c35b837"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "awardId": "sandbox-sponsor",
+  "awardName": "Sandbox Sponsor Scholarship",
+  "version": 1,
+  "url": "http://127.0.0.1:4180/scholarship/sandbox-sponsor",
+  "form": "#application",
+  "policy": {
+    "submission": "agent",
+    "authorship": "applicant-written",
+    "rulesUrl": "http://127.0.0.1:4180/scholarship/sandbox-sponsor",
+    "note": "Practice sponsor on this computer. Its rules allow an authorized agent to send the form."
+  },
+  "steps": [
+    {
+      "fields": [
+        {
+          "selector": "#first_name",
+          "type": "text",
+          "label": "First name",
+          "required": true,
+          "fact": "first_name"
+        },
+        {
+          "selector": "#last_name",
+          "type": "text",
+          "label": "Last name",
+          "required": true,
+          "fact": "last_name"
+        },
+        {
+          "selector": "#email",
+          "type": "email",
+          "label": "Email address",
+          "required": true,
+          "fact": "email"
+        },
+        {
+          "selector": "#phone",
+          "type": "tel",
+          "label": "Phone number",
+          "required": true,
+          "fact": "phone"
+        },
+        {
+          "selector": "#dob",
+          "type": "date",
+          "label": "Date of birth",
+          "required": true,
+          "fact": "date_of_birth"
+        },
+        {
+          "selector": "#school",
+          "type": "text",
+          "label": "College or university",
+          "required": true,
+          "fact": "school"
+        },
+        {
+          "selector": "#gpa",
+          "type": "text",
+          "label": "Current GPA",
+          "required": true,
+          "fact": "gpa"
+        },
+        {
+          "selector": "#major",
+          "type": "select",
+          "label": "Field of study",
+          "required": true,
+          "options": [
+            "Select one",
+            "Computer Science",
+            "Engineering",
+            "Biology",
+            "Business",
+            "Education",
+            "Other"
+          ],
+          "fact": "major"
+        },
+        {
+          "selector": "input[type=\"radio\"][name=\"year\"]",
+          "type": "radio",
+          "label": "Year in school",
+          "required": true,
+          "options": [
+            "High school senior",
+            "College freshman",
+            "College sophomore",
+            "College junior",
+            "College senior",
+            "Graduate student"
+          ],
+          "fact": "year_in_school"
+        },
+        {
+          "selector": "#heard",
+          "type": "text",
+          "label": "How did you hear about this scholarship?",
+          "required": true,
+          "ask": true
+        },
+        {
+          "selector": "#activities",
+          "type": "textarea",
+          "label": "Extracurricular activities and leadership",
+          "fact": "activities"
+        },
+        {
+          "selector": "#essay",
+          "type": "textarea",
+          "label": "Essay: Describe a project you led and what it taught you. (20 to 300 words)",
+          "required": true,
+          "fact": "statement",
+          "minWords": 20,
+          "maxWords": 300
+        },
+        {
+          "selector": "#resume",
+          "type": "file",
+          "label": "Upload your resume (PDF)",
+          "required": true,
+          "document": "resume"
+        },
+        {
+          "selector": "#certify",
+          "type": "checkbox",
+          "label": "I certify that the information in this application is true and that I meet the eligibility requirements.",
+          "required": true,
+          "consent": "I certify that the information in this application is true and that I meet the eligibility requirements."
+        }
+      ]
+    }
+  ],
+  "submit": "#send",
+  "success": {
+    "text": "Application received",
+    "capture": "Confirmation number\\s+(\\S+)"
+  },
+  "reviewed": {
+    "by": "Claude (sandbox recipe)",
+    "at": "2026-11-23T22:23:59.704Z",
+    "schema": "0e3898e8ff50747fd897611bd3cd6fbf0eff29f8557d68fc65a29c3e23246df3"
+  }
+}

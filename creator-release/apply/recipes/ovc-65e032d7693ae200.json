@@ -1,0 +1,188 @@
+{
+  "awardId": "ovc-65e032d7693ae200",
+  "awardName": "Conquering Cancer Scholarship",
+  "version": 1,
+  "url": "https://scholarshipapp.ovcscholarshipnetwork.com/apply/658?token=8b2f88d0dac3",
+  "form": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #scholarship-form",
+  "policy": {
+    "submission": "agent",
+    "authorship": "applicant-written",
+    "rulesUrl": "https://www.thehoffmanfirm.net/scholarship",
+    "note": "OVC Scholarship Network form. Rules read 2026-11-24: the applicant writes the essay and agrees to each statement. Nothing requires the applicant to press submit personally."
+  },
+  "steps": [
+    {
+      "fields": [
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #first_name",
+          "type": "text",
+          "label": "First Name",
+          "required": true,
+          "fact": "first_name"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #last_name",
+          "type": "text",
+          "label": "Last Name",
+          "required": true,
+          "fact": "last_name"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #email",
+          "type": "email",
+          "label": "Email",
+          "required": true,
+          "fact": "email"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #phone",
+          "type": "tel",
+          "label": "Phone",
+          "required": true,
+          "fact": "phone",
+          "format": "phone:dashes"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #applicant_birthdate",
+          "type": "date",
+          "label": "Applicant Birthdate",
+          "required": true,
+          "fact": "date_of_birth"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #citizenship",
+          "type": "select",
+          "label": "Citizenship",
+          "required": true,
+          "options": [
+            "DACA recipient",
+            "U.S. Citizen",
+            "U.S. Permanent Resident"
+          ],
+          "fact": "citizenship"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #college_name",
+          "type": "text",
+          "label": "College Name",
+          "required": true,
+          "fact": "school"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #school_level",
+          "type": "select",
+          "label": "School Level",
+          "required": true,
+          "options": [
+            "College 1st year",
+            "College 2nd year",
+            "College 3rd year",
+            "College 4th year",
+            "Graduate student",
+            "Law Student"
+          ],
+          "fact": "year_in_school",
+          "map": {
+            "High school senior": "High school senior",
+            "Senior in high school": "High school senior",
+            "12th grade": "High school senior",
+            "College freshman": "College 1st year",
+            "Freshman": "College 1st year",
+            "First year": "College 1st year",
+            "First-year": "College 1st year",
+            "College sophomore": "College 2nd year",
+            "Sophomore": "College 2nd year",
+            "Second year": "College 2nd year",
+            "College junior": "College 3rd year",
+            "Junior": "College 3rd year",
+            "Third year": "College 3rd year",
+            "College senior": "College 4th year",
+            "Senior": "College 4th year",
+            "Fourth year": "College 4th year",
+            "Graduate student": "Graduate student",
+            "Graduate": "Graduate student",
+            "Grad student": "Graduate student",
+            "Law student": "Law Student",
+            "Law school": "Law Student"
+          }
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> input[type=\"radio\"][name=\"enrolled_in_college\"]",
+          "type": "radio",
+          "label": "Enrolled In College",
+          "required": true,
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "fact": "enrolled_in_college"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #essay_upload",
+          "type": "file",
+          "label": "Essay Upload",
+          "required": true,
+          "document": "upload",
+          "prompt": "Eligible applicants must submit an essay of approximately 750 words answering the prompt: HOW WOULD YOU CHARACTERIZE THE WAY SOCIETY TALKS ABOUT CANCER SURVIVORS AND CANCER AS A WHOLE? DO YOU AGREE OR DISAGREE WITH HOW THESE STORIES ARE CONVEYED TO THE GENERAL PUBLIC?"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #proof_of_enrollment",
+          "type": "file",
+          "label": "Proof Of Enrollment",
+          "required": true,
+          "document": "enrollment",
+          "prompt": "In addition to your essay, your submission should contain proof of your enrollment at an accredited institution for the current semester. This may include an acceptance letter or class schedule."
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #consent_to_publish",
+          "type": "checkbox",
+          "label": "Consent To Publish",
+          "required": true,
+          "consent": "Consent To Publish: By submitting your application, you consent that your name, photograph, and essay may be published on our website, social media, and other marketing channels."
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #eligibility_requirement",
+          "type": "checkbox",
+          "label": "Eligibility Requirement",
+          "required": true,
+          "consent": "Eligibility Requirement: By submitting your application, you confirm that you or someone in your immediate family must currently be or have previously been fighting a cancer diagnosis."
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #disclaimer",
+          "type": "checkbox",
+          "label": "Disclaimer",
+          "required": true,
+          "consent": "Disclaimer: I confirm that none of the documentation included in my application includes any personally identifiable or private information, such as social security numbers or credit card information."
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #agree_to_terms",
+          "type": "checkbox",
+          "label": "Agree To Terms",
+          "required": true,
+          "consent": "Agree To Terms: You agree to the Privacy Policy. (https://www.ovcscholarshipnetwork.com/ovc-scholarship-network-program-privacy-policy-disclaimers)"
+        },
+        {
+          "selector": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> input[type=\"radio\"][name=\"newsletter_subscription\"]",
+          "type": "radio",
+          "label": "Newsletter Subscription",
+          "required": true,
+          "options": [
+            "Yes, subscribe me to the newsletter",
+            "No, do not subscribe me"
+          ],
+          "value": "No, do not subscribe me"
+        }
+      ]
+    }
+  ],
+  "submit": "#scholarship-form-container > scholarship-form:nth-of-type(1) >>> #scholarship-form > div:nth-of-type(1) > button:nth-of-type(1)",
+  "success": {
+    "text": "received your application",
+    "capture": ""
+  },
+  "reviewed": {
+    "by": "Claude for Ryan (network field table; all forms rehearsed 2026-11-24)",
+    "at": "2026-11-24T13:52:05.170Z",
+    "schema": "410831198c58840313c9bdcee2ac278964a7c31418fcca2b3a00c12599f65db2"
+  }
+}

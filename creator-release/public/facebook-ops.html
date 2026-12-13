@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Facebook collection | Award Scholar</title>
+  <link rel="icon" href="/favicon.ico?v=2">
+  <link rel="stylesheet" href="/facebook-ops.css">
+  <script type="module" src="/facebook-ops.mjs"></script>
+</head>
+<body>
+  <aside class="rail">
+    <a class="brand" href="/dashboard">
+      <img src="/mark.png" width="32" height="32" alt="">
+      <span>Award Scholar<small>Collection operations</small></span>
+    </a>
+    <nav aria-label="Collection views">
+      <a href="#overview" data-view="overview"><i class="nav-icon overview" aria-hidden="true"></i>Overview</a>
+      <a href="#groups" data-view="groups"><i class="nav-icon groups" aria-hidden="true"></i>Private groups</a>
+      <a href="#public-groups" data-view="public-groups"><i class="nav-icon groups" aria-hidden="true"></i>Public groups</a>
+      <a href="#connections" data-view="connections"><i class="nav-icon connections" aria-hidden="true"></i>Connections</a>
+      <a href="#runs" data-view="runs"><i class="nav-icon runs" aria-hidden="true"></i>Runs</a>
+      <a href="#leads" data-view="leads"><i class="nav-icon leads" aria-hidden="true"></i>Scholarship leads</a>
+    </nav>
+    <a class="back" href="/dashboard">Student dashboard</a>
+  </aside>
+  <div class="workspace">
+    <header class="top">
+      <span>Collection operations <span class="divider">/</span> <strong id="breadcrumb">Overview</strong></span>
+      <div class="top-actions">
+        <span id="mode" class="badge neutral" hidden></span>
+        <button id="refresh" class="button" type="button">Refresh</button>
+      </div>
+    </header>
+    <main id="content" class="content" aria-busy="true">
+      <h1>Facebook collection</h1>
+      <p role="status">Loading collection results…</p>
+    </main>
+    <p class="visually-hidden" id="announcement" role="status"></p>
+  </div>
+  <dialog id="details" aria-labelledby="detail-title"></dialog>
+</body>
+</html>

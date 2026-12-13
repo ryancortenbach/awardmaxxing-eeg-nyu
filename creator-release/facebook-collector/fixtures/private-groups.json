@@ -1,0 +1,98 @@
+{
+  "note": "Synthetic private-group fixtures for the pilot. Every post and sponsor URL is fictional and used only to prove the collector, deduplication, pause, resume and CSV paths while the live Facebook connection is renewed. Labels in labels.json are fictional too.",
+  "generatedAt": "2026-11-22T18:00:00Z",
+  "groups": {
+    "fpg-oh-franklin-parents": {
+      "facebookId": "91000000000001",
+      "name": "Franklin County Parents & Scholarships",
+      "privacy": "private",
+      "posts": [
+        { "postID": "91000000000001-101", "createdAt": "2026-11-20T14:10:00Z", "text": "Franklin County Service Scholarship — $2,500 for graduating seniors in Franklin County. Apply by March 14 at https://example.org/franklin-service", "permalink": "https://www.facebook.com/groups/91000000000001/posts/101/" },
+        { "postID": "91000000000001-102", "createdAt": "2026-11-19T09:00:00Z", "text": "Reminder: senior pictures are due Friday. Send them to the yearbook committee.", "permalink": "https://www.facebook.com/groups/91000000000001/posts/102/" },
+        { "postID": "91000000000001-103", "createdAt": "2026-11-18T17:30:00Z", "text": "The food pantry is open Saturday morning for anyone who needs it.", "permalink": "https://www.facebook.com/groups/91000000000001/posts/103/" }
+      ]
+    },
+    "fpg-oh-franklin-pta": {
+      "facebookId": "91000000000002",
+      "name": "Franklin County PTA Network",
+      "privacy": "private",
+      "posts": [
+        { "postID": "91000000000002-201", "createdAt": "2026-11-21T11:05:00Z", "text": "PTA meeting moved to Tuesday at 6:30 in the media center.", "permalink": "https://www.facebook.com/groups/91000000000002/posts/201/" },
+        { "postID": "91000000000002-202", "createdAt": "2026-11-20T15:20:00Z", "text": "Sharing from the district: Franklin County Service Scholarship — $2,500 for graduating seniors in Franklin County. Apply by March 14 at https://example.org/franklin-service", "permalink": "https://www.facebook.com/groups/91000000000002/posts/202/" }
+      ]
+    },
+    "fpg-oh-lakeview-families": {
+      "facebookId": "91000000000003",
+      "name": "Lakeview Senior Families",
+      "privacy": "private",
+      "posts": [
+        { "postID": "91000000000003-301", "createdAt": "2026-11-21T08:40:00Z", "text": "Cap and gown orders close Wednesday. The link is in the pinned post.", "permalink": "https://www.facebook.com/groups/91000000000003/posts/301/" },
+        { "postID": "91000000000003-302", "createdAt": "2026-11-19T19:15:00Z", "text": "Boys soccer banquet is Sunday at 5. Bring a side dish.", "permalink": "https://www.facebook.com/groups/91000000000003/posts/302/" }
+      ]
+    },
+    "fpg-wi-dane-district": {
+      "facebookId": "91000000000004",
+      "name": "Dane County District Families",
+      "privacy": "private",
+      "posts": [
+        { "postID": "91000000000004-401", "createdAt": "2026-11-20T13:00:00Z", "text": "Madison Youth Leadership Grant — $1,000 for juniors and seniors who volunteer locally. Deadline January 30. Details: https://example.org/madison-youth-leadership", "permalink": "https://www.facebook.com/groups/91000000000004/posts/401/" },
+        { "postID": "91000000000004-402", "createdAt": "2026-11-18T10:00:00Z", "text": "Early release on Friday for conferences.", "permalink": "https://www.facebook.com/groups/91000000000004/posts/402/" }
+      ]
+    },
+    "fpg-pa-dauphin-community": {
+      "facebookId": "91000000000005",
+      "name": "Dauphin County Community Board",
+      "privacy": "private",
+      "posts": [
+        { "postID": "91000000000005-501", "createdAt": "2026-11-21T16:45:00Z", "text": "Free community dinner Thursday at the church hall. All are welcome.", "permalink": "https://www.facebook.com/groups/91000000000005/posts/501/" },
+        { "postID": "91000000000005-502", "createdAt": "2026-11-20T12:00:00Z", "text": "Looking for volunteers for the fall clean-up on Saturday.", "permalink": "https://www.facebook.com/groups/91000000000005/posts/502/" }
+      ]
+    },
+    "fpg-pa-cedar-ridge-pta": {
+      "facebookId": "91000000000006",
+      "name": "Cedar Ridge PTA",
+      "privacy": "private",
+      "posts": [
+        { "postID": "91000000000006-601", "createdAt": "2026-11-21T10:30:00Z", "text": "Teacher appreciation lunch is next Friday. Sign up to bring a dish.", "permalink": "https://www.facebook.com/groups/91000000000006/posts/601/" },
+        { "postID": "91000000000006-602", "createdAt": "2026-11-20T18:05:00Z", "text": "Franklin County Service Scholarship is open to seniors. $2,500 award, apply by March 14. Application: https://example.org/franklin-service", "permalink": "https://www.facebook.com/groups/91000000000006/posts/602/" }
+      ]
+    },
+    "fpg-nc-wake-scholarship": {
+      "facebookId": "91000000000007",
+      "name": "Triangle Scholarship Exchange",
+      "privacy": "private",
+      "posts": [
+        { "postID": "91000000000007-701", "createdAt": "2026-11-22T09:15:00Z", "text": "Wake County Future Teacher Award — $4,000 per year for students committed to teaching in North Carolina. Apply at https://example.org/wake-future-teacher by February 1.", "permalink": "https://www.facebook.com/groups/91000000000007/posts/701/" },
+        { "postID": "91000000000007-702", "createdAt": "2026-11-19T14:20:00Z", "text": "FAFSA night is Thursday at 7 in the auditorium.", "permalink": "https://www.facebook.com/groups/91000000000007/posts/702/" }
+      ]
+    },
+    "fpg-nc-moore-parents": {
+      "facebookId": "91000000000008",
+      "name": "Pine County Parents",
+      "privacy": "private",
+      "posts": [
+        { "postID": "91000000000008-801", "createdAt": "2026-11-21T07:50:00Z", "text": "Bus route 12 will be late this afternoon.", "permalink": "https://www.facebook.com/groups/91000000000008/posts/801/" },
+        { "postID": "91000000000008-802", "createdAt": "2026-11-20T20:10:00Z", "text": "Senior breakfast is the last day of school. Volunteers needed.", "permalink": "https://www.facebook.com/groups/91000000000008/posts/802/" }
+      ]
+    },
+    "fpg-co-jefferson-seniors": {
+      "facebookId": "91000000000009",
+      "name": "Front Range Senior Families",
+      "privacy": "private",
+      "posts": [
+        { "postID": "91000000000009-901", "createdAt": "2026-11-21T13:35:00Z", "text": "Front Range Technical Education Scholarship — $3,000 for students entering a trade or technical program. Deadline April 5. https://example.org/front-range-technical", "permalink": "https://www.facebook.com/groups/91000000000009/posts/901/" },
+        { "postID": "91000000000009-902", "createdAt": "2026-11-18T11:45:00Z", "text": "College application workshop in the library on Wednesday.", "permalink": "https://www.facebook.com/groups/91000000000009/posts/902/" }
+      ]
+    },
+    "fpg-co-weld-community": {
+      "facebookId": "91000000000010",
+      "name": "High Plains Community Board",
+      "privacy": "private",
+      "failFirstAttempt": true,
+      "posts": [
+        { "postID": "91000000000010-1001", "createdAt": "2026-11-21T09:25:00Z", "text": "Winter coat drive starts Monday. Drop off at the community center.", "permalink": "https://www.facebook.com/groups/91000000000010/posts/1001/" },
+        { "postID": "91000000000010-1002", "createdAt": "2026-11-19T16:00:00Z", "text": "The school board meets Tuesday at 6.", "permalink": "https://www.facebook.com/groups/91000000000010/posts/1002/" }
+      ]
+    }
+  }
+}

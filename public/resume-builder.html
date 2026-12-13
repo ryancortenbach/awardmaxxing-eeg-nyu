@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Résumé builder | AwardMaxxing</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/workspace-ui.css">
+  <link rel="stylesheet" href="/resume-builder.css">
+  <script type="module" src="/resume-builder.mjs"></script>
+</head>
+<body>
+  <main class="resumePage">
+    <header class="resumeHeader">
+      <nav aria-label="Dashboard"><a class="textLink workspaceIconButton" href="/dashboard/tools"><svg class="workspaceIcon" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='m10 6-6 6 6 6m-6-6h16'/></svg>Back to Tools</a></nav>
+      <h1>Résumé builder</h1>
+      <p>Review your profile details, edit what you want to share, and export a PDF.</p>
+    </header>
+    <div class="resumeStatus"><p id="resume-status" role="status">Loading your draft…</p><button type="button" class="textLink" data-action="load" hidden>Load saved draft</button></div>
+    <div class="resumeGrid" hidden>
+      <form id="resume-editor" class="panel profileForm">
+        <h2>Contact details</h2>
+        <div class="formGrid">
+          <label>Full name<input name="name" maxlength="180" autocomplete="name"></label>
+          <label>Email<input name="email" maxlength="180" autocomplete="email"></label>
+          <label>Phone<input name="phone" maxlength="180" autocomplete="tel"></label>
+          <label>Location<input name="location" maxlength="180"></label>
+          <label>Website or portfolio<input name="link" maxlength="180"></label>
+        </div>
+        <div class="resumeSectionHeader">
+          <h2>Sections</h2><button type="button" class="button outline workspaceIconButton" data-action="add"><svg class="workspaceIcon" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round'><path d='M5 12h14m-7-7v14'/></svg>Add section</button>
+        </div>
+        <p class="secondary">Put each bullet on its own line. Keep each line under 380 characters.</p>
+        <div id="resume-sections"></div>
+        <details id="resume-profile">
+          <summary>Add details from my profile</summary>
+          <p><button type="button" class="textLink" data-action="refresh-profile">Refresh profile details</button></p>
+          <div id="resume-sources"></div>
+        </details>
+        <div class="resumeActions">
+          <button type="submit" class="button primary">Save draft</button>
+          <button type="button" class="textLink" data-action="delete">Delete saved draft</button>
+        </div>
+        <div id="resume-delete" hidden>
+          <p>Delete the builder draft? PDFs you already downloaded or attached stay available.</p>
+          <button class="button outline" type="button" data-action="confirm-delete">Delete draft</button>
+          <button class="textLink" type="button" data-action="cancel-delete">Cancel</button>
+        </div>
+      </form>
+      <section class="panel resumeOutput" aria-labelledby="resume-preview-title">
+        <h2 id="resume-preview-title">Preview and export</h2>
+        <div class="resumeActions">
+          <label>Paper size <select id="resume-format"><option value="letter">US Letter</option><option value="a4">A4</option></select></label>
+          <button class="button primary" type="button" data-action="preview">Preview PDF</button>
+        </div>
+        <p id="resume-page-count"></p>
+        <section class="resumeLive" id="resume-live" aria-label="Live draft preview">
+          <div class="resumeLiveLabel"><span>Draft preview</span><span id="resume-live-format"></span></div>
+          <div class="resumePaper" id="resume-paper"></div>
+        </section>
+        <div id="resume-pages"></div>
+        <div class="resumeActions">
+          <button class="button outline workspaceIconButton" type="button" data-action="download" disabled><svg class="workspaceIcon" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 4v11m-4-4 4 4 4-4M5 16v4h14v-4'/></svg>Download PDF</button>
+          <button class="button outline" type="button" data-action="attach" disabled>Use for applications</button>
+        </div>
+        <p id="resume-attachment"></p>
+        <div id="resume-confirm" hidden>
+          <p id="resume-confirm-message"></p>
+          <button class="button primary" type="button" data-action="confirm-attach">Set as application résumé</button>
+          <button class="textLink" type="button" data-action="cancel-attach">Cancel</button>
+        </div>
+        <details>
+          <summary>Writing checks <span id="resume-score" class="resumeScore"></span></summary>
+          <ul id="resume-feedback"></ul>
+          <label>Compare with a scholarship or job description<textarea id="resume-posting" rows="3" maxlength="6000"></textarea></label>
+          <p id="resume-keywords" role="status"></p>
+          <a class="textLink" href="/tools/resume-checker">Check an existing PDF</a>
+        </details>
+      </section>
+    </div>
+    <dialog id="resume-bullet-dialog" class="resumeBulletDialog panel" aria-labelledby="resume-bullet-title">
+      <form id="resume-bullet-form">
+        <h2 id="resume-bullet-title">Write a résumé bullet</h2>
+        <p id="resume-bullet-section" class="secondary"></p>
+        <label>What did you do?<textarea name="action" rows="2" maxlength="380" placeholder="Organized weekly tutoring sessions" required></textarea></label>
+        <label>Finish the phrase (optional)<textarea name="detail" rows="2" maxlength="380" placeholder="for 12 students at the library"></textarea></label>
+        <div class="resumeActions">
+          <button type="submit" class="button outline">Preview bullet</button>
+          <button type="button" class="textLink" id="resume-bullet-cancel">Cancel</button>
+        </div>
+        <div id="resume-bullet-preview" hidden>
+          <label>Review and edit your bullet<textarea name="bullet" rows="3" maxlength="380"></textarea></label>
+          <button type="button" class="button primary" id="resume-bullet-insert">Add to section</button>
+        </div>
+        <p id="resume-bullet-status" class="secondary" role="status"></p>
+      </form>
+    </dialog>
+  </main>
+</body>
+</html>

@@ -1,0 +1,131 @@
+/* The original CSS columns remain the fallback and reference mode. */
+[data-review-grid][data-review-mode="random"] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  column-count: auto;
+  column-gap: 16px;
+  align-items: start;
+}
+
+[data-review-grid][data-review-mode="random"][data-review-columns="2"] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+[data-review-grid][data-review-mode="random"][data-review-columns="3"] {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.review-layout-column {
+  min-width: 0;
+  display: flow-root;
+}
+
+[data-review-grid][data-review-mode="random"] [data-review-id] {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+#results {
+  --review-section-inset: 1.5rem;
+  padding-inline: var(--review-section-inset);
+  scroll-margin-top: 76px;
+}
+@media (min-width: 640px) {
+  #results { --review-section-inset: 2rem; }
+}
+.home-review-controls {
+  display: flex;
+  justify-content: flex-end;
+  position: relative;
+  z-index: 1;
+  margin: 8px 8px -18px 0;
+  min-height: 36px;
+  pointer-events: none;
+}
+.home-review-controls button {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #52617a;
+  cursor: pointer;
+  pointer-events: auto;
+}
+.home-review-controls button:hover { background: #f0f4f9; color: var(--ink); }
+.home-review-controls button[hidden],
+.home-review-controls button:not([data-review-paused]) [data-review-play-icon],
+.home-review-controls button[data-review-paused] [data-review-pause-icon] { display: none; }
+.review-layout-cycle { display: flow-root; }
+[data-review-grid] [data-review-item] {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  position: relative;
+}
+[data-review-grid] [data-review-card] {
+  transition: transform 190ms ease, filter 190ms ease, opacity 190ms ease, box-shadow 190ms ease;
+}
+
+@media (hover: hover) {
+  [data-review-grid]:has([data-review-item]:hover) [data-review-item]:not(:hover) [data-review-card] {
+    filter: blur(2.5px);
+    opacity: .48;
+  }
+  [data-review-grid] [data-review-item]:hover {
+    z-index: 3;
+  }
+  [data-review-grid] [data-review-item]:hover [data-review-card] {
+    transform: translateY(var(--review-hover-offset, -5px)) scale(1.025);
+    box-shadow: 0 14px 30px rgba(25, 43, 71, .16);
+  }
+  [data-review-grid] .review-layout-column:has([data-review-item]:hover) { z-index: 3; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-review-grid][data-review-mode="random"] {
+    position: relative;
+    isolation: isolate;
+    block-size: clamp(380px, 62vh, 540px);
+    overflow: clip;
+    margin-inline: calc(-1 * var(--review-section-inset));
+    padding-inline: calc(var(--review-section-inset) + 10px);
+  }
+  [data-review-grid][data-review-mode="random"]::before,
+  [data-review-grid][data-review-mode="random"]::after {
+    content: '';
+    position: absolute;
+    z-index: 4;
+    inset-inline: 0;
+    block-size: 48px;
+    pointer-events: none;
+    background: rgba(255, 255, 255, .88);
+    backdrop-filter: blur(5px);
+    mask-image: linear-gradient(black, transparent);
+    transition: opacity 160ms ease;
+  }
+  [data-review-grid][data-review-mode="random"]::before { inset-block-start: 0; }
+  [data-review-grid][data-review-mode="random"]::after {
+    inset-block-end: 0;
+    mask-image: linear-gradient(transparent, black);
+  }
+  [data-review-grid]:has([data-review-item]:hover)::before,
+  [data-review-grid]:has([data-review-item]:hover)::after { opacity: 0; }
+  .review-layout-column { position: relative; }
+  .review-layout-track {
+    animation: review-stream var(--review-duration, 50s) linear infinite paused;
+  }
+  .review-layout-column:nth-child(odd) .review-layout-track { animation-direction: reverse; }
+  [data-review-grid][data-review-in-view]:not([data-review-paused]):not(:has([data-review-item]:hover, [data-review-item]:focus-within)) .review-layout-track {
+    animation-play-state: running;
+  }
+}
+
+@keyframes review-stream { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-review-copy] { display: none; }
+  [data-review-grid] [data-review-card] { transition: none; }
+}

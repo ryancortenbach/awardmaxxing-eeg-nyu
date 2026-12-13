@@ -1,0 +1,9 @@
+.git
+.data
+node_modules
+.env*
+**/*.sqlite*
+**/*.key
+**/*.pem
+
+.railway-known-hosts

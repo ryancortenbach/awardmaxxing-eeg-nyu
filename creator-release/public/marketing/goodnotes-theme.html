@@ -1,0 +1,901 @@
+<!doctype html>
+<html lang="en" class="gn-theme">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <title>AwardMaxxing | Find and Apply for Scholarships</title>
+    <meta name="description" content="{{homeDescription}}" />
+    <link rel="canonical" href="{{canonical}}" />
+    {{socialMetadata}}
+    <link rel="icon" href="/favicon.ico?v=2">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link
+      rel="preload"
+      href="/home-assets/goodnotes/roobert-600.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/home-assets/goodnotes/theme.css?v=1" />
+    <script type="module" src="/home-assets/goodnotes/theme.mjs?v=1"></script>
+    <script type="application/ld+json">
+      {{siteSchema}}
+    </script>
+  </head>
+  <body>
+    <a class="gn-skip" href="#main-content">Skip to content</a>
+    <header class="gn-header">
+      <div class="gn-nav">
+        <a
+          class="gn-wordmark"
+          href="/?theme=goodnotes"
+          aria-label="AwardMaxxing home"
+          ><img src="/mark.png" alt="" width="28" height="28" />AwardMaxxing</a
+        >
+        <a class="gn-mobile-login" href="/login">Login</a>
+        <details class="gn-menu" data-mobile-menu>
+          <summary aria-label="Menu"><span></span></summary>
+        </details>
+        <nav
+          id="gn-navigation"
+          class="gn-navigation"
+          aria-label="Main navigation"
+        >
+          <details class="gn-dropdown">
+            <summary>Product <i></i></summary>
+            <div class="gn-menu-panel">
+              <div>
+                <h2>Scholarships</h2>
+                <a href="/scholarships"
+                  >Explore scholarships
+                  <span>Browse open listings and eligibility.</span></a
+                ><a href="/scholarships/schools"
+                  >College guides <span>Find funding by school.</span></a
+                >
+              </div>
+              <div>
+                <h2>Application tools</h2>
+                <a href="/features/scholarship-essay-writer"
+                  >Scholarship essay writer
+                  <span>Start from your saved answers.</span></a
+                ><a href="/tools/scholarship-deadline-tracker"
+                  >Deadline tracker
+                  <span>Keep applications and due dates in view.</span></a
+                >
+              </div>
+            </div>
+          </details>
+          <a href="/features/scholarship-essay-writer">AI</a>
+          <details class="gn-dropdown">
+            <summary>Built For <i></i></summary>
+            <div class="gn-menu-panel">
+              <div>
+                <h2>Students</h2>
+                <a href="/scholarships/high-school-seniors"
+                  >High school seniors
+                  <span>Prepare for your first year.</span></a
+                ><a href="/scholarships/graduate"
+                  >Graduate students
+                  <span>Find funding for advanced study.</span></a
+                >
+              </div>
+              <div>
+                <h2>Families</h2>
+                <a href="/parents"
+                  >Parents <span>Help your teen plan for college.</span></a
+                ><a href="/financial-aid"
+                  >Financial aid guides <span>Explore state programs.</span></a
+                >
+              </div>
+            </div>
+          </details>
+          <a href="/plans">Pricing</a>
+          <details class="gn-dropdown">
+            <summary>Resources <i></i></summary>
+            <div class="gn-menu-panel">
+              <div>
+                <h2>Explore</h2>
+                <a href="/blog"
+                  >Blog
+                  <span>Read scholarship and financial aid guides.</span></a
+                ><a href="/tools"
+                  >Student tools
+                  <span>Use free calculators and planning tools.</span></a
+                >
+              </div>
+              <div>
+                <h2>About AwardMaxxing</h2>
+                <a href="/how-we-verify-scholarships"
+                  >How we check scholarships
+                  <span>See how listings are reviewed.</span></a
+                ><a href="/about"
+                  >About us <span>Learn what the platform does.</span></a
+                >
+              </div>
+            </div>
+          </details>
+          <div class="gn-nav-actions">
+            <a href="/login">Login</a
+            ><a class="gn-button gn-button-small" href="/onboarding"
+              >Start Free</a
+            ><a
+              class="gn-switch"
+              href="/"
+              aria-label="Switch to the default homepage"
+              >Classic</a
+            >
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="gn-hero">
+        <h1>Take your scholarship search further</h1>
+        <p>
+          Find scholarships that fit your profile and keep every application in
+          one place.
+        </p>
+        <a class="gn-button" data-onboarding-cta="home_hero" href="/onboarding"
+          >Start Free <b aria-hidden="true">›</b></a
+        >
+      </section>
+
+      <section
+        class="gn-demo"
+        aria-label="Example scholarship workspace"
+        data-auto-tabs
+        data-tabset
+      >
+        <div
+          class="gn-demo-tabs"
+          role="tablist"
+          aria-label="Scholarship workspace preview"
+        >
+          <button
+            type="button"
+            role="tab"
+            id="gn-tab-matches"
+            aria-controls="gn-matches"
+            aria-selected="true"
+          >
+            Matches
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="gn-tab-profile"
+            aria-controls="gn-profile"
+            aria-selected="false"
+            tabindex="-1"
+          >
+            Profile
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="gn-tab-applications"
+            aria-controls="gn-applications"
+            aria-selected="false"
+            tabindex="-1"
+          >
+            Apply &amp; Review
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="gn-tab-deadlines"
+            aria-controls="gn-deadlines"
+            aria-selected="false"
+            tabindex="-1"
+          >
+            Deadlines
+          </button>
+        </div>
+        <div class="gn-demo-content">
+          <div class="gn-demo-frame">
+            <div class="gn-window-bar" aria-hidden="true">
+              <span>⌂</span
+              ><span class="gn-window-active">Scholarship Workspace</span
+              ><span>Saved answers</span><span>Application Tracker</span>
+            </div>
+            <div class="gn-window-tools" aria-hidden="true">
+              <span>▤</span><span>⌕</span><span>▧</span><span>≡</span
+              ><span>✎</span><span>▦</span><span>□</span>
+            </div>
+            <span class="gn-example">Example workspace</span>
+            <button
+              type="button"
+              class="gn-playback"
+              data-playback
+              hidden
+              aria-label="Pause preview animations"
+              title="Pause preview animations"
+            >
+              <span aria-hidden="true"></span>
+            </button>
+            <div class="gn-stage">
+              <div
+                class="gn-demo-scene gn-match-scene"
+                role="tabpanel"
+                id="gn-matches"
+                aria-labelledby="gn-tab-matches"
+                tabindex="0"
+              >
+                <div class="gn-stage-heading">
+                  <p>Scholarship workspace</p>
+                  <h2>Scholarship matches</h2>
+                  <span>Review eligibility, requirements, and deadlines.</span>
+                </div>
+                <div class="gn-stage-grid">
+                  <article class="gn-stage-card gn-stage-purple">
+                    <span>Community service</span
+                    ><strong>Community Leadership Grant</strong><b>$2,500</b
+                    ><small>Undergraduate students</small>
+                  </article>
+                  <article class="gn-stage-card gn-stage-yellow">
+                    <span>First generation</span
+                    ><strong>First Scholars Award</strong><b>$1,000</b
+                    ><small>First-year students</small>
+                  </article>
+                  <article class="gn-stage-card gn-stage-green">
+                    <span>STEM</span><strong>Future Engineers Fund</strong
+                    ><b>$2,000</b><small>Engineering students</small>
+                  </article>
+                </div>
+                <span class="gn-sticker gn-sticker-left" aria-hidden="true"
+                  >✓ Check the requirements</span
+                >
+                <span class="gn-sticker gn-sticker-right" aria-hidden="true"
+                  >Save for later ↗</span
+                >
+              </div>
+              <div
+                class="gn-demo-scene"
+                role="tabpanel"
+                id="gn-profile"
+                aria-labelledby="gn-tab-profile"
+                tabindex="0"
+                hidden
+              >
+                <div class="gn-demo-document">
+                  <div class="gn-stage-heading">
+                    <p>My saved answers</p>
+                    <h2>Scholarship profile</h2>
+                    <span>One profile for the applications you pursue.</span>
+                  </div>
+                  <ul class="gn-document-list">
+                    <li>
+                      <b>Academic interests</b
+                      ><span>Engineering and mathematics</span>
+                    </li>
+                    <li><b>Activities</b><span>Volunteer math tutor</span></li>
+                    <li><b>Education</b><span>Undergraduate student</span></li>
+                  </ul>
+                  <div class="gn-annotation">
+                    Reuse these details in your next application.
+                  </div>
+                </div>
+              </div>
+              <div
+                class="gn-demo-scene"
+                role="tabpanel"
+                id="gn-applications"
+                aria-labelledby="gn-tab-applications"
+                tabindex="0"
+                hidden
+              >
+                <div class="gn-demo-document">
+                  <div class="gn-stage-heading">
+                    <p>Community Leadership Grant</p>
+                    <h2>Application draft</h2>
+                    <span
+                      >Review your answers and attachments before approving
+                      submission.</span
+                    >
+                  </div>
+                  <div class="gn-stage-response">
+                    <b>How have you helped your community?</b>
+                    <p>
+                      I started a weekend tutoring group at our library to help
+                      younger students feel more confident in math.
+                    </p>
+                  </div>
+                  <ul class="gn-document-list">
+                    <li><b>Essay response</b><span>Ready for review</span></li>
+                    <li>
+                      <b>Supporting materials</b><span>2 files attached</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div
+                class="gn-demo-scene"
+                role="tabpanel"
+                id="gn-deadlines"
+                aria-labelledby="gn-tab-deadlines"
+                tabindex="0"
+                hidden
+              >
+                <div class="gn-demo-document">
+                  <div class="gn-stage-heading">
+                    <p>Application tracker</p>
+                    <h2>What’s due next</h2>
+                    <span
+                      >See the next step for every scholarship you save.</span
+                    >
+                  </div>
+                  <ul class="gn-document-list gn-calendar-list">
+                    <li>
+                      <b>24</b><span>Review Community Leadership draft</span>
+                    </li>
+                    <li><b>28</b><span>Request a transcript</span></li>
+                    <li>
+                      <b>30</b><span>Submit First Scholars application</span>
+                    </li>
+                  </ul>
+                  <div class="gn-annotation">
+                    ✓ Deadline added to your tracker
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gn-logos" aria-label="Read scholarship guides by school">
+        <div class="gn-logo-track" data-loop data-loop-speed="28">
+          <ul class="gn-logo-group">
+            <li>
+              <a href="/scholarships/schools"
+                ><img
+                  src="/home-assets/logos/us/mit-128.webp"
+                  width="65"
+                  height="65"
+                  alt="MIT"
+              /></a>
+            </li>
+            <li>
+              <a href="/scholarships/schools"
+                ><img
+                  src="/home-assets/logos/us/stanford-128.webp"
+                  width="65"
+                  height="65"
+                  alt="Stanford"
+              /></a>
+            </li>
+            <li>
+              <a href="/scholarships/schools"
+                ><img
+                  src="/home-assets/logos/us/harvard-128.webp"
+                  width="65"
+                  height="65"
+                  alt="Harvard"
+              /></a>
+            </li>
+            <li>
+              <a href="/scholarships/schools"
+                ><img
+                  src="/home-assets/logos/us/nyu-128.webp"
+                  width="65"
+                  height="65"
+                  alt="NYU"
+              /></a>
+            </li>
+            <li>
+              <a href="/scholarships/schools"
+                ><img
+                  src="/home-assets/logos/us/berkeley-128.webp"
+                  width="65"
+                  height="65"
+                  alt="UC Berkeley"
+              /></a>
+            </li>
+            <li>
+              <a href="/scholarships/schools"
+                ><img
+                  src="/home-assets/logos/us/michigan-128.webp"
+                  width="65"
+                  height="65"
+                  alt="University of Michigan"
+              /></a>
+            </li>
+            <li>
+              <a href="/scholarships/schools"
+                ><img
+                  src="/home-assets/logos/us/cornell-128.webp"
+                  width="65"
+                  height="65"
+                  alt="Cornell"
+              /></a>
+            </li>
+            <li>
+              <a href="/scholarships/schools"
+                ><img
+                  src="/home-assets/logos/us/duke-128.webp"
+                  width="65"
+                  height="65"
+                  alt="Duke"
+              /></a>
+            </li>
+            <li>
+              <a href="/scholarships/schools"
+                ><img
+                  src="/home-assets/logos/us/yale-128.webp"
+                  width="65"
+                  height="65"
+                  alt="Yale"
+              /></a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="gn-features" id="features">
+        <h2>Built for every stage of applying</h2>
+        <div class="gn-feature-list">
+          <article class="gn-feature" data-reveal>
+            <div class="gn-feature-copy">
+              <h3>Find scholarships that fit you</h3>
+              <p>
+                Use your school year, interests, and background to find
+                scholarships with requirements you can review.
+              </p>
+              <a href="/scholarships">Explore scholarships →</a>
+            </div>
+            <div
+              class="gn-illustration gn-illustration-blue"
+              aria-hidden="true"
+            >
+              <div class="gn-mini-sheet">
+                <b>Scholarship search</b><span>Community Leadership Grant</span
+                ><span>Future Engineers Fund</span
+                ><span>First Scholars Award</span>
+              </div>
+              <span class="gn-mini-note">✓ Undergraduate</span>
+            </div>
+          </article>
+          <article class="gn-feature" data-reveal>
+            <div class="gn-feature-copy">
+              <h3>Save the details you use again</h3>
+              <p>
+                Keep interests, activities, and commonly used answers together
+                so you can reuse them across applications.
+              </p>
+              <a href="/onboarding">Build your profile →</a>
+            </div>
+            <div
+              class="gn-illustration gn-illustration-cream"
+              aria-hidden="true"
+            >
+              <div class="gn-mini-sheet">
+                <b>My profile</b><span>School and major</span
+                ><span>Activities and volunteering</span
+                ><span>Personal goals</span>
+              </div>
+              <span class="gn-mini-note">✓ Profile saved</span>
+            </div>
+          </article>
+          <article class="gn-feature" data-reveal>
+            <div class="gn-feature-copy">
+              <h3>Draft from your own experience</h3>
+              <p>
+                Use your saved experiences as a starting point. Edit the draft
+                and check the sponsor’s instructions before submitting.
+              </p>
+              <a href="/features/scholarship-essay-writer"
+                >Explore the essay writer →</a
+              >
+            </div>
+            <div
+              class="gn-illustration gn-illustration-purple"
+              aria-hidden="true"
+            >
+              <div class="gn-mini-sheet">
+                <b>Essay draft</b><span>Prompt · Community impact</span
+                ><span>Opening paragraph</span
+                ><span>My experience and goals</span>
+              </div>
+              <span class="gn-mini-note">Ready to review</span>
+            </div>
+          </article>
+          <article class="gn-feature" data-reveal>
+            <div class="gn-feature-copy">
+              <h3>Stay on top of every deadline</h3>
+              <p>
+                See upcoming due dates and track which applications you’ve
+                worked on or sent.
+              </p>
+              <a href="/tools/scholarship-deadline-tracker"
+                >Explore the deadline tracker →</a
+              >
+            </div>
+            <div
+              class="gn-illustration gn-illustration-pink"
+              aria-hidden="true"
+            >
+              <div class="gn-mini-sheet">
+                <b>Upcoming deadlines</b><span>24 · Review application</span
+                ><span>28 · Request transcript</span
+                ><span>30 · Submit application</span>
+              </div>
+              <span class="gn-mini-note">Next deadline · 30th</span>
+            </div>
+          </article>
+          <article class="gn-feature" data-reveal>
+            <div class="gn-feature-copy">
+              <h3>Review before you send</h3>
+              <p>
+                For supported scholarships, review the application answers and
+                files before approving a submission.
+              </p>
+              <a href="/how-we-verify-scholarships"
+                >See how applications work →</a
+              >
+            </div>
+            <div
+              class="gn-illustration gn-illustration-green"
+              aria-hidden="true"
+            >
+              <div class="gn-mini-sheet">
+                <b>Application review</b><span>✓ Profile details checked</span
+                ><span>✓ Essay attached</span
+                ><span>✓ Sponsor requirements reviewed</span>
+              </div>
+              <span class="gn-mini-note">Approval required</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="gn-middle-cta" data-reveal>
+        <h2>Try a simpler way to apply</h2>
+        <a class="gn-button" href="/onboarding"
+          >Start Free <b aria-hidden="true">›</b></a
+        >
+      </section>
+
+      <section class="gn-workspace" id="workspace">
+        <h2>
+          Turn your scholarship matches<br />
+          into applications
+        </h2>
+        <div class="gn-workspace-tabs" data-tabset>
+          <div
+            class="gn-workspace-options"
+            role="tablist"
+            aria-label="Application workflow"
+            aria-orientation="vertical"
+          >
+            <button
+              type="button"
+              role="tab"
+              id="gn-work-check"
+              aria-controls="gn-work-match"
+              aria-selected="true"
+            >
+              <strong>Check the details</strong
+              ><span
+                >Compare the eligibility, deadline, and supporting materials for
+                each opportunity.</span
+              >
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="gn-work-write"
+              aria-controls="gn-work-draft"
+              aria-selected="false"
+              tabindex="-1"
+            >
+              <strong>Build a first draft</strong
+              ><span
+                >Use your saved profile details and experiences to start
+                answering prompts.</span
+              >
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="gn-work-plan"
+              aria-controls="gn-work-review"
+              aria-selected="false"
+              tabindex="-1"
+            >
+              <strong>Review and keep track</strong
+              ><span
+                >Check what’s ready, what’s due, and what still needs a
+                response.</span
+              >
+            </button>
+          </div>
+          <div class="gn-workspace-panes">
+            <div
+              class="gn-workspace-pane"
+              id="gn-work-match"
+              role="tabpanel"
+              aria-labelledby="gn-work-check"
+              tabindex="0"
+            >
+              <div class="gn-dark-card">
+                <small>Match details</small>
+                <h3>Community Leadership Grant</h3>
+                <p>✓ Undergraduate students</p>
+                <p>✓ Community involvement</p>
+                <p>✓ Written response required</p>
+                <a href="/scholarships">Explore scholarships →</a>
+              </div>
+            </div>
+            <div
+              class="gn-workspace-pane"
+              id="gn-work-draft"
+              role="tabpanel"
+              aria-labelledby="gn-work-write"
+              tabindex="0"
+              hidden
+            >
+              <div class="gn-dark-card">
+                <small>Saved answers</small>
+                <h3>Application draft</h3>
+                <p>✓ Profile details added</p>
+                <p>✓ Scholarship prompt added</p>
+                <p>Review and edit your response</p>
+                <a href="/features/scholarship-essay-writer"
+                  >Explore the essay writer →</a
+                >
+              </div>
+            </div>
+            <div
+              class="gn-workspace-pane"
+              id="gn-work-review"
+              role="tabpanel"
+              aria-labelledby="gn-work-plan"
+              tabindex="0"
+              hidden
+            >
+              <div class="gn-dark-card">
+                <small>Application tracker</small>
+                <h3>Review and submit</h3>
+                <p>✓ Prepare your files</p>
+                <p>✓ Check your application</p>
+                <p>Approve submission when ready</p>
+                <a href="/tools/scholarship-deadline-tracker"
+                  >Explore the deadline tracker →</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gn-use-cases" aria-labelledby="gn-use-cases-title">
+        <h2 id="gn-use-cases-title">Find funding for your next step</h2>
+        <div
+          class="gn-case-viewport"
+          tabindex="0"
+          aria-label="Scholarship guide cards"
+        >
+          <div class="gn-case-track" data-loop data-loop-speed="85">
+            <div class="gn-case-group">
+              <article>
+                <p>
+                  Get a head start on paying for college. See awards that accept
+                  applicants during their senior year of high school.
+                </p>
+                <a href="/scholarships/high-school-seniors"
+                  >High school seniors <span>Browse scholarships →</span></a
+                >
+              </article>
+              <article>
+                <p>
+                  Find funding that recognizes students who are the first in
+                  their families to pursue a college degree.
+                </p>
+                <a href="/scholarships/first-generation"
+                  >First-generation students
+                  <span>Browse scholarships →</span></a
+                >
+              </article>
+              <article>
+                <p>
+                  Explore scholarships for graduate students and learn what each
+                  sponsor asks for before you apply.
+                </p>
+                <a href="/scholarships/graduate"
+                  >Graduate students <span>Browse scholarships →</span></a
+                >
+              </article>
+              <article>
+                <p>
+                  Look for financial support for career training, certificates,
+                  and technical education programs.
+                </p>
+                <a href="/scholarships/trade-school"
+                  >Trade school students <span>Browse scholarships →</span></a
+                >
+              </article>
+              <article>
+                <p>
+                  Compare guides by school to start looking for scholarships
+                  tied to the colleges you’re considering.
+                </p>
+                <a href="/scholarships/schools"
+                  >College scholarship guides <span>Browse colleges →</span></a
+                >
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gn-tools">
+        <h2>Tools that support your applications</h2>
+        <div class="gn-tool-grid">
+          <article class="gn-tool-card" data-reveal>
+            <div
+              class="gn-illustration gn-illustration-cream"
+              aria-hidden="true"
+            >
+              <div class="gn-mini-sheet">
+                <b>My deadline planner</b
+                ><span>Upcoming scholarship deadlines</span
+                ><span>Materials to gather</span
+                ><span>Status and next steps</span>
+              </div>
+            </div>
+            <div>
+              <h3>Keep your deadlines in view</h3>
+              <p>
+                Organize your applications and make time to collect everything
+                you’ll need.
+              </p>
+              <a href="/tools/scholarship-deadline-tracker">Learn more →</a>
+            </div>
+          </article>
+          <article class="gn-tool-card" data-reveal>
+            <div
+              class="gn-illustration gn-illustration-blue"
+              aria-hidden="true"
+            >
+              <div class="gn-mini-sheet">
+                <b>Student tools</b><span>GPA calculator</span
+                ><span>Weighted grade calculator</span
+                ><span>Final exam calculator</span>
+              </div>
+            </div>
+            <div>
+              <h3>Plan your next semester</h3>
+              <p>
+                Use free calculators and guides while you work on your
+                scholarship search.
+              </p>
+              <a href="/tools">Learn more →</a>
+            </div>
+          </article>
+        </div>
+        <dl class="gn-metrics">
+          <div>
+            <dt>{{openAwardLabel}}</dt>
+            <dd data-count-up>{{openAwardMetric}}</dd>
+          </div>
+          <div>
+            <dt>Scholarship matching</dt>
+            <dd>Free</dd>
+          </div>
+          <div>
+            <dt>Reusable student profile</dt>
+            <dd>One</dd>
+          </div>
+          <div>
+            <dt>Scholarship coverage</dt>
+            <dd>US + Canada</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="gn-trust">
+        <h2 data-reveal>Apply with confidence</h2>
+        <div class="gn-trust-layout" data-reveal>
+          <div>
+            <h3>Stay in control of your application</h3>
+            <p>
+              Check the information that goes into each application and decide
+              when a supported application is ready to send.
+            </p>
+            <a href="/privacy">Read our privacy policy →</a>
+          </div>
+          <div class="gn-illustration gn-illustration-green" aria-hidden="true">
+            <div class="gn-mini-sheet">
+              <b>Application approval</b><span>Review your answers</span
+              ><span>Check attached documents</span
+              ><span>Approve when ready</span>
+            </div>
+            <span class="gn-mini-note">✓ You’re in control</span>
+          </div>
+        </div>
+        <div class="gn-trust-links">
+          <a href="/how-we-verify-scholarships">✓ &nbsp; Sponsor checks</a
+          ><a href="/terms">Terms of Service</a
+          ><a href="/privacy">Privacy Policy</a>
+        </div>
+      </section>
+
+      <section class="gn-final-cta">
+        <div data-reveal>
+          <h2>Take the next step toward funding</h2>
+          <a
+            class="gn-button"
+            data-onboarding-cta="site_footer"
+            href="/onboarding"
+            >Start Free <b aria-hidden="true">›</b></a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="gn-footer">
+      <div class="gn-footer-inner">
+        <div class="gn-footer-top">
+          <a class="gn-wordmark" href="/?theme=goodnotes"
+            ><img
+              src="/mark.png"
+              alt=""
+              width="28"
+              height="28"
+            />AwardMaxxing</a
+          ><a class="gn-button gn-button-small" href="/onboarding"
+            >Start Free</a
+          >
+        </div>
+        <div class="gn-footer-links">
+          <div>
+            <h2>AwardMaxxing</h2>
+            <a href="/about">About</a><a href="/blog">Blog</a
+            ><a href="/parents">For parents</a
+            ><a href="/dashboard/profile">Support</a>
+          </div>
+          <div>
+            <h2>Scholarships</h2>
+            <a href="/scholarships">All scholarships</a
+            ><a href="/scholarships/no-essay">No-essay scholarships</a
+            ><a href="/scholarships/amount/full-ride">Full-ride scholarships</a
+            ><a href="/scholarships/schools">College guides</a
+            ><a href="/scholarships/canada">Canadian scholarships</a>
+          </div>
+          <div>
+            <h2>Students</h2>
+            <a href="/scholarships/high-school-seniors">High school seniors</a
+            ><a href="/scholarships/first-generation"
+              >First-generation students</a
+            ><a href="/scholarships/graduate">Graduate students</a
+            ><a href="/scholarships/trade-school">Trade school students</a>
+          </div>
+          <div>
+            <h2>Resources</h2>
+            <a href="/tools">Student tools</a
+            ><a href="/financial-aid">Financial aid</a
+            ><a href="/features/scholarship-essay-writer">Essay writer</a
+            ><a href="/tools/scholarship-deadline-tracker">Deadline tracker</a
+            ><a href="/how-we-verify-scholarships">How we check scholarships</a>
+          </div>
+          <div>
+            <h2>Getting started</h2>
+            <a href="/plans">Pricing</a><a href="/login">Login</a
+            ><a href="/onboarding">Start Free</a
+            ><a href="/terms">Terms of Service</a
+            ><a href="/privacy">Privacy Policy</a
+            ><a href="/refund-policy">Refund Policy</a>
+          </div>
+        </div>
+        <div class="gn-footer-bottom">
+          <small>© 2026 AwardMaxxing</small><a href="/">Default homepage</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

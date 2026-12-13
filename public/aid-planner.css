@@ -1,0 +1,72 @@
+.aidPlanner{max-width:1160px;margin:0 auto;padding:28px clamp(16px,4vw,46px) 64px}
+.aidPlanner header h1{margin:12px 0 4px}
+.aidPlanner h2,.aidPlanner h3,.aidPlanner p{margin:0 0 8px}
+.aidPlanner [hidden]{display:none!important}
+.aidPlanner .panel{padding:clamp(14px,3vw,24px);min-width:0}
+.aidPlanner .panel + .panel{margin-top:14px}
+.aidPlanner label{display:grid;gap:6px;font-size:14px;font-weight:700;min-width:0}
+.aidPlanner select,.aidPlanner input:not([type="checkbox"]),.aidPlanner textarea{
+  width:100%;min-width:0;padding:9px 10px;border:1px solid #ccd7e6;border-radius:9px;background:#fff;font:inherit
+}
+.aidPlanner input[type="checkbox"]{width:18px;height:18px;flex-shrink:0}
+.aidPlanner textarea{resize:vertical}
+.aidPlanner :focus-visible{outline:2px solid #005acd;outline-offset:3px}
+.aidPlanner #aid-status{min-height:22px;margin:10px 0}
+.aidSettings,.aidFields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.aidSettings{grid-template-columns:repeat(4,minmax(0,1fr));align-items:end}
+.aidSettings p{margin:0 0 10px;color:var(--mid)}
+.aidFields :is(h2,h3,p,.aidActions,.aidWide,.aidCheckbox){grid-column:1/-1}
+.aidFields .aidCheckbox{display:flex;align-items:center;gap:8px}
+.aidViews{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.aidViews button{border:1px solid #d4ddeb;background:#fff;border-radius:10px;padding:8px 13px;min-height:44px;font:inherit;font-weight:750;cursor:pointer}
+.aidViews button[aria-current]{background:#eaf3ff;color:#1056b2;border-color:#85b6fc}
+.aidPlanGrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:start;gap:14px}
+.aidPlanner .aidPlanGrid > .panel{margin:0}
+.aidHeading,.aidActions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.aidHeading{justify-content:space-between}
+.aidPlanner .aidNote{color:var(--mid);font-size:14px}
+.aidPlanner #aid-deadline{margin-top:16px}
+.aidSourceFields{margin:12px 0}
+.aidSourceFields input[type="date"]{max-width:16rem}
+.aidSourceFields label + label{margin-top:8px}
+.aidPlanner .aidSourceDate{padding:5px 0}
+.aidSourceDate button{display:block;margin-top:4px;min-height:28px}
+.aidPlanner ul{padding-inline-start:18px}
+.aidPlanner .aidList{list-style:none;padding:0;margin:10px 0}
+.aidList li,.aidStep,.aidOfferCard{border-top:1px solid #e3eaf4;padding:12px 0}
+.aidProgress{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:12px 14px;margin-bottom:10px;background:#edf4fe;border-radius:12px}
+.aidProgress h2,.aidProgress p{margin:0}
+.aidProgress p{font-size:13px;font-weight:750;color:#294f84}
+.aidProgress progress{display:block;width:min(160px,100%);height:9px;margin-top:6px;accent-color:#2169d3}
+.aidStep summary{display:flex;align-items:center;gap:10px;list-style:none;cursor:pointer;font-weight:750;min-height:44px}
+.aidStep summary::-webkit-details-marker{display:none}
+.aidStep summary::after{content:"";flex:none;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-left:auto;margin-right:3px}
+.aidStep[open] summary::after{transform:rotate(225deg)}
+.aidStepNumber{flex:none;display:grid;place-items:center;width:27px;height:27px;background:#eaf2fe;color:#2159a3;border-radius:8px;font-size:12px}
+.aidStepBody{padding-left:37px}
+.aidStep .aidCheckbox{display:flex;align-items:center;gap:8px;margin-top:8px}
+@media(prefers-reduced-motion:no-preference){
+  .aidPlanner [data-panel]:not([hidden]),.aidStep[open] .aidStepBody{animation:workspace-reveal 160ms ease-out}
+  .aidStep summary::after{transition:transform 160ms ease}
+  .aidViews button{transition:background-color 140ms ease,border-color 140ms ease}
+}
+.aidOfferCard{overflow-wrap:anywhere}
+.aidOfferCard dl{margin:12px 0}
+.aidOfferCard dl div{display:flex;justify-content:space-between;gap:8px;padding:4px 0}
+.aidOfferCard dd{margin:0;text-align:end;font-weight:700}
+.aidOfferComparison{max-width:100%;overflow:auto;margin:12px 0 18px;border:1px solid #dbe6f5;border-radius:12px}
+.aidOfferComparison:focus-visible{outline:2px solid #2169d3;outline-offset:3px}
+.aidOfferComparison table{width:100%;border-collapse:separate;border-spacing:0;text-align:start}
+.aidOfferComparison th,.aidOfferComparison td{min-width:140px;padding:10px 12px;border-bottom:1px solid #e3eaf4;overflow-wrap:anywhere;vertical-align:top;text-align:start}
+.aidOfferComparison th:first-child{position:sticky;inset-inline-start:0;z-index:1;min-width:105px;width:28%;background:#f2f6fc;border-inline-end:1px solid #dbe6f5}
+.aidOfferComparison thead th{background:#f2f6fc}
+.aidOfferComparison .aidOfferTotal th,.aidOfferComparison .aidOfferTotal td{background:#eaf2fe;font-weight:750}
+.aidOfferComparison tr:last-child th,.aidOfferComparison tr:last-child td{border-bottom:0}
+.aidOfferComparison td .aidActions{margin:0}
+.aidEditor{margin:10px 0}
+@media(max-width:760px){
+  .aidPlanGrid{grid-template-columns:minmax(0,1fr)}
+  .aidSettings{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .aidPlanner select,.aidPlanner input:not([type="checkbox"]),.aidPlanner textarea{font-size:16px}
+}
+@media(max-width:460px){.aidFields{grid-template-columns:minmax(0,1fr)}}

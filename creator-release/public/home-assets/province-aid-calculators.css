@@ -1,0 +1,76 @@
+@import url("/home-assets/loan-calculators.css?v=degree-1");
+@import url("/student-tools.css");
+
+.province-fafsa-link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 16px;
+  padding: 8px 16px;
+  border: 1px solid #c7ddff;
+  border-radius: 999px;
+  background: #f3f7ff;
+  color: #0b60da;
+  font-size: 14px;
+  font-weight: 750;
+  line-height: 21px;
+  transition: background-color .3s;
+}
+.province-fafsa-link:hover { background: #e6efff; }
+.province-optional {
+  display: block;
+  min-width: 0;
+  position: relative;
+  margin: 0;
+  padding: 46px 0 0;
+  border: 0;
+  border-top: 1px solid #e9edf3;
+}
+.province-optional legend {
+  position: absolute;
+  top: 16px;
+  left: 0;
+  padding: 0;
+  color: #657389;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 18px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.province-calculator .loan-total { line-height: 31px; }
+.province-calculator .loan-total small {
+  color: #657389;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: normal;
+}
+.province-calculator .province-sub { padding-inline-start: 12px; }
+.province-calculator .province-sub dt { font-size: 12px; }
+.province-calculator .province-result-note {
+  margin-top: 16px;
+  color: #657389;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.55;
+}
+.province-details {
+  --line: #e9edf3;
+  --mid: #526177;
+  --blue-deep: #0b60da;
+  margin-top: 56px;
+}
+.province-details summary {
+  padding: 14px 16px;
+  border: 1px solid #e9edf3;
+  border-radius: 12px;
+  color: #13233f;
+  font-weight: 750;
+  cursor: pointer;
+}
+.province-details[open] summary { margin-bottom: 14px; }
+@media (max-width: 639px) {
+  .province-optional .loan-field-pair { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .province-fafsa-link { transition: none; }
+}

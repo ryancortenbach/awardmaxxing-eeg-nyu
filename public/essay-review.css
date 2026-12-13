@@ -1,0 +1,4 @@
+.essayReviewText { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 30rem; overflow: auto; border: 1px solid #d5e1f1; border-radius: 10px; padding: 14px; background: white; line-height: 1.7; }
+.essayReviewText mark { color: #172944; background: #ffe6a3; }
+.workspaceLocalReview { margin: 10px 0; }
+.workspaceLocalReview li + li { margin-top: 6px; }

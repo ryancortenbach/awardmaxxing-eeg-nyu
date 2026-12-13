@@ -1,0 +1,40 @@
+.preparation-page { width: min(100% - 32px, 940px); margin: 32px auto; display: grid; gap: 16px }
+.preparation-page .profileTitle { flex-wrap: wrap; align-items: baseline; margin: 0 }
+.preparation-page .profileForm { margin: 0 }
+.preparation-page .profileForm label.preparation-pause { display: flex; align-items: center; gap: 8px }
+.preparation-page .profileForm .preparation-pause input[type=checkbox] { width: auto }
+.preparation-page .formGrid label:has(select) { position: relative }
+.preparation-page .formGrid select { appearance: none; min-height: 44px; padding-inline-end: 32px }
+.preparation-page .formGrid label:has(select)::after {
+  position: absolute;
+  right: 14px;
+  bottom: 20px;
+  width: 7px;
+  height: 7px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+  pointer-events: none;
+  content: '';
+}
+.preparation-section,.preparation-cards { display: grid; gap: 12px }
+.preparation-card { display: grid; gap: 12px; padding: 18px }
+.preparation-card h3 { font-size: 18px; overflow-wrap: anywhere }
+.preparation-card header p,.preparation-status { color: var(--muted) }
+.preparation-status,.preparation-actions { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center }
+.preparation-status { justify-content: space-between }
+.preparation-card [data-profile-input] { display: inline-block; margin-top: 4px }
+.preparation-sponsor > summary { cursor: pointer; font-weight: 700 }
+.preparation-sponsor[open] > dl { margin-top: 10px }
+.preparation-status p:empty { display: none }
+.preparation-status p:empty + div { margin-left: auto }
+.preparation-card dl { display: grid; gap: 10px; margin: 0; overflow-wrap: anywhere }
+.preparation-card dl > div { grid-template-columns: 155px minmax(0, 1fr) }
+.preparation-card dt { font-weight: 750 }
+.preparation-card dd { margin: 0; white-space: normal }
+.preparation-card ul { margin: 4px 0; padding-left: 22px }
+.preparation-document-status { display: block; color: var(--mid); font-size: 13px; margin-bottom: 4px }
+@media (max-width: 570px) {
+  .preparation-card dl > div { grid-template-columns: minmax(0, 1fr); gap: 3px }
+}
+.preparation-page [hidden] { display: none }

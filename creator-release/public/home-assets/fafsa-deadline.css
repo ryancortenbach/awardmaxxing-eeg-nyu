@@ -1,0 +1,194 @@
+.fafsa-nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  border-bottom: 1px solid transparent;
+  background: white;
+  transition: border-color .3s;
+}
+.fafsa-nav.border-border { border-bottom-color: var(--border); }
+.fafsa-nav > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  max-width: 1200px;
+  padding: 18px 24px;
+  margin: 0 auto;
+}
+.fafsa-wordmark {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  color: var(--foreground);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -.03em;
+}
+.fafsa-wordmark img { flex: none; }
+.fafsa-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border-radius: 14px;
+  padding: 11px 20px;
+  color: white;
+  background: var(--accent);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+  white-space: nowrap;
+  transition: opacity .2s;
+}
+.fafsa-button:hover { opacity: .9; }
+.fafsa-layout {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+.fafsa-article {
+  width: 100%;
+  min-width: 0;
+  max-width: 760px;
+  margin-inline: auto;
+  padding-block: 40px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -.01em;
+  line-height: 1.6;
+  color: var(--foreground);
+}
+.fafsa-article a, .fafsa-aside a { transition: color .2s, background-color .2s; }
+.fafsa-back, .fafsa-topic, .fafsa-byline {
+  font-size: 14px;
+  line-height: 21px;
+}
+.fafsa-back { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); }
+.fafsa-back:hover, .fafsa-byline a:hover { color: var(--accent); }
+.fafsa-topic { margin-top: 40px; color: var(--accent); font-weight: 700; }
+.fafsa-topic span { color: var(--muted-2); font-weight: 600; }
+.fafsa-article h1 {
+  margin-top: 12px;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -.03em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+.fafsa-byline { margin-top: 12px; color: var(--muted-2); }
+.fafsa-byline a { color: var(--muted); }
+.fafsa-hero {
+  margin-top: 32px;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  border-radius: 16px;
+}
+.fafsa-hero img, .fafsa-related-image img { width: 100%; height: 100%; object-fit: cover; }
+.fafsa-summary { margin-top: 32px; }
+.fafsa-reading {
+  border-top: 1px solid var(--border);
+  margin-top: 32px;
+  padding-top: 32px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+.fafsa-article h2, .fafsa-article h3 {
+  color: var(--foreground);
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -.02em;
+  line-height: 1.3;
+  scroll-margin-top: 100px;
+}
+.fafsa-reading h2 { margin-top: 40px; }
+.fafsa-reading h3 { margin-top: 28px; font-weight: 700; }
+.fafsa-reading section p, .fafsa-reading :is(ul,ol) { margin-top: 16px; }
+.fafsa-reading ul { list-style: disc; padding-left: 20px; }
+.fafsa-reading ol, .fafsa-sources ol { list-style: decimal; padding-left: 20px; }
+.fafsa-reading li, .fafsa-sources li { padding-left: 4px; }
+.fafsa-reading li + li, .fafsa-sources li + li { margin-top: 6px; }
+.fafsa-reading strong, .fafsa-summary strong { color: var(--foreground); font-weight: 700; }
+.fafsa-reading a, .fafsa-sources a { color: var(--accent); font-weight: 600; text-decoration: underline; }
+.fafsa-table {
+  margin-block: 24px;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+.fafsa-table table { width: 100%; min-width: 520px; border-collapse: collapse; }
+.fafsa-table thead { color: var(--foreground); background-color: var(--surface); }
+.fafsa-table :is(th,td) { padding: 12px 16px; border-bottom: 1px solid var(--border); vertical-align: top; text-align: left; }
+.fafsa-table th { font-weight: 700; color: var(--foreground); }
+.fafsa-table tbody tr:last-child > * { border-bottom: 0; }
+.fafsa-sources, .fafsa-author {
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+.fafsa-sources ol { margin-top: 16px; color: var(--muted); }
+.fafsa-author { display: flex; gap: 16px; }
+.fafsa-author img { flex: none; border-radius: 50%; }
+.fafsa-author a { font-weight: 800; }
+.fafsa-author a:hover { color: var(--accent); }
+.fafsa-author p { color: var(--muted); font-size: 14px; }
+.fafsa-author p + p { margin-top: 8px; }
+.fafsa-related { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--border); }
+.fafsa-related > div { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 20px; }
+.fafsa-related a { overflow: hidden; border: 1px solid var(--border); border-radius: 16px; }
+.fafsa-related a:hover { border-color: var(--accent); }
+.fafsa-related-image { overflow: hidden; aspect-ratio: 3 / 2; }
+.fafsa-related-image img { transition: transform .3s; }
+.fafsa-related a:hover img { transform: scale(1.03); }
+.fafsa-related-copy { padding: 16px; }
+.fafsa-related-copy p { color: var(--accent); font-size: 14px; font-weight: 700; }
+.fafsa-related-copy h3 { margin-top: 4px; font-size: 16px; }
+.fafsa-aside { display: none; }
+.fafsa-layout a:focus-visible, .fafsa-nav a:focus-visible, .fafsa-table:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+@media (min-width: 640px) {
+  .fafsa-nav > div { padding-inline: 32px; }
+  .fafsa-article { padding-block: 56px; }
+  .fafsa-article h1 { font-size: 32px; }
+  .fafsa-related > div { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 1280px) {
+  .fafsa-layout { display: grid; grid-template-columns: 220px minmax(0, 760px) 220px; gap: 32px; justify-content: center; }
+  .fafsa-aside { display: block; padding-block: 56px; font-size: 14px; font-weight: 600; line-height: 1.375; }
+  .fafsa-sticky { position: sticky; top: 112px; }
+  .fafsa-match-card { overflow: hidden; border: 1px solid var(--border); border-radius: 16px; background: white; }
+  .fafsa-match-examples { display: grid; gap: 4px; padding: 10px; background: var(--surface); }
+  .fafsa-match-examples > div { display: grid; grid-template-columns: 1fr auto; gap: 4px; align-items: center; padding: 6px 10px; border-radius: 12px; background: white; }
+  .fafsa-match-examples > div:first-child { box-shadow: 0 6px 16px rgba(19,35,63,.10); }
+  .fafsa-match-examples > div + div { opacity: .7; }
+  .fafsa-match-examples strong { grid-column: 1 / -1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .fafsa-match-examples span { color: var(--accent); }
+  .fafsa-match-examples small { padding: 2px 8px; border-radius: 999px; color: var(--green); background: var(--green-tint); font-size: inherit; font-weight: 700; }
+  .fafsa-match-examples > div + div small { color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, white); }
+  .fafsa-match-copy { padding: 16px; color: var(--muted); }
+  .fafsa-match-heading { margin-bottom: 6px; color: var(--foreground); font-size: 16px; font-weight: 800; line-height: 1.25; }
+  .fafsa-match-copy a { width: 100%; margin-top: 12px; }
+  .fafsa-toc nav > p { color: var(--foreground); font-weight: 700; }
+  .fafsa-toc ul { display: grid; gap: 8px; margin-top: 12px; padding-left: 16px; border-left: 1px solid var(--border); color: var(--muted); }
+  .fafsa-toc a:hover { color: var(--accent); }
+}
+@media (max-width: 420px) {
+  .fafsa-nav > div { gap: 8px; }
+  .fafsa-wordmark { font-size: 18px; }
+  .fafsa-nav .fafsa-button { padding-inline: 12px; }
+}
+@media (max-width: 383px) {
+  .fafsa-nav > div { padding-inline: 16px; }
+  .fafsa-wordmark { gap: 4px; font-size: 16px; }
+  .fafsa-wordmark img { width: 28px; height: 28px; }
+  .fafsa-nav .fafsa-button { gap: 4px; padding-inline: 10px; font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fafsa-layout *, .fafsa-nav * { transition: none; }
+}

@@ -1,0 +1,123 @@
+.admissions-select {
+  box-shadow: 0 3px 9px rgb(20 40 80 / 4%);
+}
+
+.admissions-select span {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.admissions-cgpa-input {
+  padding-block: 18px;
+}
+
+[data-mark-comparison][hidden] {
+  display: none;
+}
+
+[data-required-subject] > .relative > input {
+  padding-inline-end: 72px;
+}
+
+[data-remove-mark] {
+  grid-area: 1 / 3;
+}
+
+@media (min-width: 640px) {
+  [data-remove-mark] {
+    grid-column: 4;
+  }
+}
+
+.admissions-select svg {
+  flex: none;
+  color: var(--color-muted-2, #8a97ad);
+}
+
+.admissions-select:focus-visible,
+.admissions-remove:focus-visible,
+.admissions-tab:focus-visible {
+  outline: 2px solid var(--color-accent, #106ff8);
+  outline-offset: 2px;
+}
+
+.admissions-format:not([hidden]) {
+  display: block;
+}
+
+.admissions-status[data-outcome="pass"] {
+  color: #148d42;
+  background: #e6f4eb;
+}
+
+.admissions-status[data-outcome="check"] {
+  color: #a82832;
+  background: #fae8eb;
+}
+
+.admissions-status[data-outcome="plain"] {
+  color: #56647e;
+  background: #f4f6fa;
+}
+
+.admissions-issues {
+  padding-inline-start: 1.1em;
+  list-style: disc;
+}
+
+.admissions-tab {
+  color: #56647e;
+}
+
+.admissions-tab[aria-selected="true"] {
+  color: white;
+  background: var(--color-accent, #106ff8);
+}
+
+.admissions-sitting-grid {
+  grid-template-columns: 64px repeat(2, minmax(0, 1fr)) 28px;
+}
+
+[data-sitting-editor="act"] .admissions-sitting-grid {
+  grid-template-columns: 64px repeat(4, minmax(0, 1fr)) 28px;
+}
+
+@media (max-width: 639px) {
+  [data-qualification-type],
+  [data-qualification-grade] {
+    gap: 3px;
+    padding-inline: 7px;
+  }
+
+  [data-remove-component] {
+    justify-self: end;
+    margin-bottom: 4px;
+  }
+
+  [data-sitting-editor="act"] .admissions-sitting-grid {
+    grid-template-columns: 35px repeat(4, minmax(0, 1fr)) 22px;
+    gap: 5px;
+    font-size: 10px;
+  }
+
+  [data-sitting-editor="act"] .admissions-sitting-grid input {
+    padding-inline: 5px;
+  }
+
+  [data-sitting-editor="act"] .admissions-remove {
+    width: 22px;
+  }
+}
+
+@media (max-width: 360px) {
+  .admissions-sitting-grid {
+    grid-template-columns: 48px repeat(2, minmax(0, 1fr)) 29px;
+  }
+
+  .admissions-sitting-grid input {
+    padding-inline: 8px;
+  }
+}

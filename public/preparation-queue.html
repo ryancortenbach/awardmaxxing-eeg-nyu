@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Preparation queue | AwardMaxxing</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/preparation-queue.css">
+  <script type="module" src="/preparation-queue.mjs"></script>
+</head>
+<body>
+  <main class="preparation-page">
+    <header class="profileTitle">
+      <h1>Preparation queue</h1>
+      <a class="textLink" href="/dashboard/applications">Back to My applications</a>
+    </header>
+    <p>Find scholarships worth preparing, then review the sponsor’s requirements and complete your draft.</p>
+    <div class="preparation-status">
+      <p id="preparation-status" role="status">Loading your preparation queue…</p>
+      <div class="preparation-actions">
+        <a class="textLink" href="#preparation-preferences" id="preparation-preferences-link" hidden>Suggestion preferences</a>
+        <button type="button" class="textLink" data-queue-action="refresh">Refresh queue</button>
+      </div>
+    </div>
+    <section class="preparation-section" id="preparation-input" aria-labelledby="preparation-input-title" hidden>
+      <h2 id="preparation-input-title">Needs your input</h2>
+      <div class="preparation-cards"></div>
+    </section>
+    <form class="panel profileForm" id="preparation-preferences" tabindex="-1" hidden>
+      <h2>Suggestion preferences</h2>
+      <div class="formGrid">
+        <label>Location<select name="location"><option value="any">Any eligible location</option><option value="local">Matches my local requirements</option></select></label>
+        <label>Deadline<select name="deadline"><option value="any">Any open deadline</option><option value="7">Next 7 days</option><option value="30">Next 30 days</option></select></label>
+        <label>Award type<select name="type"><option value="any">Any award type</option><option value="essay-contest">Essay contests</option><option value="no-essay">No essay required</option><option value="merit">Merit-based</option><option value="need">Financial need</option></select></label>
+        <label>Scholarships<select name="source"><option value="all">All matches</option><option value="saved">Saved scholarships</option></select></label>
+        <label>My eligibility<select name="fit"><option value="compatible">Include awards to review</option><option value="checked">Checked criteria match</option></select></label>
+        <label>Application requirements<select name="preparation"><option value="any">Any requirements</option><option value="entry">Entry only</option><option value="materials">Writing or materials</option></select></label>
+        <label>Past entries<select name="pastEntries"><option value="any">All awards</option><option value="published-count">Any published count</option><option value="small-entry-pool">100 or fewer</option></select></label>
+        <label>Daily draft preparation<select name="dailyLimit" aria-describedby="preparation-schedule-help">
+          <option value="0">Off</option><option value="1">Up to 1 draft a day</option>
+          <option value="3">Up to 3 drafts a day</option><option value="5">Up to 5 drafts a day</option>
+        </select></label>
+      </div>
+      <p id="preparation-schedule-help">Uses these preferences to prepare private drafts for your review. New drafts appear here and in Notifications.</p>
+      <p id="preparation-schedule-detail"></p>
+      <div id="preparation-email-option" hidden>
+        <label class="preparation-pause"><input type="checkbox" name="emailAlerts">Email me when drafts are ready</label>
+      </div>
+      <p id="preparation-email-detail" hidden></p>
+      <label class="preparation-pause"><input type="checkbox" name="paused">Pause new suggestions</label>
+      <div id="preparation-preferences-conflict" hidden>
+        <p role="status">Your saved preferences changed in another session. Loading them will replace the unsaved edits in this tab.</p>
+        <button class="button outline" type="button" data-queue-action="load-preferences">Load saved preferences</button>
+      </div>
+      <button type="submit" class="button primary">Save preferences</button>
+    </form>
+    <section class="preparation-section" id="prepared-applications" aria-labelledby="prepared-title" hidden>
+      <h2 id="prepared-title">In preparation</h2>
+      <div class="preparation-cards"></div>
+      <p id="preparation-draft-count" hidden>Showing <span></span>. <a class="textLink" href="/dashboard/applications?tab=progress">See all drafts in My applications</a>.</p>
+    </section>
+    <section class="preparation-section" id="suggested-applications" aria-labelledby="suggested-title" hidden>
+      <h2 id="suggested-title">Suggested for you</h2>
+      <div class="preparation-cards"></div>
+      <button type="button" class="textLink" data-queue-action="restore" hidden>Restore dismissed suggestions</button>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,432 @@
+.directory-category-group {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 300px;
+}
+
+.directory-category-group.compact {
+  contain-intrinsic-block-size: auto 140px;
+}
+
+.directory-category-group.deadlines {
+  contain-intrinsic-block-size: auto 220px;
+}
+
+.directory-category-link,
+.directory-pill {
+  min-width: 0;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.directory-category-link:hover {
+  color: var(--accent);
+  background-color: var(--surface);
+}
+
+.directory-pill:hover,
+.directory-feature-link:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.directory-feature-link:hover {
+  background-color: white;
+}
+
+.directory-category-link:focus-visible,
+.directory-pill:focus-visible,
+.directory-advanced > summary:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.directory-category-arrow {
+  display: block;
+  flex: none;
+  transition: transform 150ms ease;
+}
+
+.directory-category-arrow svg {
+  display: block;
+}
+
+.directory-category-link:hover .directory-category-arrow {
+  transform: translateX(2px);
+}
+
+.directory-region-link svg {
+  display: inline;
+  width: 13px;
+  height: 13px;
+  vertical-align: -2px;
+}
+
+.directory-advanced {
+  scroll-margin-top: 90px;
+}
+
+.category-preview-card {
+  border-radius: 16px;
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 180px;
+  transition: box-shadow 180ms ease;
+}
+
+.category-preview-card:hover {
+  box-shadow: 0 8px 24px rgb(20 40 80 / 7%);
+}
+
+.category-preview-card:hover :is(h2, h3) {
+  color: var(--accent);
+}
+
+.school-match-button {
+  border-radius: var(--radius-button-md, 12px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .directory-category-link,
+  .directory-pill,
+  .directory-category-arrow,
+  .category-preview-card {
+    transition: none;
+  }
+
+  .directory-category-link:hover .directory-category-arrow {
+    transform: none;
+  }
+}
+
+.directory-search {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 20px;
+  margin-block: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+}
+
+.directory-search-query {
+  grid-column: 1 / -1;
+}
+
+.directory-search:has(#directory-state) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.directory-search-wide {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 701px) {
+  .directory-search:has(#directory-state) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .directory-search-wide {
+    grid-column: span 2;
+  }
+}
+
+.directory-search:has(#directory-state) .directory-search-actions {
+  grid-column: 1 / -1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-directory-search-results] > [data-award-tiles] {
+    animation: directory-results-in 180ms ease-out;
+  }
+}
+
+@keyframes directory-results-in {
+  from {
+    opacity: 0.65;
+    transform: translateY(4px);
+  }
+}
+
+@media (max-width: 540px) {
+  .directory-search:has(#directory-state) .directory-search-field :is(label, select) {
+    font-size: 14px;
+  }
+
+  .directory-search:has(#directory-state) .directory-search-field {
+    position: relative;
+  }
+
+  .directory-search:has(#directory-state) .directory-search-field::after {
+    position: absolute;
+    right: 14px;
+    bottom: 21px;
+    width: 6px;
+    height: 6px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: rotate(45deg);
+    pointer-events: none;
+    content: '';
+  }
+
+  .directory-search:has(#directory-state) .directory-search-field select {
+    appearance: none;
+    min-height: 44px;
+    padding-inline: 8px 25px;
+  }
+
+  .directory-search:has(#directory-state) #directory-school {
+    font-size: 13px;
+    padding-inline-start: 6px;
+  }
+}
+
+@media (max-width: 360px) {
+  .directory-search:has(#directory-state) .directory-search-field select {
+    font-size: 13px;
+    padding-inline-start: 6px;
+  }
+}
+
+.directory-search label {
+  display: block;
+  margin-block-end: 6px;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.directory-search :is(input, select) {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 12px;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+}
+
+.directory-search-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  grid-column: 1 / -1;
+}
+
+.directory-search-actions button {
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  color: white;
+  background: var(--accent);
+  font-weight: 700;
+}
+
+.directory-search-actions a {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.directory-search-notice {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.directory-action-field {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.directory-action-field label {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.directory-action-field select {
+  appearance: none;
+  width: auto;
+  min-height: 44px;
+  padding-inline-end: 30px;
+}
+
+.directory-action-field::after {
+  position: absolute;
+  right: 13px;
+  top: calc(50% - 5px);
+  width: 7px;
+  height: 7px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+  pointer-events: none;
+  content: '';
+}
+
+@media (max-width: 440px) {
+  .directory-action-field {
+    flex-basis: 100%;
+    min-width: 0;
+  }
+  .directory-action-field select {
+    flex: 1;
+  }
+}
+
+@media (max-width: 370px) {
+  .directory-action-field {
+    display: grid;
+    gap: 6px;
+  }
+  .directory-action-field select {
+    width: 100%;
+  }
+  .directory-action-field::after {
+    top: auto;
+    bottom: 20px;
+  }
+}
+
+.award-tile-amount {
+  flex: none;
+  max-width: 46%;
+  overflow-wrap: anywhere;
+}
+
+.award-detail-amount {
+  flex: none;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.award-cta-heading {
+  text-wrap: wrap;
+}
+
+.award-eligibility-row {
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr);
+  gap: 6px 12px;
+  align-items: start;
+}
+
+.award-eligibility-row dt {
+  padding-top: 7px;
+}
+
+.award-chip-flow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.award-chip {
+  max-inline-size: 100%;
+  overflow-wrap: anywhere;
+}
+
+.award-chip-toggle,
+.award-about-toggle {
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.award-chip-toggle:hover,
+.award-about-toggle:hover {
+  color: var(--accent);
+}
+
+.award-about-toggle:hover {
+  text-decoration: underline;
+}
+
+.award-about [data-collapsed] {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+}
+
+.award-about {
+  position: relative;
+}
+
+.award-about [data-collapsed] + .award-about-toggle:not([hidden]) {
+  position: absolute;
+  inset-inline-end: 0;
+  bottom: 0;
+  margin-block-start: 0;
+  padding-inline-start: .75rem;
+  background: linear-gradient(90deg, transparent, white .75rem);
+}
+
+.award-about [data-collapsed] + .award-about-toggle::before {
+  content: '…';
+  margin-inline-end: .25rem;
+}
+
+.award-essay-link {
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+.award-essay-link:hover {
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+
+@media (max-width: 639px) {
+  .award-eligibility-row {
+    grid-template-columns: 1fr;
+  }
+
+  .award-eligibility-row dt {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 540px) {
+  .directory-search {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 767px) {
+  .award-detail-amount {
+    max-width: 52%;
+  }
+}
+
+@media (min-width: 768px) {
+  .award-detail-amount {
+    max-width: 350px;
+  }
+}
+
+@media (max-width: 360px) {
+  .award-nav-wordmark {
+    display: none;
+  }
+
+  .award-tile-top {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .award-tile-amount {
+    max-width: 100%;
+    text-align: left;
+  }
+}
+
+[data-directory-search-results] > h2 {
+  font-size: var(--text-card-title);
+  font-weight: 800;
+}
+
+.directory-cutoff {
+  display: block;
+  margin-block-start: 3px;
+}
+
+.directory-action {
+  border-radius: var(--radius-button-lg);
+}

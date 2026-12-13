@@ -1,0 +1,61 @@
+.essayLibrary { max-width: 1040px; margin: 0 auto; padding: 30px clamp(16px, 4vw, 44px) 60px; }
+.essayLibraryHeader h1 { margin: 16px 0 4px; }
+.essayLibraryHeader p, .essayLibraryMeta { color: var(--mid, #495873); }
+.essayLibrary section, .essayReader, .essayLibraryFilters { margin: 18px 0 24px; }
+.essayLibrary .panel { padding: clamp(14px, 3vw, 22px); }
+.essayLibrary section > h2, .essayLibraryCards h3 { margin: 0; }
+.essayLibraryFilters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.essayLibrary label { display: grid; gap: 6px; min-width: 0; font-size: 14px; font-weight: 700; }
+.essayLibrary input, .essayLibrary select { min-width: 0; max-width: 100%; width: 100%; padding: 9px 10px; background: white; border: 1px solid #ccd7e6; border-radius: 9px; font: inherit; }
+.essayLibraryActions, .essayLibraryHandoff { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; }
+.essayLibraryActions { align-items: center; }
+.essayLibraryHandoff { margin-bottom: 14px; }
+.essayLibraryCards { display: grid; list-style: none; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 0; }
+.essayLibraryCards li { margin: 0; }
+.essayExampleCards { gap: 16px; }
+.essayExampleCard {
+  position: relative; display: flex; flex-direction: column; height: 100%; gap: 9px;
+  background: white; border: 1px solid #dce7f3; border-radius: 14px; padding: 17px 20px 17px 22px;
+  box-shadow: inset 3px 0 #b9d6f6;
+}
+.essayExampleCard .essayLibraryMeta { margin: 0; color: #385782; }
+.essayExampleCard h3 { font-size: 18px; }
+.essayExampleCard a { color: #16345b; text-decoration: none; }
+.essayExampleCard a::after { position: absolute; inset: 0; border-radius: 14px; content: ""; }
+.essayExampleCard a:focus-visible { outline: none; }
+.essayExampleCard:has(a:focus-visible) { outline: 2px solid #005acd; outline-offset: 3px; }
+.essayExampleCard:hover { background: #f9fcff; border-color: #a9c7e9; }
+.essayCardPreview { margin: 0; color: #344960; line-height: 1.5; }
+.essayCardAttribution { margin: auto 0 0; padding-top: 4px; color: #4a6380; font-size: 13px; font-weight: 700; }
+.essayLibraryMeta { margin: 0 0 8px; font-size: 14px; }
+.essayReader { border: 1px solid #d9e3ee; background: #fff; padding: clamp(14px, 3vw, 28px); border-radius: 16px; }
+.essayReaderRow { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; gap: 18px; padding: 13px 0; }
+.essayReaderRow + .essayReaderRow { border-top: 1px solid #e6ecf3; }
+.essayReaderRow > p { font-size: 17px; line-height: 1.75; margin: 0; }
+.essayParagraphNumber { display: inline-grid; place-items: center; vertical-align: 1px; width: 23px; height: 23px; margin-right: 7px; border-radius: 7px; font-size: 12px; font-weight: 750; color: #174885; background: #e9f2fe; }
+.essayLibraryNote { border-radius: 10px; padding: 10px 12px; background: #edf5ff; }
+.essayLibraryNote summary { cursor: pointer; font-weight: 750; min-height: 28px; }
+.essayLibraryNote summary:has(.workspaceIcon) { display: flex; align-items: center; gap: 7px; list-style: none; min-height: 44px; }
+.essayLibraryNote summary:has(.workspaceIcon)::-webkit-details-marker { display: none; }
+.essayLibraryNote summary .workspaceIcon { color: #2159a3; }
+.essayLibraryNote[open] { background: #e6f0ff; }
+.essayLibraryNote p { font-size: 14px; margin: 8px 0 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .essayExampleCard, .essayLibraryNote { transition: background-color 140ms ease,border-color 140ms ease; }
+  .essayLibraryNote[open] > p { animation: workspace-reveal 160ms ease-out; }
+}
+.essayLibraryReadingNotes .essayLibraryNote { margin-top: 10px; }
+.essayLibraryExcerpt { margin: 10px 0; padding: 2px 12px 8px; border-left: 3px solid #afc8eb; }
+.essayLibraryExcerpt blockquote { margin: 0; }
+.essayLibraryExcerpt figcaption { margin-top: 5px; color: var(--mid, #495873); font-size: 13px; }
+.essayLibrarySource .button { display: inline-flex; align-items: center; min-height: 44px; }
+.essayLibraryCards article { overflow-wrap: anywhere; }
+.essayLibrary :focus-visible { outline: 2px solid #005acd; outline-offset: 3px; }
+@media (max-width: 740px) {
+  .essayLibraryFilters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .essayReaderRow { grid-template-columns: minmax(0, 1fr); gap: 9px; }
+}
+@media (max-width: 470px) {
+  .essayLibraryFilters, .essayLibraryCards { grid-template-columns: minmax(0, 1fr); }
+  .essayLibrary input, .essayLibrary select { font-size: 16px; }
+}

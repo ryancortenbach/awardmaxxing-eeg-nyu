@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "note": "Synthetic authorization registry for local intake tests. Every contributor, reference and date is fictional. The referenced group IDs exist in registry.seed.json, but no real group admin has granted permission.",
+  "authorizations": [
+    {
+      "id": "auth-syn-franklin-admin",
+      "groupSourceId": "fpg-oh-franklin-parents",
+      "contributor": "Synthetic Franklin Admin",
+      "method": "admin_form",
+      "scope": ["scholarship_announcements"],
+      "status": "active",
+      "grantedAt": "2026-09-01T12:00:00Z",
+      "expiresAt": "2027-06-30T23:59:59Z",
+      "evidenceRef": "synthetic:agreement-franklin-01",
+      "synthetic": true
+    },
+    {
+      "id": "auth-syn-dane-admin",
+      "groupSourceId": "fpg-wi-dane-district",
+      "contributor": "Synthetic Dane Admin",
+      "method": "batch_import",
+      "scope": ["scholarship_announcements"],
+      "status": "active",
+      "grantedAt": "2026-09-05T12:00:00Z",
+      "expiresAt": "2027-06-30T23:59:59Z",
+      "evidenceRef": "synthetic:agreement-dane-01",
+      "synthetic": true
+    },
+    {
+      "id": "auth-syn-cedar-revoked",
+      "groupSourceId": "fpg-pa-cedar-ridge-pta",
+      "contributor": "Synthetic Cedar Admin",
+      "method": "admin_form",
+      "scope": ["scholarship_announcements"],
+      "status": "revoked",
+      "grantedAt": "2026-09-10T12:00:00Z",
+      "revokedAt": "2026-10-01T12:00:00Z",
+      "evidenceRef": "synthetic:agreement-cedar-01",
+      "synthetic": true
+    },
+    {
+      "id": "auth-syn-lakeview-expired",
+      "groupSourceId": "fpg-oh-lakeview-families",
+      "contributor": "Synthetic Lakeview Admin",
+      "method": "admin_form",
+      "scope": ["scholarship_announcements"],
+      "status": "active",
+      "grantedAt": "2025-09-10T12:00:00Z",
+      "expiresAt": "2026-01-01T00:00:00Z",
+      "evidenceRef": "synthetic:agreement-lakeview-01",
+      "synthetic": true
+    },
+    {
+      "id": "auth-syn-franklin-narrow",
+      "groupSourceId": "fpg-oh-franklin-parents",
+      "contributor": "Synthetic Franklin News Editor",
+      "method": "admin_form",
+      "scope": ["group_updates"],
+      "status": "active",
+      "grantedAt": "2026-09-12T12:00:00Z",
+      "expiresAt": "2027-06-30T23:59:59Z",
+      "evidenceRef": "synthetic:agreement-franklin-02",
+      "synthetic": true
+    }
+  ]
+}

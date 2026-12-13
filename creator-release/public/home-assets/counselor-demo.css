@@ -1,0 +1,19 @@
+.publicCounselorNav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+  max-width: 970px;
+  margin: 0 auto;
+  padding: 14px 18px;
+}
+.publicCounselorNav .brand { padding: 0; }
+.publicCounselorNav nav { display: flex; align-items: center; gap: 10px; }
+.publicCounselorMain { max-width: 930px; margin: 18px auto 48px; padding-inline: 16px; }
+.publicCounselor .counselorScenario > p, .publicCounselor .counselorShortlist > p { color: var(--mid); }
+.publicCounselor [data-catalog-status] { color: var(--mid); }
+@media (max-width: 440px) {
+  .publicCounselor .counselorScenario .formGrid { grid-template-columns: minmax(0, 1fr); }
+  .publicCounselor .counselorScenario, .publicCounselor .counselorShortlist { padding: 16px; }
+}

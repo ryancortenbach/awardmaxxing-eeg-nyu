@@ -1,0 +1,51 @@
+{
+  "name": "award-scholar-replica",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.data/claude.env server.mjs",
+    "accounts": "node --env-file-if-exists=.data/stripe.env --env-file-if-exists=.data/claude.env --env-file-if-exists=.data/mail.env --env-file-if-exists=.data/supabase.env --env-file-if-exists=.data/app-store.env accounts.mjs",
+    "test": "node --test",
+    "discover": "node discover.mjs",
+    "apply:inspect": "node apply/cli.mjs inspect",
+    "apply:approve": "node apply/cli.mjs approve",
+    "apply:sandbox": "node apply/cli.mjs sandbox",
+    "apply:ovc": "node apply/cli.mjs ovc",
+    "apply:demo": "node apply/demo.mjs",
+    "jotform:provision": "node --env-file=.data/jotform.env jotform.mjs",
+    "facebook:collect": "node facebook-collector/collect.mjs --live --scheduled",
+    "facebook:fixtures": "node facebook-collector/collect.mjs --fixtures --scheduled",
+    "facebook:status": "node facebook-collector/collect.mjs --status",
+    "facebook:login": "node facebook-collector/login.mjs",
+    "facebook:intake": "node facebook-collector/intake.mjs",
+    "facebook:public": "node facebook-collector/public-discovery.mjs",
+    "facebook:public:capture": "node facebook-collector/public-capture.mjs",
+    "facebook:public:weekly": "node facebook-collector/public-weekly.mjs",
+    "facebook:test": "node --test facebook-collector/test.mjs facebook-collector/intake.test.mjs",
+    "replica": "node reference-preview.mjs",
+    "web:dev": "PORT=${PORT:-4303} AWARD_PREVIEW_STATE_DIR=${AWARD_PREVIEW_STATE_DIR:-.data/web-dev} AWARD_PREVIEW_OWN_PUBLIC_PAGES=1 node reference-preview.mjs",
+    "apply:account": "node apply/account-cli.mjs inspect",
+    "apply:watch": "node apply/watch.mjs",
+    "apply:repair": "node apply/watch.mjs --repair",
+    "apply:live-check": "node apply/live-check.mjs"
+  },
+  "dependencies": {
+    "@apple/app-store-server-library": "3.1.0",
+    "@citation-js/core": "0.9.0",
+    "@citation-js/plugin-bibtex": "0.9.0",
+    "@citation-js/plugin-ris": "0.9.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@napi-rs/canvas": "1.2.1",
+    "cheerio": "1.1.2",
+    "citeproc": "2.4.63",
+    "konva": "10.7.0",
+    "mermaid": "12.3.0",
+    "pdfjs-dist": "6.5.438",
+    "postgres": "3.4.9",
+    "zod": "4.6.7"
+  }
+}

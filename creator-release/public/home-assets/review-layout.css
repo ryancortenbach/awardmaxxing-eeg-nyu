@@ -1,0 +1,26 @@
+/* The original CSS columns remain the fallback and reference mode. */
+[data-review-grid][data-review-mode="random"] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  column-count: auto;
+  column-gap: 16px;
+  align-items: start;
+}
+
+[data-review-grid][data-review-mode="random"][data-review-columns="2"] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+[data-review-grid][data-review-mode="random"][data-review-columns="3"] {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.review-layout-column {
+  min-width: 0;
+  display: flow-root;
+}
+
+[data-review-grid][data-review-mode="random"] [data-review-id] {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
